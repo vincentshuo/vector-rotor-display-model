@@ -46,6 +46,11 @@
 ```text
 vector-rotor-display-model/
 ├── docs/
+│   ├── project-brief.md                  # 课程大作业说明与考核要求
+│   ├── research/
+│   │   └── open-source-survey.md         # 开源项目调研报告（定稿）
+│   ├── references/
+│   │   └── 3栖倾转飞行器.docx            # 教师课堂构型参考原件
 │   ├── specs/
 │   │   ├── baseline-spec.md              # 本工程规范
 │   │   └── windows-handoff-prompt.md     # Windows 端启动接手提示词

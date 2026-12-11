@@ -45,6 +45,11 @@
 ```text
 vector-rotor-display-model/
 ├── docs/
+│   ├── project-brief.md                  # 课程期末大作业说明与考核口径
+│   ├── research/
+│   │   └── open-source-survey.md         # 矢量旋翼展示模型开源项目调研报告（定稿）
+│   ├── references/
+│   │   └── 3栖倾转飞行器.docx            # 教师课堂构型参考原件
 │   ├── specs/
 │   │   ├── baseline-spec.md              # VR-QUAD B1 完整工程实施规范（唯一准绳）
 │   │   └── windows-handoff-prompt.md     # Windows 端 SOLIDWORKS 2026 Agent 接手提示词
@@ -60,7 +65,7 @@ vector-rotor-display-model/
 
 ## 工程进度
 
-- [x] **开源项目独立调研与方案收口**：完成多项目 CAD 核验与 3 轮设计树压力测试（`Q1–Q22` 全量冻结）。
+- [x] **开源项目独立调研与方案收口**：完成多项目 CAD 核验（[`docs/research/open-source-survey.md`](./docs/research/open-source-survey.md)）与 3 轮设计树压力测试（`Q1–Q22` 全量冻结）。
 - [x] **工程实施规范与 Windows 移交契约**：定稿 [`docs/specs/baseline-spec.md`](./docs/specs/baseline-spec.md) 与 [`docs/specs/windows-handoff-prompt.md`](./docs/specs/windows-handoff-prompt.md)。
 - [ ] **Phase 0 – Phase 4 Windows 端 SOLIDWORKS 2026 实施（`GEEKBOOK`）**：`sw_assembly.py` 最小双件 `LimitAngle` 冒烟测试 → 单关节试打 STL → 95 组件整机总装与零干涉验收 → Pack and Go 重开验证、Motion Study 动画与真实窗口截图。
 - [ ] **实验室 FDM 试打印与整机组装**：首件复核 `Tol_Slide = 0.25 mm` 阻尼手感并按需微调全局变量，完成双色全机打印与实物 `−60° / 0° / +60° / ±90°` 角度留证。
@@ -83,4 +88,4 @@ vector-rotor-display-model/
 - **OmniQuad**（[omniquad-research/omniquad](https://github.com/omniquad-research/omniquad)，`BSD-3-Clause`）— 少件数模块化全向倾转机臂布局思路。
 - **OmniRotor**（[newdexterity/OmniRotor](https://github.com/newdexterity/OmniRotor)，未声明许可，仅作机构层级学习对照，不复用其任何 CAD 几何）— 分层矢量旋翼关节构型参考。
 
-课程要求、课堂回放索引与前期开源调研定稿存档于课程仓库（`Homework/三维造型与工业设计/期末大作业/期末大作业说明.md`）。
+课程考核说明、课堂回放索引与教师构型参考均已完整收录于本仓库 [`docs/project-brief.md`](./docs/project-brief.md) 与 [`docs/references/`](./docs/references/)。

@@ -45,6 +45,11 @@ Designed from first principles as a non-flying desktop display model (built to m
 ```text
 vector-rotor-display-model/
 ├── docs/
+│   ├── project-brief.md                  # Consolidated course brief & grading criteria
+│   ├── research/
+│   │   └── open-source-survey.md         # Verified open-source mechanical survey (final)
+│   ├── references/
+│   │   └── 3栖倾转飞行器.docx            # Instructor reference configurations
 │   ├── specs/
 │   │   ├── baseline-spec.md              # Authoritative VR-QUAD B1 engineering specification
 │   │   └── windows-handoff-prompt.md     # Turnkey handoff prompt for Windows SW 2026 agent
@@ -60,7 +65,7 @@ vector-rotor-display-model/
 
 ## Roadmap & Current Status
 
-- [x] **Open-source mechanical survey & architecture alignment**: Completed multi-project CAD audit and 3-round Design Tree specification lock (`Q1–Q22`).
+- [x] **Open-source mechanical survey & architecture alignment**: Completed multi-project CAD audit ([`docs/research/open-source-survey.md`](./docs/research/open-source-survey.md)) and 3-round Design Tree specification lock (`Q1–Q22`).
 - [x] **Engineering specification & Windows handoff contract**: Finalized [`docs/specs/baseline-spec.md`](./docs/specs/baseline-spec.md) and [`docs/specs/windows-handoff-prompt.md`](./docs/specs/windows-handoff-prompt.md).
 - [ ] **Phase 0 – Phase 4 SOLIDWORKS 2026 build (`GEEKBOOK`)**: `sw_assembly.py` `LimitAngle` smoke test → single-joint test STL → full 95-part native assembly → Pack and Go reopen check, Motion Study animation & full-window screenshots.
 - [ ] **Physical FDM test-print & full assembly**: Validate single-joint friction fit (`Tol_Slide = 0.25 mm`), tune global equations if needed, print full two-tone aircraft, and verify physical `−60° / 0° / +60° / ±90°` articulation.
@@ -83,4 +88,4 @@ All 12 structural and exterior parts are authored natively in SOLIDWORKS 2026; n
 - **OmniQuad** ([omniquad-research/omniquad](https://github.com/omniquad-research/omniquad), `BSD-3-Clause`) — Low-part-count modular OMAV tilting arm topology.
 - **OmniRotor** ([newdexterity/OmniRotor](https://github.com/newdexterity/OmniRotor), study reference only — no license declared, zero upstream CAD reused) — Layered vector-rotor articulation concept.
 
-Course brief and lecture archive live separately in the course repository (`Homework/三维造型与工业设计/期末大作业/期末大作业说明.md`).
+Course brief and instructor references are archived in [`docs/project-brief.md`](./docs/project-brief.md) and [`docs/references/`](./docs/references/).
