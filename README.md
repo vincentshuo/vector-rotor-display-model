@@ -1,14 +1,86 @@
-# 矢量旋翼无人机展示模型
+# VR-QUAD B1 · Vector-Rotor Drone Display Model
 
-《三维造型与工业设计》期末小组项目。每组自主设计、3D 打印并装配一架展示模型，使用实体关节让旋翼组件相对机身从中位向两侧各偏转至少 60°。最后一节课做 PPT 汇报，项目占总评 50%。
+<p align="center">
+  <strong>English</strong> · <a href="./README.zh-CN.md">简体中文</a>
+</p>
 
-详细要求、课堂 PPT 时间索引、构型参考与验收办法见本机课程档案中的 `Homework/三维造型与工业设计/期末大作业/期末大作业说明.md`。[11 月 20 日智云回放](https://classroom.hzcu.edu.cn/livingroom?course_id=53450&sub_id=2045006&tenant_code=21) · [课程字幕整理稿](https://github.com/vincentshuo/Homework/tree/main/课堂字幕/三维造型与工业设计)
+<p align="center">
+  <em>A modular, FDM-printable, fully parametric SOLIDWORKS 2026 tilt-quadcopter display baseline engineered for physical articulation, visual precision, and paper-driven mechanical upgrades.</em>
+</p>
 
-## 工程进度
+---
 
-- [ ] 小组确定构型、旋翼数量和统一的装配接口。
-- [ ] 单个倾转关节通过 CAD 行程与干涉检查，试打印后复核装配和角度。
-- [ ] 整机总装可重开，完成分件切片、实物打印和装配。
-- [ ] 留存实物角度证据，完成 PPT 和现场演示准备。
+## Overview
 
-随进度加入 SOLIDWORKS 总装与引用零件、打印文件、首件测量和验收记录，以及汇报材料。组员、构型和打印尺寸待定，具体提交日期与上传清单以课程通知为准。
+**VR-QUAD B1** is the baseline mechanical platform for the **3D Modeling & Industrial Design (`C02200`)** capstone project. While keeping the central fuselage completely stationary, all four rotor pods articulate smoothly through physical revolute joints across **−90° to +90°**—exceeding the **±60°** course threshold—with independent hand-spinnable propellers that clearly separate **propeller spin** from **thrust-vector tilting**.
+
+Designed from first principles as a non-flying desktop display model (built to museum-grade visual and assembly standards), **VR-QUAD B1** eliminates unnecessary flight electronics and fragile press-fit bearings in favor of low-cost, single-tool M3 hardware, single-extruder two-tone part separation, and four standardized mechanical interfaces reserved for Stage-2 robotics paper innovations.
+
+---
+
+## Key Engineering Highlights
+
+| Specification | Design Value | Engineering Rationale |
+| --- | --- | --- |
+| **Topology** | Symmetrical X-frame Modular Tilt-Quad | Radial arm-axis tilting (OMAV architecture); 4× identical non-mirrored arms & pods maximize craftsmanship reuse. |
+| **Envelope & Scale** | `200 mm` diagonal wheelbase · `300 mm` tip-to-tip · `Ø100 mm` 4" 3-blade props | Compact desktop footprint; every single printed part fits within `≤ 145 mm` (compatible with 180×180 mm+ FDM beds). |
+| **Articulation & Stops** | **−90° to +90°** physical hard stops + `0.4 mm` engraved angle dial | Enclosed `20°` stop lug / `200°` arcuate slot matches SOLIDWORKS `LimitAngle` mates; clear `−60° / 0° / +60°` readouts. |
+| **Damping Pivot** | Bearingless `Ø12.0 mm` printed journal + `M3×35` bolt & DIN 985 nylon locknut | Solves static pod droop without springs or bearings; adjustable hold torque with a single `2.5 mm` hex key; hardware cost `< 15 RMB`. |
+| **Independent Spin** | `Ø4.75 × 3.8 mm` motor collar + `3.4 mm` prop hub + `Ø7.0 mm` capture washer | Zero-bind free-spinning propellers; hub bore (`Ø5.05 mm`) natively accepts off-the-shelf 4" FPV propellers. |
+| **Verified Clearances** | `≥ 26.1 mm` prop-to-prop · `11.7 mm` prop-to-body · `+15.0 mm` desk clearance at ±90° | Mathematically swept across all `[-90°, +90°]` tilt angles and `360°` blade phases with zero unintended interference. |
+| **Assembly Tree** | **95 components** (12 unique custom `.SLDPRT` / 27 printed parts + 68 M3 fasteners) | All subassemblies are rigid; all 8 moving DOFs (`4× tilt + 4× spin`) live cleanly at the top-level assembly. |
+| **Aesthetic Split** | Exposed mechanical precision · single-extruder two-tone parts | Matte Black / Dark Grey fixed airframe vs. Vibrant Orange / Silver moving pods, pointer fins, and central badge cap. |
+
+### Reserved Interfaces for Stage-2 Paper Innovations
+
+1. **Central Cavity & Knob Port (`Interface #1`)**: Unobstructed `Ø56.0 × 24.0 mm` internal fuselage cavity, `Ø12.0 mm` top deck bore (capped by removable `VR-QUAD B1` badge), and `Ø10.0 mm` radial arm root pass-throughs—ready for central bevel-gear or linkage synchronized tilting.
+2. **Detachable Arm Flanges (`Interface #2`)**: Twin-M3 bolted flanges with dual anti-rotation locating keys on all four `45°` fuselage flats—ready for morphing or foldable arms.
+3. **Pod Lateral Mounting Bosses (`Interface #3`)**: Symmetrical `2×M3` mounting pads on both sides of every tilt pod—ready for tilting ring ducts, thrust-vectoring vanes, or a 2nd gimbal axis.
+4. **Underbody Quick-Release Pattern (`Interface #4`)**: Standardized `36.0 × 36.0 mm` `4×M3` floor array—swaps seamlessly between the high-clearance landing skids, an angled museum plaque stand, or wheeled amphibious chassis.
+
+---
+
+## Repository Structure
+
+```text
+vector-rotor-display-model/
+├── docs/
+│   ├── specs/
+│   │   ├── baseline-spec.md              # Authoritative VR-QUAD B1 engineering specification
+│   │   └── windows-handoff-prompt.md     # Turnkey handoff prompt for Windows SW 2026 agent
+│   ├── bom-and-interfaces.md             # Verified BOM & tolerance log (generated in Phase 4)
+│   └── verification-report.md            # Phase 0–4 B-Rep, interference & reopen report
+├── cad/                                  # Equations, native SLDPRT/SLDASM, hardware & Pack and Go
+├── manufacturing/                        # Single-joint test STLs & full print-oriented STL set
+├── scripts/                              # SOLIDWORKS 2026 COM automation & audit scripts
+└── evidence/                             # Real full-window SW screenshots & Motion Study clips
+```
+
+---
+
+## Roadmap & Current Status
+
+- [x] **Open-source mechanical survey & architecture alignment**: Completed multi-project CAD audit and 3-round Design Tree specification lock (`Q1–Q22`).
+- [x] **Engineering specification & Windows handoff contract**: Finalized [`docs/specs/baseline-spec.md`](./docs/specs/baseline-spec.md) and [`docs/specs/windows-handoff-prompt.md`](./docs/specs/windows-handoff-prompt.md).
+- [ ] **Phase 0 – Phase 4 SOLIDWORKS 2026 build (`GEEKBOOK`)**: `sw_assembly.py` `LimitAngle` smoke test → single-joint test STL → full 95-part native assembly → Pack and Go reopen check, Motion Study animation & full-window screenshots.
+- [ ] **Physical FDM test-print & full assembly**: Validate single-joint friction fit (`Tol_Slide = 0.25 mm`), tune global equations if needed, print full two-tone aircraft, and verify physical `−60° / 0° / +60° / ±90°` articulation.
+- [ ] **Stage-2 paper deep research & combinatorial innovation**: Plug literature-backed mechanisms into Interfaces `#1–#4` and prepare final PPT presentation.
+
+---
+
+## Quick Start (Windows SOLIDWORKS 2026 Implementation)
+
+1. Read the complete dimensional, tolerance, and assembly specification in [`docs/specs/baseline-spec.md`](./docs/specs/baseline-spec.md).
+2. Copy the prompt inside [`docs/specs/windows-handoff-prompt.md`](./docs/specs/windows-handoff-prompt.md) to launch the Windows-side `solidworks-automation` agent starting from the mandatory **Phase 0** smoke test.
+
+---
+
+## References & License Attribution
+
+All 12 structural and exterior parts are authored natively in SOLIDWORKS 2026; no third-party meshes or unlicensed upstream CAD geometry are copied into the deliverables. Design principles and tolerance rules draw inspiration from:
+
+- **MiniHawk VTOL** ([StephenCarlson/MiniHawk-VTOL](https://github.com/StephenCarlson/MiniHawk-VTOL), `CC BY-NC-SA 4.0`) — FDM hinge interference/clearance pairing rules.
+- **OmniQuad** ([omniquad-research/omniquad](https://github.com/omniquad-research/omniquad), `BSD-3-Clause`) — Low-part-count modular OMAV tilting arm topology.
+- **OmniRotor** ([newdexterity/OmniRotor](https://github.com/newdexterity/OmniRotor), study reference only — no license declared, zero upstream CAD reused) — Layered vector-rotor articulation concept.
+
+Course brief and lecture archive live separately in the course repository (`Homework/三维造型与工业设计/期末大作业/期末大作业说明.md`).
