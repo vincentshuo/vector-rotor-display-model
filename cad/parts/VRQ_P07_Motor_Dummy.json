@@ -1,0 +1,159 @@
+{
+  "equation_count": 15,
+  "sketches": {
+    "status": "pass",
+    "sketches": [
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 2,
+        "relation_count": 3,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@草图1",
+          "D2@草图1"
+        ],
+        "errors": [],
+        "name": "草图1",
+        "consumed_by": [
+          "Cooling can diameter 24"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 2,
+        "relation_count": 3,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@草图2",
+          "D2@草图2"
+        ],
+        "errors": [],
+        "name": "草图2",
+        "consumed_by": [
+          "45 degree cooling-can shoulder"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 2,
+        "relation_count": 3,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@草图3",
+          "D2@草图3"
+        ],
+        "errors": [],
+        "name": "草图3",
+        "consumed_by": [
+          "Outer drive shoulder diameter 13"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 2,
+        "relation_count": 3,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@草图4",
+          "D2@草图4"
+        ],
+        "errors": [],
+        "name": "草图4",
+        "consumed_by": [
+          "Spindle with free-running diameter"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 2,
+        "relation_count": 3,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@草图5",
+          "D2@草图5"
+        ],
+        "errors": [],
+        "name": "草图5",
+        "consumed_by": [
+          "Pilot recess"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 2,
+        "relation_count": 3,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@草图6",
+          "D2@草图6"
+        ],
+        "errors": [],
+        "name": "草图6",
+        "consumed_by": [
+          "M3 through bore"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 4,
+        "relation_count": 10,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@草图7",
+          "D2@草图7",
+          "D3@草图7",
+          "D4@草图7"
+        ],
+        "errors": [],
+        "name": "草图7",
+        "consumed_by": [
+          "Single cooling vent"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 7,
+        "relation_count": 18,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@草图8",
+          "D2@草图8",
+          "D3@草图8",
+          "D4@草图8",
+          "D5@草图8",
+          "D6@草图8",
+          "D7@草图8"
+        ],
+        "errors": [],
+        "name": "草图8",
+        "consumed_by": [
+          "Six top recesses"
+        ],
+        "dangling": false
+      }
+    ]
+  },
+  "box_mm": [
+    51.99999999999999,
+    9.0,
+    -12.000000000000004,
+    76.00000000000001,
+    23.8,
+    12.000000000000004
+  ]
+}

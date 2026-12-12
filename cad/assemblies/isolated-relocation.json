@@ -1,0 +1,56 @@
+{
+  "reopen_warning": 0,
+  "loaded": 24,
+  "files_outside": [],
+  "equations_outside": [
+    [
+      "VRQ_P01_Body_CoreFrame.SLDPRT",
+      "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\equations.txt"
+    ],
+    [
+      "VRQ_P02_Body_Lower.SLDPRT",
+      "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\equations.txt"
+    ],
+    [
+      "VRQ_P03_Body_Upper.SLDPRT",
+      "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\equations.txt"
+    ],
+    [
+      "VRQ_P04_Top_CenterCap.SLDPRT",
+      "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\equations.txt"
+    ],
+    [
+      "VRQ_P11_Skid_Bridge.SLDPRT",
+      "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\equations.txt"
+    ],
+    [
+      "VRQ_P10_LandingSkid.SLDPRT",
+      "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\equations.txt"
+    ],
+    [
+      "VRQ_P05_Arm.SLDPRT",
+      "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\equations.txt"
+    ],
+    [
+      "VRQ_P06_TiltPod_Body.SLDPRT",
+      "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\equations.txt"
+    ],
+    [
+      "VRQ_P07_Motor_Dummy.SLDPRT",
+      "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\equations.txt"
+    ],
+    [
+      "VRQ_P08A_Prop_CW.SLDPRT",
+      "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\equations.txt"
+    ],
+    [
+      "VRQ_P09_Prop_Spinner.SLDPRT",
+      "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\equations.txt"
+    ],
+    [
+      "VRQ_P08B_Prop_CCW.SLDPRT",
+      "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\equations.txt"
+    ]
+  ],
+  "rebuild": true
+}

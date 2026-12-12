@@ -1,0 +1,10 @@
+# Preserve the original delivery bytes checked by docs/SHA256SUMS.txt.
+/cad/** -text
+/manufacturing/** -text
+/evidence/** -text
+/scripts/*.py -text
+/scripts/.gitignore -text
+/docs/bom-and-interfaces.md -text
+/docs/verification-report.md -text
+/docs/SHA256SUMS.txt text eol=lf
+/docs/specs/baseline-spec.md text eol=crlf

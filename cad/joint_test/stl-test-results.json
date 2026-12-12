@@ -1,0 +1,32 @@
+[
+  {
+    "file": "VRQ_P05_Arm_Stub.stl",
+    "up": "+X",
+    "triangles": 2918,
+    "size_mm": [
+      32.0,
+      32.0,
+      22.0
+    ],
+    "volume_mm3": 7442.082831648852,
+    "delta_percent": -0.046975755631495364,
+    "bad_edges": 0,
+    "degenerate": 0,
+    "passed": true
+  },
+  {
+    "file": "VRQ_P06_TiltPod_Body.stl",
+    "up": "-X",
+    "triangles": 6268,
+    "size_mm": [
+      25.5,
+      24.0,
+      29.75
+    ],
+    "volume_mm3": 10149.066407450106,
+    "delta_percent": -0.031212294458482504,
+    "bad_edges": 0,
+    "degenerate": 0,
+    "passed": true
+  }
+]

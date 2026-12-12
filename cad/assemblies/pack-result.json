@@ -1,0 +1,187 @@
+{
+  "backend": "comtypes",
+  "process_id": 18624,
+  "started_by_cad_studio": false,
+  "opened_document_here": false,
+  "document_count": 25,
+  "status_codes": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "outputs": [
+    {
+      "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\equations.txt",
+      "size_bytes": 322,
+      "sha256": "92e44661a7b721015821ab59696eed98747a65b2b5f99b12d77c3548e8085b2d",
+      "produced_this_run": true
+    },
+    {
+      "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\HW_DIN985_M3_Locknut.SLDPRT",
+      "size_bytes": 90791,
+      "sha256": "d3b2bf4690c6a6f8fe505d1204a5ca5e7c4c75ab6a08eb344dcd22f2fb80ee84",
+      "produced_this_run": true
+    },
+    {
+      "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\HW_ISO4032_M3_Nut.SLDPRT",
+      "size_bytes": 77873,
+      "sha256": "8664d09cdb05023c12877102019f9d75be2ce9198a9521a747cbfdf17b70cc1d",
+      "produced_this_run": true
+    },
+    {
+      "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\HW_ISO4762_M3x10.SLDPRT",
+      "size_bytes": 73858,
+      "sha256": "f3af69b14b51eea5a3d63a9b7fd98c7ce0fe8f4744fcdf0036beb2ea9c143022",
+      "produced_this_run": true
+    },
+    {
+      "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\HW_ISO4762_M3x12.SLDPRT",
+      "size_bytes": 73736,
+      "sha256": "2cf6e504281db987ccd1e5ba0cee8e4d3ee4ddaf978f603b8b9f18cf80aa6c8a",
+      "produced_this_run": true
+    },
+    {
+      "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\HW_ISO4762_M3x20.SLDPRT",
+      "size_bytes": 70470,
+      "sha256": "6bc7b40a01325efa97a4cbdd55efb4f9484ed0fbe1bc9f463b048c03b4d88098",
+      "produced_this_run": true
+    },
+    {
+      "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\HW_ISO4762_M3x30.SLDPRT",
+      "size_bytes": 68095,
+      "sha256": "ee9cbebd2757d8549b6ed8e2d0348e49e1a895a7025cbe0f55103425db153b8f",
+      "produced_this_run": true
+    },
+    {
+      "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\HW_ISO4762_M3x35.SLDPRT",
+      "size_bytes": 68202,
+      "sha256": "6352b737fb41fddc1b8c116662ad488a45efc17872c32ad699a4739875ed769b",
+      "produced_this_run": true
+    },
+    {
+      "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\HW_ISO7089_M3_Washer.SLDPRT",
+      "size_bytes": 74224,
+      "sha256": "c045e407caaf51408946e50fd9a2f1a4488358ad85e138e5e945400e31c4ba78",
+      "produced_this_run": true
+    },
+    {
+      "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\VRQ_ASM_Full.SLDASM",
+      "size_bytes": 703835,
+      "sha256": "dee89de713efb23ecc187728e964b1cebdbad7f5bfacdb966a191a2ebdaed1f0",
+      "produced_this_run": true
+    },
+    {
+      "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\VRQ_P01_Body_CoreFrame.SLDPRT",
+      "size_bytes": 286562,
+      "sha256": "99ae325efddbbc50d4609f9c59e47cefdc1051fcfd77e78a3c0f236975b1db8e",
+      "produced_this_run": true
+    },
+    {
+      "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\VRQ_P02_Body_Lower.SLDPRT",
+      "size_bytes": 173341,
+      "sha256": "4ba712f971a950f8ac781f03eda4061c0a0deede82f782862bd4d6b708cb1c3c",
+      "produced_this_run": true
+    },
+    {
+      "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\VRQ_P03_Body_Upper.SLDPRT",
+      "size_bytes": 151983,
+      "sha256": "f26b525a534eb98642e9870d902b8243646313f34cefe84ef81f0b3afcab8d7c",
+      "produced_this_run": true
+    },
+    {
+      "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\VRQ_P04_Top_CenterCap.SLDPRT",
+      "size_bytes": 228116,
+      "sha256": "989ca4d2ec70562316f2ffe9f2cfe4a41425e66097836a1db88e3abf8ca984ee",
+      "produced_this_run": true
+    },
+    {
+      "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\VRQ_P05_Arm.SLDPRT",
+      "size_bytes": 225551,
+      "sha256": "c93ef870152ef11c446f8e467c5c6a62162969f3fe1cdae1b63f8595fa73795c",
+      "produced_this_run": true
+    },
+    {
+      "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\VRQ_P06_TiltPod_Body.SLDPRT",
+      "size_bytes": 173119,
+      "sha256": "6ecdd084cba3ed91d550f1026ef012d8f5389ae6591138ff381948d2e279f7e2",
+      "produced_this_run": true
+    },
+    {
+      "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\VRQ_P07_Motor_Dummy.SLDPRT",
+      "size_bytes": 170110,
+      "sha256": "050b16bdab7538b71a563827d3d85aae7ee6646db64ba447f20908e248cd8555",
+      "produced_this_run": true
+    },
+    {
+      "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\VRQ_P08A_Prop_CW.SLDPRT",
+      "size_bytes": 213772,
+      "sha256": "7d6cfc90d46cabdb8ad668edabdf6a134867c5192dea305d6e40e4e2026513fe",
+      "produced_this_run": true
+    },
+    {
+      "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\VRQ_P08B_Prop_CCW.SLDPRT",
+      "size_bytes": 217600,
+      "sha256": "52bda8e7c06a8842d67a5f56efa4166be33c22c03f4fd57eadaf722762933340",
+      "produced_this_run": true
+    },
+    {
+      "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\VRQ_P09_Prop_Spinner.SLDPRT",
+      "size_bytes": 148721,
+      "sha256": "c513c27c4a5cd969129c734eb67a87049c1552d39dbaed7667372cfdd9c419ec",
+      "produced_this_run": true
+    },
+    {
+      "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\VRQ_P10_LandingSkid.SLDPRT",
+      "size_bytes": 105466,
+      "sha256": "d9af90318941c8b6cdee43bcaf8fc0167d19108e11f29bd3ed0494d51f9021be",
+      "produced_this_run": true
+    },
+    {
+      "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\VRQ_P11_Skid_Bridge.SLDPRT",
+      "size_bytes": 152945,
+      "sha256": "9c3afcd1c2066e81321b26c86af3cbf6de14b7dac7edd0315b97e4e99e488c44",
+      "produced_this_run": true
+    },
+    {
+      "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\VRQ_SUB_Fuselage.SLDASM",
+      "size_bytes": 93186,
+      "sha256": "192cc03484a3bdedea26a16e8264227a0c0f3bb84cdc043768395ecec04b8b74",
+      "produced_this_run": true
+    },
+    {
+      "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\VRQ_SUB_LandingGear.SLDASM",
+      "size_bytes": 75093,
+      "sha256": "6c7eb88be948c3e7d10b4d53f1fa57333eba44c19323a443580f6989253af633",
+      "produced_this_run": true
+    },
+    {
+      "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\pack_and_go\\VRQ_SUB_TiltPod.SLDASM",
+      "size_bytes": 99665,
+      "sha256": "7c7f7a104282e4d01ada6bdbb97c264e7f0af0932c59bb30e2672fe0a4aa377c",
+      "produced_this_run": true
+    }
+  ],
+  "produced_count": 25,
+  "enumeration_missing": []
+}

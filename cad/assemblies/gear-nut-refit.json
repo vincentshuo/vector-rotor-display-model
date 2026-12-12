@@ -1,0 +1,74 @@
+{
+  "nut_seat_y_mm": -14.5,
+  "interference": {
+    "raw_count": 4,
+    "retention_fits": [
+      {
+        "index": 0,
+        "name": null,
+        "volume_mm3": 0.531911,
+        "components": [
+          {
+            "name": "VRQ_P08B_Prop_CCW-1",
+            "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
+          },
+          {
+            "name": "VRQ_P09_Prop_Spinner-2",
+            "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
+          }
+        ],
+        "volume": 5.31911e-10
+      },
+      {
+        "index": 1,
+        "name": null,
+        "volume_mm3": 0.531911,
+        "components": [
+          {
+            "name": "VRQ_P08A_Prop_CW-1",
+            "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
+          },
+          {
+            "name": "VRQ_P09_Prop_Spinner-1",
+            "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
+          }
+        ],
+        "volume": 5.31911e-10
+      },
+      {
+        "index": 2,
+        "name": null,
+        "volume_mm3": 0.531911,
+        "components": [
+          {
+            "name": "VRQ_P08B_Prop_CCW-2",
+            "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
+          },
+          {
+            "name": "VRQ_P09_Prop_Spinner-4",
+            "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
+          }
+        ],
+        "volume": 5.31911e-10
+      },
+      {
+        "index": 3,
+        "name": null,
+        "volume_mm3": 0.531911,
+        "components": [
+          {
+            "name": "VRQ_P08A_Prop_CW-2",
+            "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
+          },
+          {
+            "name": "VRQ_P09_Prop_Spinner-3",
+            "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
+          }
+        ],
+        "volume": 5.31911e-10
+      }
+    ],
+    "structural_count": 0,
+    "structural_items": []
+  }
+}

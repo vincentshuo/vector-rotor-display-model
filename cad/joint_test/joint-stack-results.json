@@ -1,0 +1,37 @@
+{
+  "native_bolt_clearance_mm": 2.8000000000000016,
+  "acceptance_threshold_mm": 2.5,
+  "interference": {
+    "status": "warn",
+    "interference_count": 1,
+    "items": [
+      {
+        "index": 0,
+        "name": null,
+        "volume_mm3": 0.103296,
+        "components": [
+          {
+            "name": "VRQ_P09_Prop_Spinner-1",
+            "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
+          },
+          {
+            "name": "HW_ISO4762_M3x20-1",
+            "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\hardware\\HW_ISO4762_M3x20.SLDPRT"
+          }
+        ],
+        "volume": 1.03296e-10
+      }
+    ],
+    "severity": "negligible",
+    "manual_review_required": true,
+    "options": {
+      "treat_subassemblies_as_components": false,
+      "treat_coincidence_as_interference": false,
+      "ignore_hidden_bodies": false,
+      "show_ignored_interferences": true,
+      "include_multibody_part_interferences": false
+    },
+    "errors": [],
+    "max_volume_mm3": 0.103296
+  }
+}

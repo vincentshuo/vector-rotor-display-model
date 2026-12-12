@@ -1,0 +1,236 @@
+{
+  "computer": "GEEKBOOK",
+  "connection": {
+    "prog_id": "SldWorks.Application.34",
+    "requested_version": 2026,
+    "started_by_cad_studio": false,
+    "actual_version": 2026,
+    "actual_revision": "34.0.0",
+    "process_id": 8892
+  },
+  "revision": "34.0.0",
+  "initial_document": null,
+  "parts": {},
+  "initial_reopen_warning": 32,
+  "mates_before_reopen": {
+    "features": [
+      {
+        "name": "配合",
+        "type": "MateGroup",
+        "depth": 0
+      },
+      {
+        "name": "VRQ_Concentric",
+        "type": "MateConcentric",
+        "depth": 1
+      },
+      {
+        "name": "VRQ_AxialGap",
+        "type": "MateDistanceDim",
+        "depth": 1
+      },
+      {
+        "name": "VRQ_LimitAngle",
+        "type": "MateLimitPlanarAngleDim",
+        "depth": 1
+      }
+    ],
+    "errors_and_warnings": {
+      "VRQ_Concentric": [
+        0,
+        false
+      ],
+      "VRQ_AxialGap": [
+        0,
+        false
+      ],
+      "VRQ_LimitAngle": [
+        0,
+        false
+      ]
+    },
+    "limit_angle": {
+      "advanced": true,
+      "minimum_deg": 0.0,
+      "maximum_deg": 180.00000000000082
+    }
+  },
+  "save_codes": [
+    0,
+    0
+  ],
+  "reopen_errors": 0,
+  "reopen_warnings": 0,
+  "mates_after_reopen": {
+    "features": [
+      {
+        "name": "配合",
+        "type": "MateGroup",
+        "depth": 0
+      },
+      {
+        "name": "VRQ_Concentric",
+        "type": "MateConcentric",
+        "depth": 1
+      },
+      {
+        "name": "VRQ_AxialGap",
+        "type": "MateDistanceDim",
+        "depth": 1
+      },
+      {
+        "name": "VRQ_LimitAngle",
+        "type": "MateLimitPlanarAngleDim",
+        "depth": 1
+      }
+    ],
+    "errors_and_warnings": {
+      "VRQ_Concentric": [
+        0,
+        false
+      ],
+      "VRQ_AxialGap": [
+        0,
+        false
+      ],
+      "VRQ_LimitAngle": [
+        0,
+        false
+      ]
+    },
+    "limit_angle": {
+      "advanced": true,
+      "minimum_deg": 0.0,
+      "maximum_deg": 180.00000000000082
+    }
+  },
+  "after_reopen": [
+    {
+      "target_deg": 0,
+      "actual_deg": 0.0,
+      "solver_return": true,
+      "translation_mm": [
+        0.2500000000000002,
+        0.0,
+        0.0
+      ],
+      "native_interference_count": 0
+    },
+    {
+      "target_deg": -60,
+      "actual_deg": -59.999999999999986,
+      "solver_return": true,
+      "translation_mm": [
+        0.2500000000000002,
+        0.0,
+        0.0
+      ],
+      "native_interference_count": 0
+    },
+    {
+      "target_deg": -90,
+      "actual_deg": -90.0,
+      "solver_return": true,
+      "translation_mm": [
+        0.2500000000000002,
+        0.0,
+        0.0
+      ],
+      "native_interference_count": 0
+    },
+    {
+      "target_deg": -105,
+      "actual_deg": -90.0,
+      "solver_return": false,
+      "translation_mm": [
+        0.2500000000000002,
+        0.0,
+        0.0
+      ],
+      "native_interference_count": 0
+    },
+    {
+      "target_deg": -60,
+      "actual_deg": -60.00000000000001,
+      "solver_return": true,
+      "translation_mm": [
+        0.2500000000000002,
+        0.0,
+        0.0
+      ],
+      "native_interference_count": 0
+    },
+    {
+      "target_deg": 0,
+      "actual_deg": 0.0,
+      "solver_return": true,
+      "translation_mm": [
+        0.2500000000000002,
+        0.0,
+        0.0
+      ],
+      "native_interference_count": 0
+    },
+    {
+      "target_deg": 60,
+      "actual_deg": 59.999999999999986,
+      "solver_return": true,
+      "translation_mm": [
+        0.2500000000000002,
+        0.0,
+        0.0
+      ],
+      "native_interference_count": 0
+    },
+    {
+      "target_deg": 90,
+      "actual_deg": 90.0,
+      "solver_return": true,
+      "translation_mm": [
+        0.2500000000000002,
+        0.0,
+        0.0
+      ],
+      "native_interference_count": 0
+    },
+    {
+      "target_deg": 105,
+      "actual_deg": 90.0,
+      "solver_return": false,
+      "translation_mm": [
+        0.2500000000000002,
+        0.0,
+        0.0
+      ],
+      "native_interference_count": 0
+    },
+    {
+      "target_deg": 60,
+      "actual_deg": 60.00000000000001,
+      "solver_return": true,
+      "translation_mm": [
+        0.2500000000000002,
+        0.0,
+        0.0
+      ],
+      "native_interference_count": 0
+    },
+    {
+      "target_deg": 0,
+      "actual_deg": 0.0,
+      "solver_return": true,
+      "translation_mm": [
+        0.2500000000000002,
+        0.0,
+        0.0
+      ],
+      "native_interference_count": 0
+    }
+  ],
+  "mate_api": {
+    "concentric_and_gap": "IAssemblyDoc.AddMate5",
+    "limit": "CreateMateData / CreateMate"
+  },
+  "drive_api": "IAssemblyDoc.GetDragOperator / IDragOperator.Drag",
+  "status": "pass"
+}

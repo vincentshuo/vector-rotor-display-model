@@ -1,0 +1,15 @@
+"D_Wheelbase" = 200.0mm
+"D_Prop" = 100.0mm
+"H_Axis_Desk" = 65.0mm
+"H_Prop_Mid" = 21.9mm
+"W_Body_Flat" = 72.0mm
+"H_Body_Total" = 34.0mm
+"D_Journal" = 12.0mm
+"Tol_Slide" = 0.25mm
+"Tol_Fit" = 0.15mm
+"D_M3_Thru" = 3.30mm
+"D_M3_Pivot" = 3.20mm
+"D_M3_Head" = 6.20mm
+"H_M3_Head" = 3.30mm
+"W_M3_Nut" = 5.65mm
+"Wall_Min" = 2.00mm

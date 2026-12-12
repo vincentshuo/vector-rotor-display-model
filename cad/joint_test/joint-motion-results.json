@@ -1,0 +1,165 @@
+[
+  {
+    "target_deg": 0,
+    "actual_deg": 0.0,
+    "solver_return": true,
+    "translation_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "native_interference_count": 0
+  },
+  {
+    "target_deg": -60,
+    "actual_deg": -59.999999999999986,
+    "solver_return": true,
+    "translation_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "native_interference_count": 0
+  },
+  {
+    "target_deg": -90,
+    "actual_deg": -90.0,
+    "solver_return": true,
+    "translation_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "native_interference_count": 0,
+    "native_contact_evidence": {
+      "status": "warn",
+      "interference_count": 1,
+      "items": [
+        {
+          "index": 0,
+          "name": null,
+          "volume_mm3": 0.0,
+          "components": [
+            {
+              "name": "VRQ_P05_Arm-1",
+              "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P05_Arm.SLDPRT"
+            },
+            {
+              "name": "VRQ_P06_TiltPod_Body-1",
+              "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P06_TiltPod_Body.SLDPRT"
+            }
+          ]
+        }
+      ],
+      "severity": "negligible",
+      "manual_review_required": true,
+      "options": {
+        "treat_subassemblies_as_components": false,
+        "treat_coincidence_as_interference": true,
+        "ignore_hidden_bodies": false,
+        "show_ignored_interferences": true,
+        "include_multibody_part_interferences": false
+      },
+      "errors": [],
+      "max_volume_mm3": 0.0
+    }
+  },
+  {
+    "target_deg": -105,
+    "actual_deg": -90.0,
+    "solver_return": false,
+    "translation_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "native_interference_count": 0
+  },
+  {
+    "target_deg": 0,
+    "actual_deg": 0.0,
+    "solver_return": true,
+    "translation_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "native_interference_count": 0
+  },
+  {
+    "target_deg": 60,
+    "actual_deg": 59.999999999999986,
+    "solver_return": true,
+    "translation_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "native_interference_count": 0
+  },
+  {
+    "target_deg": 90,
+    "actual_deg": 90.0,
+    "solver_return": true,
+    "translation_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "native_interference_count": 0,
+    "native_contact_evidence": {
+      "status": "warn",
+      "interference_count": 1,
+      "items": [
+        {
+          "index": 0,
+          "name": null,
+          "volume_mm3": 0.0,
+          "components": [
+            {
+              "name": "VRQ_P05_Arm-1",
+              "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P05_Arm.SLDPRT"
+            },
+            {
+              "name": "VRQ_P06_TiltPod_Body-1",
+              "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P06_TiltPod_Body.SLDPRT"
+            }
+          ]
+        }
+      ],
+      "severity": "negligible",
+      "manual_review_required": true,
+      "options": {
+        "treat_subassemblies_as_components": false,
+        "treat_coincidence_as_interference": true,
+        "ignore_hidden_bodies": false,
+        "show_ignored_interferences": true,
+        "include_multibody_part_interferences": false
+      },
+      "errors": [],
+      "max_volume_mm3": 0.0
+    }
+  },
+  {
+    "target_deg": 105,
+    "actual_deg": 90.0,
+    "solver_return": false,
+    "translation_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "native_interference_count": 0
+  },
+  {
+    "target_deg": 0,
+    "actual_deg": 0.0,
+    "solver_return": true,
+    "translation_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "native_interference_count": 0
+  }
+]

@@ -1,0 +1,109 @@
+{
+  "status": "pass",
+  "sketches": [
+    {
+      "status": "pass",
+      "constrained_status": 3,
+      "dimension_count": 24,
+      "relation_count": 24,
+      "fix_count": 0,
+      "dimension_names": [
+        "D10@草图1",
+        "D11@草图1",
+        "D12@草图1",
+        "D13@草图1",
+        "D14@草图1",
+        "D15@草图1",
+        "D16@草图1",
+        "D17@草图1",
+        "D18@草图1",
+        "D19@草图1",
+        "D1@草图1",
+        "D20@草图1",
+        "D21@草图1",
+        "D22@草图1",
+        "D23@草图1",
+        "D24@草图1",
+        "D2@草图1",
+        "D3@草图1",
+        "D4@草图1",
+        "D5@草图1",
+        "D6@草图1",
+        "D7@草图1",
+        "D8@草图1",
+        "D9@草图1"
+      ],
+      "errors": [],
+      "name": "草图1",
+      "consumed_by": [
+        "High-clearance ski outline"
+      ],
+      "dangling": false
+    },
+    {
+      "status": "pass",
+      "constrained_status": 3,
+      "dimension_count": 12,
+      "relation_count": 12,
+      "fix_count": 0,
+      "dimension_names": [
+        "D10@草图2",
+        "D11@草图2",
+        "D12@草图2",
+        "D1@草图2",
+        "D2@草图2",
+        "D3@草图2",
+        "D4@草图2",
+        "D5@草图2",
+        "D6@草图2",
+        "D7@草图2",
+        "D8@草图2",
+        "D9@草图2"
+      ],
+      "errors": [],
+      "name": "草图2",
+      "consumed_by": [
+        "Lightening window"
+      ],
+      "dangling": false
+    },
+    {
+      "status": "pass",
+      "constrained_status": 3,
+      "dimension_count": 4,
+      "relation_count": 6,
+      "fix_count": 0,
+      "dimension_names": [
+        "D1@草图3",
+        "D2@草图3",
+        "D3@草图3",
+        "D4@草图3"
+      ],
+      "errors": [],
+      "name": "草图3",
+      "consumed_by": [
+        "Two horizontal M3 mounting holes"
+      ],
+      "dangling": false
+    },
+    {
+      "status": "pass",
+      "constrained_status": 3,
+      "dimension_count": 4,
+      "relation_count": 6,
+      "fix_count": 0,
+      "dimension_names": [
+        "D1@草图4",
+        "D2@草图4",
+        "D3@草图4",
+        "D4@草图4"
+      ],
+      "errors": [],
+      "name": "草图4",
+      "consumed_by": [
+        "Recessed side-leg screw heads"
+      ],
+      "dangling": false
+    }
+  ]
+}

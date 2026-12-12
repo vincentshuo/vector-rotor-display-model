@@ -1,0 +1,107 @@
+{
+  "status": "pass",
+  "sketches": [
+    {
+      "status": "pass",
+      "constrained_status": 3,
+      "dimension_count": 1,
+      "relation_count": 2,
+      "fix_count": 0,
+      "dimension_names": [
+        "D1@草图1"
+      ],
+      "errors": [],
+      "name": "草图1",
+      "consumed_by": [
+        "Decorative centre plate"
+      ],
+      "dangling": false
+    },
+    {
+      "status": "pass",
+      "constrained_status": 3,
+      "dimension_count": 1,
+      "relation_count": 3,
+      "fix_count": 0,
+      "dimension_names": [
+        "D1@草图2"
+      ],
+      "errors": [],
+      "name": "草图2",
+      "consumed_by": [
+        "45 degree cap bevel"
+      ],
+      "dangling": false
+    },
+    {
+      "status": "pass",
+      "constrained_status": 3,
+      "dimension_count": 1,
+      "relation_count": 2,
+      "fix_count": 0,
+      "dimension_names": [
+        "D1@草图3"
+      ],
+      "errors": [],
+      "name": "草图3",
+      "consumed_by": [
+        "Centre-hole locating plug"
+      ],
+      "dangling": false
+    },
+    {
+      "status": "pass",
+      "constrained_status": 3,
+      "dimension_count": 3,
+      "relation_count": 6,
+      "fix_count": 0,
+      "dimension_names": [
+        "D1@草图4",
+        "D2@草图4",
+        "D3@草图4"
+      ],
+      "errors": [],
+      "name": "草图4",
+      "consumed_by": [
+        "Pair of M3 mounting holes"
+      ],
+      "dangling": false
+    },
+    {
+      "status": "pass",
+      "constrained_status": 3,
+      "dimension_count": 3,
+      "relation_count": 6,
+      "fix_count": 0,
+      "dimension_names": [
+        "D1@草图5",
+        "D2@草图5",
+        "D3@草图5"
+      ],
+      "errors": [],
+      "name": "草图5",
+      "consumed_by": [
+        "Recessed cap screw heads"
+      ],
+      "dangling": false
+    },
+    {
+      "status": "pass",
+      "constrained_status": 3,
+      "dimension_count": 3,
+      "relation_count": 6,
+      "fix_count": 0,
+      "dimension_names": [
+        "D1@草图6",
+        "D2@草图6",
+        "D3@草图6"
+      ],
+      "errors": [],
+      "name": "草图6",
+      "consumed_by": [
+        "VR-QUAD B1 engraving"
+      ],
+      "dangling": false
+    }
+  ]
+}

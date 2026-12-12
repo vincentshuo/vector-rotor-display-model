@@ -1,0 +1,22 @@
+{
+  "reopen_warning": 0,
+  "loaded": 24,
+  "files_outside": [],
+  "equations_outside": [],
+  "forced_rebuild": true,
+  "resolved_equations": [
+    "VRQ_P01_Body_CoreFrame.SLDPRT",
+    "VRQ_P02_Body_Lower.SLDPRT",
+    "VRQ_P03_Body_Upper.SLDPRT",
+    "VRQ_P04_Top_CenterCap.SLDPRT",
+    "VRQ_P11_Skid_Bridge.SLDPRT",
+    "VRQ_P10_LandingSkid.SLDPRT",
+    "VRQ_P05_Arm.SLDPRT",
+    "VRQ_P06_TiltPod_Body.SLDPRT",
+    "VRQ_P07_Motor_Dummy.SLDPRT",
+    "VRQ_P08A_Prop_CW.SLDPRT",
+    "VRQ_P09_Prop_Spinner.SLDPRT",
+    "VRQ_P08B_Prop_CCW.SLDPRT"
+  ],
+  "rebuild": true
+}
