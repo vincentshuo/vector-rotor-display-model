@@ -1,132 +1,140 @@
 {
-  "status": "pass",
-  "sketches": [
-    {
-      "status": "pass",
-      "constrained_status": 3,
-      "dimension_count": 2,
-      "relation_count": 3,
-      "fix_count": 0,
-      "dimension_names": [
-        "D1@草图1",
-        "D2@草图1"
-      ],
-      "errors": [],
-      "name": "草图1",
-      "consumed_by": [
-        "Rotor hub diameter 13"
-      ],
-      "dangling": false
-    },
-    {
-      "status": "pass",
-      "constrained_status": 3,
-      "dimension_count": 2,
-      "relation_count": 3,
-      "fix_count": 0,
-      "dimension_names": [
-        "D1@草图2",
-        "D2@草图2"
-      ],
-      "errors": [],
-      "name": "草图2",
-      "consumed_by": [
-        "Centre bore diameter 5.05"
-      ],
-      "dangling": false
-    },
-    {
-      "status": "pass",
-      "constrained_status": 3,
-      "dimension_count": 2,
-      "relation_count": 3,
-      "fix_count": 0,
-      "dimension_names": [
-        "D1@草图3",
-        "D2@草图3"
-      ],
-      "errors": [],
-      "name": "草图3",
-      "consumed_by": [
-        "Shallow spinner seat"
-      ],
-      "dangling": false
-    },
-    {
-      "status": "pass",
-      "constrained_status": 3,
-      "dimension_count": 5,
-      "relation_count": 5,
-      "fix_count": 0,
-      "dimension_names": [
-        "D1@Blade foil at Z 6.20",
-        "D2@Blade foil at Z 6.20",
-        "D3@Blade foil at Z 6.20",
-        "D4@Blade foil at Z 6.20",
-        "D5@Blade foil at Z 6.20"
-      ],
-      "errors": [],
-      "name": "Blade foil at Z 6.20",
-      "consumed_by": [
-        "Three-station blade loft"
-      ],
-      "dangling": false
-    },
-    {
-      "status": "pass",
-      "constrained_status": 3,
-      "dimension_count": 5,
-      "relation_count": 5,
-      "fix_count": 0,
-      "dimension_names": [
-        "D1@Blade foil at Z 28.00",
-        "D2@Blade foil at Z 28.00",
-        "D3@Blade foil at Z 28.00",
-        "D4@Blade foil at Z 28.00",
-        "D5@Blade foil at Z 28.00"
-      ],
-      "errors": [],
-      "name": "Blade foil at Z 28.00",
-      "consumed_by": [
-        "Three-station blade loft"
-      ],
-      "dangling": false
-    },
-    {
-      "status": "pass",
-      "constrained_status": 3,
-      "dimension_count": 5,
-      "relation_count": 5,
-      "fix_count": 0,
-      "dimension_names": [
-        "D1@Blade foil at Z 49.50",
-        "D2@Blade foil at Z 49.50",
-        "D3@Blade foil at Z 49.50",
-        "D4@Blade foil at Z 49.50",
-        "D5@Blade foil at Z 49.50"
-      ],
-      "errors": [],
-      "name": "Blade foil at Z 49.50",
-      "consumed_by": [
-        "Three-station blade loft"
-      ],
-      "dangling": false
-    },
-    {
-      "status": "pass",
-      "constrained_status": 3,
-      "dimension_count": 1,
-      "relation_count": 2,
-      "fix_count": 0,
-      "dimension_names": [
-        "D1@草图7"
-      ],
-      "errors": [],
-      "name": "草图7",
-      "consumed_by": [
-        "Blade root running-clearance relief"
-      ],
-      "dangling": false
-    }
-  ]
+  "part": "VRQ_P08B_Prop_CCW",
+  "rgb": [
+    38,
+    42,
+    48
+  ],
+  "sketches": {
+    "status": "pass",
+    "sketches": [
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 2,
+        "relation_count": 3,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@\u8349\u56fe1",
+          "D2@\u8349\u56fe1"
+        ],
+        "errors": [],
+        "name": "\u8349\u56fe1",
+        "consumed_by": [
+          "Rotor hub diameter 13"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 2,
+        "relation_count": 3,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@\u8349\u56fe2",
+          "D2@\u8349\u56fe2"
+        ],
+        "errors": [],
+        "name": "\u8349\u56fe2",
+        "consumed_by": [
+          "Centre bore diameter 5.05"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 2,
+        "relation_count": 3,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@\u8349\u56fe3",
+          "D2@\u8349\u56fe3"
+        ],
+        "errors": [],
+        "name": "\u8349\u56fe3",
+        "consumed_by": [
+          "Shallow spinner seat"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 5,
+        "relation_count": 5,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@Blade foil at Z 6.20",
+          "D2@Blade foil at Z 6.20",
+          "D3@Blade foil at Z 6.20",
+          "D4@Blade foil at Z 6.20",
+          "D5@Blade foil at Z 6.20"
+        ],
+        "errors": [],
+        "name": "Blade foil at Z 6.20",
+        "consumed_by": [
+          "Three-station blade loft"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 5,
+        "relation_count": 5,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@Blade foil at Z 28.00",
+          "D2@Blade foil at Z 28.00",
+          "D3@Blade foil at Z 28.00",
+          "D4@Blade foil at Z 28.00",
+          "D5@Blade foil at Z 28.00"
+        ],
+        "errors": [],
+        "name": "Blade foil at Z 28.00",
+        "consumed_by": [
+          "Three-station blade loft"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 5,
+        "relation_count": 5,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@Blade foil at Z 49.50",
+          "D2@Blade foil at Z 49.50",
+          "D3@Blade foil at Z 49.50",
+          "D4@Blade foil at Z 49.50",
+          "D5@Blade foil at Z 49.50"
+        ],
+        "errors": [],
+        "name": "Blade foil at Z 49.50",
+        "consumed_by": [
+          "Three-station blade loft"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 1,
+        "relation_count": 2,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@\u8349\u56fe7"
+        ],
+        "errors": [],
+        "name": "\u8349\u56fe7",
+        "consumed_by": [
+          "Blade root running-clearance relief"
+        ],
+        "dangling": false
+      }
+    ]
+  }
 }

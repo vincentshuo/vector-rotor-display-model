@@ -1,6 +1,6 @@
 {
   "status": "pass",
-  "count": 12,
+  "count": 13,
   "parts": [
     {
       "part": "VRQ_P01_Body_CoreFrame.SLDPRT",
@@ -395,19 +395,19 @@
       "status": "pass",
       "solid_bodies": 1,
       "bbox_mm": [
-        -36.00000000000073,
-        -17.0,
         -36.0,
-        36.00000000000061,
+        -20.5,
+        -36.0,
+        36.0,
         -10.5,
-        36.000000000000185
+        47.0
       ],
       "size_mm": [
-        72.00000000000134,
-        6.500000000000001,
-        72.00000000000017
+        72.0,
+        10.0,
+        82.99999999999999
       ],
-      "volume_mm3": 19606.484839504483,
+      "volume_mm3": 21041.27855827047,
       "sketches": {
         "status": "pass",
         "sketches": [
@@ -426,26 +426,85 @@
             "errors": [],
             "name": "草图1",
             "consumed_by": [
-              "Lower shell base plate"
+              "Recessed shadow reveal"
             ],
             "dangling": false
           },
           {
             "status": "pass",
             "constrained_status": 3,
-            "dimension_count": 4,
-            "relation_count": 19,
+            "dimension_count": 24,
+            "relation_count": 24,
             "fix_count": 0,
             "dimension_names": [
+              "D10@草图2",
+              "D11@草图2",
+              "D12@草图2",
+              "D13@草图2",
+              "D14@草图2",
+              "D15@草图2",
+              "D16@草图2",
+              "D17@草图2",
+              "D18@草图2",
+              "D19@草图2",
               "D1@草图2",
+              "D20@草图2",
+              "D21@草图2",
+              "D22@草图2",
+              "D23@草图2",
+              "D24@草图2",
               "D2@草图2",
               "D3@草图2",
-              "D4@草图2"
+              "D4@草图2",
+              "D5@草图2",
+              "D6@草图2",
+              "D7@草图2",
+              "D8@草图2",
+              "D9@草图2"
             ],
             "errors": [],
             "name": "草图2",
             "consumed_by": [
-              "45 degree lower perimeter bevel"
+              "Swept arrow skin"
+            ],
+            "dangling": false
+          },
+          {
+            "status": "pass",
+            "constrained_status": 3,
+            "dimension_count": 24,
+            "relation_count": 24,
+            "fix_count": 0,
+            "dimension_names": [
+              "D10@草图3",
+              "D11@草图3",
+              "D12@草图3",
+              "D13@草图3",
+              "D14@草图3",
+              "D15@草图3",
+              "D16@草图3",
+              "D17@草图3",
+              "D18@草图3",
+              "D19@草图3",
+              "D1@草图3",
+              "D20@草图3",
+              "D21@草图3",
+              "D22@草图3",
+              "D23@草图3",
+              "D24@草图3",
+              "D2@草图3",
+              "D3@草图3",
+              "D4@草图3",
+              "D5@草图3",
+              "D6@草图3",
+              "D7@草图3",
+              "D8@草图3",
+              "D9@草图3"
+            ],
+            "errors": [],
+            "name": "草图3",
+            "consumed_by": [
+              "Perimeter light break"
             ],
             "dangling": false
           },
@@ -456,14 +515,14 @@
             "relation_count": 6,
             "fix_count": 0,
             "dimension_names": [
-              "D1@草图3",
-              "D2@草图3",
-              "D3@草图3",
-              "D4@草图3",
-              "D5@草图3"
+              "D1@草图4",
+              "D2@草图4",
+              "D3@草图4",
+              "D4@草图4",
+              "D5@草图4"
             ],
             "errors": [],
-            "name": "草图3",
+            "name": "草图4",
             "consumed_by": [
               "Pair of locating pins"
             ],
@@ -476,72 +535,9 @@
             "relation_count": 24,
             "fix_count": 0,
             "dimension_names": [
-              "D1@草图4",
-              "D2@草图4",
-              "D3@草图4",
-              "D4@草图4",
-              "D5@草图4",
-              "D6@草图4",
-              "D7@草图4",
-              "D8@草图4",
-              "D9@草图4"
-            ],
-            "errors": [],
-            "name": "草图4",
-            "consumed_by": [
-              "Eight M3 through holes"
-            ],
-            "dangling": false
-          },
-          {
-            "status": "pass",
-            "constrained_status": 3,
-            "dimension_count": 48,
-            "relation_count": 48,
-            "fix_count": 0,
-            "dimension_names": [
-              "D10@草图5",
-              "D11@草图5",
-              "D12@草图5",
-              "D13@草图5",
-              "D14@草图5",
-              "D15@草图5",
-              "D16@草图5",
-              "D17@草图5",
-              "D18@草图5",
-              "D19@草图5",
               "D1@草图5",
-              "D20@草图5",
-              "D21@草图5",
-              "D22@草图5",
-              "D23@草图5",
-              "D24@草图5",
-              "D25@草图5",
-              "D26@草图5",
-              "D27@草图5",
-              "D28@草图5",
-              "D29@草图5",
               "D2@草图5",
-              "D30@草图5",
-              "D31@草图5",
-              "D32@草图5",
-              "D33@草图5",
-              "D34@草图5",
-              "D35@草图5",
-              "D36@草图5",
-              "D37@草图5",
-              "D38@草图5",
-              "D39@草图5",
               "D3@草图5",
-              "D40@草图5",
-              "D41@草图5",
-              "D42@草图5",
-              "D43@草图5",
-              "D44@草图5",
-              "D45@草图5",
-              "D46@草图5",
-              "D47@草图5",
-              "D48@草图5",
               "D4@草图5",
               "D5@草图5",
               "D6@草图5",
@@ -552,7 +548,7 @@
             "errors": [],
             "name": "草图5",
             "consumed_by": [
-              "Shell nut capture pockets"
+              "Eight through holes"
             ],
             "dangling": false
           },
@@ -615,231 +611,15 @@
             "errors": [],
             "name": "草图6",
             "consumed_by": [
-              "36 mm base nut pockets"
+              "Shell nut seats"
             ],
             "dangling": false
           },
           {
             "status": "pass",
             "constrained_status": 3,
-            "dimension_count": 1,
-            "relation_count": 2,
-            "fix_count": 0,
-            "dimension_names": [
-              "D1@草图7"
-            ],
-            "errors": [],
-            "name": "草图7",
-            "consumed_by": [
-              "Decorative underside recess"
-            ],
-            "dangling": false
-          }
-        ]
-      },
-      "standard_features": [
-        {
-          "name": "Lower shell base plate",
-          "native_kind": "Extrusion",
-          "kind": "Extrusion",
-          "error": 0,
-          "warning": false
-        },
-        {
-          "name": "45 degree lower perimeter bevel",
-          "native_kind": "ICE",
-          "kind": "Boss",
-          "error": 0,
-          "warning": false
-        },
-        {
-          "name": "Pair of locating pins",
-          "native_kind": "ICE",
-          "kind": "Boss",
-          "error": 0,
-          "warning": false
-        },
-        {
-          "name": "Eight M3 through holes",
-          "native_kind": "ICE",
-          "kind": "Cut",
-          "error": 0,
-          "warning": false
-        },
-        {
-          "name": "Shell nut capture pockets",
-          "native_kind": "ICE",
-          "kind": "Cut",
-          "error": 0,
-          "warning": false
-        },
-        {
-          "name": "36 mm base nut pockets",
-          "native_kind": "ICE",
-          "kind": "Cut",
-          "error": 0,
-          "warning": false
-        },
-        {
-          "name": "Decorative underside recess",
-          "native_kind": "ICE",
-          "kind": "Cut",
-          "error": 0,
-          "warning": false
-        }
-      ],
-      "rollback": null,
-      "equations": {
-        "linked": true,
-        "file": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\equations.txt",
-        "count": 15
-      },
-      "desk_contact_ok": true
-    },
-    {
-      "part": "VRQ_P03_Body_Upper.SLDPRT",
-      "status": "pass",
-      "solid_bodies": 1,
-      "bbox_mm": [
-        -36.00000000000073,
-        10.5,
-        -36.0,
-        36.00000000000061,
-        18.2,
-        36.000000000000185
-      ],
-      "size_mm": [
-        72.00000000000134,
-        7.7,
-        72.00000000000017
-      ],
-      "volume_mm3": 18426.01188920373,
-      "sketches": {
-        "status": "pass",
-        "sketches": [
-          {
-            "status": "pass",
-            "constrained_status": 3,
-            "dimension_count": 4,
-            "relation_count": 19,
-            "fix_count": 0,
-            "dimension_names": [
-              "D1@草图1",
-              "D2@草图1",
-              "D3@草图1",
-              "D4@草图1"
-            ],
-            "errors": [],
-            "name": "草图1",
-            "consumed_by": [
-              "Upper shell base plate"
-            ],
-            "dangling": false
-          },
-          {
-            "status": "pass",
-            "constrained_status": 3,
-            "dimension_count": 4,
-            "relation_count": 19,
-            "fix_count": 0,
-            "dimension_names": [
-              "D1@草图2",
-              "D2@草图2",
-              "D3@草图2",
-              "D4@草图2"
-            ],
-            "errors": [],
-            "name": "草图2",
-            "consumed_by": [
-              "45 degree upper perimeter bevel"
-            ],
-            "dangling": false
-          },
-          {
-            "status": "pass",
-            "constrained_status": 3,
-            "dimension_count": 5,
-            "relation_count": 6,
-            "fix_count": 0,
-            "dimension_names": [
-              "D1@草图3",
-              "D2@草图3",
-              "D3@草图3",
-              "D4@草图3",
-              "D5@草图3"
-            ],
-            "errors": [],
-            "name": "草图3",
-            "consumed_by": [
-              "Pair of locating pins"
-            ],
-            "dangling": false
-          },
-          {
-            "status": "pass",
-            "constrained_status": 3,
-            "dimension_count": 9,
-            "relation_count": 20,
-            "fix_count": 0,
-            "dimension_names": [
-              "D1@草图4",
-              "D2@草图4",
-              "D3@草图4",
-              "D4@草图4",
-              "D5@草图4",
-              "D6@草图4",
-              "D7@草图4",
-              "D8@草图4",
-              "D9@草图4"
-            ],
-            "errors": [],
-            "name": "草图4",
-            "consumed_by": [
-              "Centre opening and six M3 through holes"
-            ],
-            "dangling": false
-          },
-          {
-            "status": "pass",
-            "constrained_status": 3,
-            "dimension_count": 1,
-            "relation_count": 2,
-            "fix_count": 0,
-            "dimension_names": [
-              "D1@草图5"
-            ],
-            "errors": [],
-            "name": "草图5",
-            "consumed_by": [
-              "30 mm cover seat"
-            ],
-            "dangling": false
-          },
-          {
-            "status": "pass",
-            "constrained_status": 3,
-            "dimension_count": 5,
-            "relation_count": 12,
-            "fix_count": 0,
-            "dimension_names": [
-              "D1@草图6",
-              "D2@草图6",
-              "D3@草图6",
-              "D4@草图6",
-              "D5@草图6"
-            ],
-            "errors": [],
-            "name": "草图6",
-            "consumed_by": [
-              "Four shell screw head seats"
-            ],
-            "dangling": false
-          },
-          {
-            "status": "pass",
-            "constrained_status": 3,
-            "dimension_count": 32,
-            "relation_count": 32,
+            "dimension_count": 48,
+            "relation_count": 48,
             "fix_count": 0,
             "dimension_names": [
               "D10@草图7",
@@ -867,7 +647,23 @@
               "D30@草图7",
               "D31@草图7",
               "D32@草图7",
+              "D33@草图7",
+              "D34@草图7",
+              "D35@草图7",
+              "D36@草图7",
+              "D37@草图7",
+              "D38@草图7",
+              "D39@草图7",
               "D3@草图7",
+              "D40@草图7",
+              "D41@草图7",
+              "D42@草图7",
+              "D43@草图7",
+              "D44@草图7",
+              "D45@草图7",
+              "D46@草图7",
+              "D47@草图7",
+              "D48@草图7",
               "D4@草图7",
               "D5@草图7",
               "D6@草图7",
@@ -878,7 +674,62 @@
             "errors": [],
             "name": "草图7",
             "consumed_by": [
-              "Four radial shell ribs"
+              "Quick release nut seats"
+            ],
+            "dangling": false
+          },
+          {
+            "status": "pass",
+            "constrained_status": 3,
+            "dimension_count": 40,
+            "relation_count": 40,
+            "fix_count": 0,
+            "dimension_names": [
+              "D10@草图8",
+              "D11@草图8",
+              "D12@草图8",
+              "D13@草图8",
+              "D14@草图8",
+              "D15@草图8",
+              "D16@草图8",
+              "D17@草图8",
+              "D18@草图8",
+              "D19@草图8",
+              "D1@草图8",
+              "D20@草图8",
+              "D21@草图8",
+              "D22@草图8",
+              "D23@草图8",
+              "D24@草图8",
+              "D25@草图8",
+              "D26@草图8",
+              "D27@草图8",
+              "D28@草图8",
+              "D29@草图8",
+              "D2@草图8",
+              "D30@草图8",
+              "D31@草图8",
+              "D32@草图8",
+              "D33@草图8",
+              "D34@草图8",
+              "D35@草图8",
+              "D36@草图8",
+              "D37@草图8",
+              "D38@草图8",
+              "D39@草图8",
+              "D3@草图8",
+              "D40@草图8",
+              "D4@草图8",
+              "D5@草图8",
+              "D6@草图8",
+              "D7@草图8",
+              "D8@草图8",
+              "D9@草图8"
+            ],
+            "errors": [],
+            "name": "草图8",
+            "consumed_by": [
+              "Four low skid pads"
             ],
             "dangling": false
           }
@@ -886,14 +737,21 @@
       },
       "standard_features": [
         {
-          "name": "Upper shell base plate",
+          "name": "Recessed shadow reveal",
           "native_kind": "Extrusion",
           "kind": "Extrusion",
           "error": 0,
           "warning": false
         },
         {
-          "name": "45 degree upper perimeter bevel",
+          "name": "Swept arrow skin",
+          "native_kind": "ICE",
+          "kind": "Boss",
+          "error": 0,
+          "warning": false
+        },
+        {
+          "name": "Perimeter light break",
           "native_kind": "ICE",
           "kind": "Boss",
           "error": 0,
@@ -907,30 +765,351 @@
           "warning": false
         },
         {
-          "name": "Centre opening and six M3 through holes",
+          "name": "Eight through holes",
           "native_kind": "ICE",
           "kind": "Cut",
           "error": 0,
           "warning": false
         },
         {
-          "name": "30 mm cover seat",
+          "name": "Shell nut seats",
           "native_kind": "ICE",
           "kind": "Cut",
           "error": 0,
           "warning": false
         },
         {
-          "name": "Four shell screw head seats",
+          "name": "Quick release nut seats",
           "native_kind": "ICE",
           "kind": "Cut",
           "error": 0,
           "warning": false
         },
         {
-          "name": "Four radial shell ribs",
+          "name": "Four low skid pads",
           "native_kind": "ICE",
           "kind": "Boss",
+          "error": 0,
+          "warning": false
+        }
+      ],
+      "rollback": null,
+      "equations": {
+        "linked": true,
+        "file": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\equations.txt",
+        "count": 15
+      },
+      "desk_contact_ok": true
+    },
+    {
+      "part": "VRQ_P03_Body_Upper.SLDPRT",
+      "status": "pass",
+      "solid_bodies": 1,
+      "bbox_mm": [
+        -36.0,
+        10.5,
+        -36.0,
+        36.0,
+        17.0,
+        47.0
+      ],
+      "size_mm": [
+        72.0,
+        6.500000000000001,
+        82.99999999999999
+      ],
+      "volume_mm3": 16520.064790563563,
+      "sketches": {
+        "status": "pass",
+        "sketches": [
+          {
+            "status": "pass",
+            "constrained_status": 3,
+            "dimension_count": 4,
+            "relation_count": 19,
+            "fix_count": 0,
+            "dimension_names": [
+              "D1@草图1",
+              "D2@草图1",
+              "D3@草图1",
+              "D4@草图1"
+            ],
+            "errors": [],
+            "name": "草图1",
+            "consumed_by": [
+              "Recessed shadow reveal"
+            ],
+            "dangling": false
+          },
+          {
+            "status": "pass",
+            "constrained_status": 3,
+            "dimension_count": 24,
+            "relation_count": 24,
+            "fix_count": 0,
+            "dimension_names": [
+              "D10@草图2",
+              "D11@草图2",
+              "D12@草图2",
+              "D13@草图2",
+              "D14@草图2",
+              "D15@草图2",
+              "D16@草图2",
+              "D17@草图2",
+              "D18@草图2",
+              "D19@草图2",
+              "D1@草图2",
+              "D20@草图2",
+              "D21@草图2",
+              "D22@草图2",
+              "D23@草图2",
+              "D24@草图2",
+              "D2@草图2",
+              "D3@草图2",
+              "D4@草图2",
+              "D5@草图2",
+              "D6@草图2",
+              "D7@草图2",
+              "D8@草图2",
+              "D9@草图2"
+            ],
+            "errors": [],
+            "name": "草图2",
+            "consumed_by": [
+              "Swept arrow skin"
+            ],
+            "dangling": false
+          },
+          {
+            "status": "pass",
+            "constrained_status": 3,
+            "dimension_count": 24,
+            "relation_count": 24,
+            "fix_count": 0,
+            "dimension_names": [
+              "D10@草图3",
+              "D11@草图3",
+              "D12@草图3",
+              "D13@草图3",
+              "D14@草图3",
+              "D15@草图3",
+              "D16@草图3",
+              "D17@草图3",
+              "D18@草图3",
+              "D19@草图3",
+              "D1@草图3",
+              "D20@草图3",
+              "D21@草图3",
+              "D22@草图3",
+              "D23@草图3",
+              "D24@草图3",
+              "D2@草图3",
+              "D3@草图3",
+              "D4@草图3",
+              "D5@草图3",
+              "D6@草图3",
+              "D7@草图3",
+              "D8@草图3",
+              "D9@草图3"
+            ],
+            "errors": [],
+            "name": "草图3",
+            "consumed_by": [
+              "Perimeter light break"
+            ],
+            "dangling": false
+          },
+          {
+            "status": "pass",
+            "constrained_status": 3,
+            "dimension_count": 5,
+            "relation_count": 6,
+            "fix_count": 0,
+            "dimension_names": [
+              "D1@草图4",
+              "D2@草图4",
+              "D3@草图4",
+              "D4@草图4",
+              "D5@草图4"
+            ],
+            "errors": [],
+            "name": "草图4",
+            "consumed_by": [
+              "Pair of locating pins"
+            ],
+            "dangling": false
+          },
+          {
+            "status": "pass",
+            "constrained_status": 3,
+            "dimension_count": 8,
+            "relation_count": 21,
+            "fix_count": 0,
+            "dimension_names": [
+              "D1@草图5",
+              "D2@草图5",
+              "D3@草图5",
+              "D4@草图5",
+              "D5@草图5",
+              "D6@草图5",
+              "D7@草图5",
+              "D8@草图5"
+            ],
+            "errors": [],
+            "name": "草图5",
+            "consumed_by": [
+              "Central port and fasteners"
+            ],
+            "dangling": false
+          },
+          {
+            "status": "pass",
+            "constrained_status": 3,
+            "dimension_count": 1,
+            "relation_count": 2,
+            "fix_count": 0,
+            "dimension_names": [
+              "D1@草图6"
+            ],
+            "errors": [],
+            "name": "草图6",
+            "consumed_by": [
+              "Recess for identity disc"
+            ],
+            "dangling": false
+          },
+          {
+            "status": "pass",
+            "constrained_status": 3,
+            "dimension_count": 6,
+            "relation_count": 12,
+            "fix_count": 0,
+            "dimension_names": [
+              "D1@草图7",
+              "D2@草图7",
+              "D3@草图7",
+              "D4@草图7",
+              "D5@草图7",
+              "D6@草图7"
+            ],
+            "errors": [],
+            "name": "草图7",
+            "consumed_by": [
+              "Shell counterbores"
+            ],
+            "dangling": false
+          },
+          {
+            "status": "pass",
+            "constrained_status": 3,
+            "dimension_count": 40,
+            "relation_count": 40,
+            "fix_count": 0,
+            "dimension_names": [
+              "D10@草图8",
+              "D11@草图8",
+              "D12@草图8",
+              "D13@草图8",
+              "D14@草图8",
+              "D15@草图8",
+              "D16@草图8",
+              "D17@草图8",
+              "D18@草图8",
+              "D19@草图8",
+              "D1@草图8",
+              "D20@草图8",
+              "D21@草图8",
+              "D22@草图8",
+              "D23@草图8",
+              "D24@草图8",
+              "D25@草图8",
+              "D26@草图8",
+              "D27@草图8",
+              "D28@草图8",
+              "D29@草图8",
+              "D2@草图8",
+              "D30@草图8",
+              "D31@草图8",
+              "D32@草图8",
+              "D33@草图8",
+              "D34@草图8",
+              "D35@草图8",
+              "D36@草图8",
+              "D37@草图8",
+              "D38@草图8",
+              "D39@草图8",
+              "D3@草图8",
+              "D40@草图8",
+              "D4@草图8",
+              "D5@草图8",
+              "D6@草图8",
+              "D7@草图8",
+              "D8@草图8",
+              "D9@草图8"
+            ],
+            "errors": [],
+            "name": "草图8",
+            "consumed_by": [
+              "Four diagonal observation apertures"
+            ],
+            "dangling": false
+          }
+        ]
+      },
+      "standard_features": [
+        {
+          "name": "Recessed shadow reveal",
+          "native_kind": "Extrusion",
+          "kind": "Extrusion",
+          "error": 0,
+          "warning": false
+        },
+        {
+          "name": "Swept arrow skin",
+          "native_kind": "ICE",
+          "kind": "Boss",
+          "error": 0,
+          "warning": false
+        },
+        {
+          "name": "Perimeter light break",
+          "native_kind": "ICE",
+          "kind": "Boss",
+          "error": 0,
+          "warning": false
+        },
+        {
+          "name": "Pair of locating pins",
+          "native_kind": "ICE",
+          "kind": "Boss",
+          "error": 0,
+          "warning": false
+        },
+        {
+          "name": "Central port and fasteners",
+          "native_kind": "ICE",
+          "kind": "Cut",
+          "error": 0,
+          "warning": false
+        },
+        {
+          "name": "Recess for identity disc",
+          "native_kind": "ICE",
+          "kind": "Cut",
+          "error": 0,
+          "warning": false
+        },
+        {
+          "name": "Shell counterbores",
+          "native_kind": "ICE",
+          "kind": "Cut",
+          "error": 0,
+          "warning": false
+        },
+        {
+          "name": "Four diagonal observation apertures",
+          "native_kind": "ICE",
+          "kind": "Cut",
           "error": 0,
           "warning": false
         }
@@ -960,7 +1139,7 @@
         8.0,
         29.85
       ],
-      "volume_mm3": 3496.3635038839016,
+      "volume_mm3": 3500.8757427882556,
       "sketches": {
         "status": "pass",
         "sketches": [
@@ -1051,18 +1230,65 @@
           {
             "status": "pass",
             "constrained_status": 3,
-            "dimension_count": 3,
-            "relation_count": 6,
+            "dimension_count": 2,
+            "relation_count": 7,
             "fix_count": 0,
             "dimension_names": [
               "D1@草图6",
-              "D2@草图6",
-              "D3@草图6"
+              "D2@草图6"
             ],
             "errors": [],
             "name": "草图6",
             "consumed_by": [
-              "VR-QUAD B1 engraving"
+              "VR-QUAD V2 engraving"
+            ],
+            "dangling": false
+          },
+          {
+            "status": "pass",
+            "constrained_status": 3,
+            "dimension_count": 2,
+            "relation_count": 7,
+            "fix_count": 0,
+            "dimension_names": [
+              "D1@草图7",
+              "D2@草图7"
+            ],
+            "errors": [],
+            "name": "草图7",
+            "consumed_by": [
+              "Series V2"
+            ],
+            "dangling": false
+          },
+          {
+            "status": "pass",
+            "constrained_status": 3,
+            "dimension_count": 16,
+            "relation_count": 16,
+            "fix_count": 0,
+            "dimension_names": [
+              "D10@草图8",
+              "D11@草图8",
+              "D12@草图8",
+              "D13@草图8",
+              "D14@草图8",
+              "D15@草图8",
+              "D16@草图8",
+              "D1@草图8",
+              "D2@草图8",
+              "D3@草图8",
+              "D4@草图8",
+              "D5@草图8",
+              "D6@草图8",
+              "D7@草图8",
+              "D8@草图8",
+              "D9@草图8"
+            ],
+            "errors": [],
+            "name": "草图8",
+            "consumed_by": [
+              "Flanking index cuts"
             ],
             "dangling": false
           }
@@ -1105,7 +1331,21 @@
           "warning": false
         },
         {
-          "name": "VR-QUAD B1 engraving",
+          "name": "VR-QUAD V2 engraving",
+          "native_kind": "ICE",
+          "kind": "Cut",
+          "error": 0,
+          "warning": false
+        },
+        {
+          "name": "Series V2",
+          "native_kind": "ICE",
+          "kind": "Cut",
+          "error": 0,
+          "warning": false
+        },
+        {
+          "name": "Flanking index cuts",
           "native_kind": "ICE",
           "kind": "Cut",
           "error": 0,
@@ -1126,18 +1366,18 @@
       "solid_bodies": 1,
       "bbox_mm": [
         -1.800000000000003,
-        -16.0,
-        -16.0,
+        -12.0,
+        -15.0,
         54.0,
-        16.0,
-        16.0
+        15.0,
+        15.0
       ],
       "size_mm": [
         55.800000000000004,
-        32.0,
-        32.0
+        27.0,
+        30.0
       ],
-      "volume_mm3": 12971.441354778728,
+      "volume_mm3": 11834.305440978978,
       "sketches": {
         "status": "pass",
         "sketches": [
@@ -1228,17 +1468,24 @@
             "errors": [],
             "name": "草图4",
             "consumed_by": [
-              "Two truss web windows"
+              "Converging spar facets"
             ],
             "dangling": false
           },
           {
             "status": "pass",
             "constrained_status": 3,
-            "dimension_count": 8,
-            "relation_count": 21,
+            "dimension_count": 16,
+            "relation_count": 16,
             "fix_count": 0,
             "dimension_names": [
+              "D10@草图5",
+              "D11@草图5",
+              "D12@草图5",
+              "D13@草图5",
+              "D14@草图5",
+              "D15@草图5",
+              "D16@草图5",
               "D1@草图5",
               "D2@草图5",
               "D3@草图5",
@@ -1246,12 +1493,55 @@
               "D5@草图5",
               "D6@草图5",
               "D7@草图5",
-              "D8@草图5"
+              "D8@草图5",
+              "D9@草图5"
             ],
             "errors": [],
             "name": "草图5",
             "consumed_by": [
+              "Two truss web windows"
+            ],
+            "dangling": false
+          },
+          {
+            "status": "pass",
+            "constrained_status": 3,
+            "dimension_count": 9,
+            "relation_count": 21,
+            "fix_count": 0,
+            "dimension_names": [
+              "D1@草图6",
+              "D2@草图6",
+              "D3@草图6",
+              "D4@草图6",
+              "D5@草图6",
+              "D6@草图6",
+              "D7@草图6",
+              "D8@草图6",
+              "D9@草图6"
+            ],
+            "errors": [],
+            "name": "草图6",
+            "consumed_by": [
               "Stepped journal and dial blank"
+            ],
+            "dangling": false
+          },
+          {
+            "status": "pass",
+            "constrained_status": 3,
+            "dimension_count": 3,
+            "relation_count": 11,
+            "fix_count": 0,
+            "dimension_names": [
+              "D1@草图7",
+              "D2@草图7",
+              "D3@草图7"
+            ],
+            "errors": [],
+            "name": "草图7",
+            "consumed_by": [
+              "Crescent lower relief R12"
             ],
             "dangling": false
           },
@@ -1262,12 +1552,12 @@
             "relation_count": 10,
             "fix_count": 0,
             "dimension_names": [
-              "D1@草图6",
-              "D2@草图6",
-              "D3@草图6"
+              "D1@草图8",
+              "D2@草图8",
+              "D3@草图8"
             ],
             "errors": [],
-            "name": "草图6",
+            "name": "草图8",
             "consumed_by": [
               "20 degree mechanical stop"
             ],
@@ -1280,12 +1570,12 @@
             "relation_count": 12,
             "fix_count": 0,
             "dimension_names": [
-              "D1@草图7",
-              "D2@草图7",
-              "D3@草图7"
+              "D1@草图9",
+              "D2@草图9",
+              "D3@草图9"
             ],
             "errors": [],
-            "name": "草图7",
+            "name": "草图9",
             "consumed_by": [
               "DIN 985 underside insertion channel"
             ],
@@ -1298,28 +1588,28 @@
             "relation_count": 87,
             "fix_count": 0,
             "dimension_names": [
-              "D10@草图8",
-              "D11@草图8",
-              "D12@草图8",
-              "D13@草图8",
-              "D14@草图8",
-              "D15@草图8",
-              "D16@草图8",
-              "D17@草图8",
-              "D18@草图8",
-              "D19@草图8",
-              "D1@草图8",
-              "D2@草图8",
-              "D3@草图8",
-              "D4@草图8",
-              "D5@草图8",
-              "D6@草图8",
-              "D7@草图8",
-              "D8@草图8",
-              "D9@草图8"
+              "D10@草图10",
+              "D11@草图10",
+              "D12@草图10",
+              "D13@草图10",
+              "D14@草图10",
+              "D15@草图10",
+              "D16@草图10",
+              "D17@草图10",
+              "D18@草图10",
+              "D19@草图10",
+              "D1@草图10",
+              "D2@草图10",
+              "D3@草图10",
+              "D4@草图10",
+              "D5@草图10",
+              "D6@草图10",
+              "D7@草图10",
+              "D8@草图10",
+              "D9@草图10"
             ],
             "errors": [],
-            "name": "草图8",
+            "name": "草图10",
             "consumed_by": [
               "Seven engraved dial graduations"
             ],
@@ -1332,13 +1622,13 @@
             "relation_count": 8,
             "fix_count": 0,
             "dimension_names": [
-              "D1@草图9",
-              "D2@草图9",
-              "D3@草图9",
-              "D4@草图9"
+              "D1@草图11",
+              "D2@草图11",
+              "D3@草图11",
+              "D4@草图11"
             ],
             "errors": [],
-            "name": "草图9",
+            "name": "草图11",
             "consumed_by": [
               "Root access and flange through holes"
             ],
@@ -1351,12 +1641,12 @@
             "relation_count": 6,
             "fix_count": 0,
             "dimension_names": [
-              "D1@草图10",
-              "D2@草图10",
-              "D3@草图10"
+              "D1@草图12",
+              "D2@草图12",
+              "D3@草图12"
             ],
             "errors": [],
-            "name": "草图10",
+            "name": "草图12",
             "consumed_by": [
               "Flange screw head seats"
             ],
@@ -1387,6 +1677,13 @@
           "warning": false
         },
         {
+          "name": "Converging spar facets",
+          "native_kind": "ICE",
+          "kind": "Cut",
+          "error": 0,
+          "warning": false
+        },
+        {
           "name": "Two truss web windows",
           "native_kind": "ICE",
           "kind": "Cut",
@@ -1397,6 +1694,13 @@
           "name": "Stepped journal and dial blank",
           "native_kind": "Revolution",
           "kind": "Revolution",
+          "error": 0,
+          "warning": false
+        },
+        {
+          "name": "Crescent lower relief R12",
+          "native_kind": "ICE",
+          "kind": "Cut",
           "error": 0,
           "warning": false
         },
@@ -1465,7 +1769,7 @@
         25.499999999999996,
         23.999999999999993
       ],
-      "volume_mm3": 10152.23515298017,
+      "volume_mm3": 9412.959536921671,
       "sketches": {
         "status": "pass",
         "sketches": [
@@ -1625,19 +1929,59 @@
           {
             "status": "pass",
             "constrained_status": 3,
-            "dimension_count": 4,
-            "relation_count": 10,
+            "dimension_count": 24,
+            "relation_count": 24,
             "fix_count": 0,
             "dimension_names": [
+              "D10@草图9",
+              "D11@草图9",
+              "D12@草图9",
+              "D13@草图9",
+              "D14@草图9",
+              "D15@草图9",
+              "D16@草图9",
+              "D17@草图9",
+              "D18@草图9",
+              "D19@草图9",
               "D1@草图9",
+              "D20@草图9",
+              "D21@草图9",
+              "D22@草图9",
+              "D23@草图9",
+              "D24@草图9",
               "D2@草图9",
               "D3@草图9",
-              "D4@草图9"
+              "D4@草图9",
+              "D5@草图9",
+              "D6@草图9",
+              "D7@草图9",
+              "D8@草图9",
+              "D9@草图9"
             ],
             "errors": [],
             "name": "草图9",
             "consumed_by": [
-              "Expansion ear flat left"
+              "Four continuous stealth chines"
+            ],
+            "dangling": false
+          },
+          {
+            "status": "pass",
+            "constrained_status": 3,
+            "dimension_count": 5,
+            "relation_count": 29,
+            "fix_count": 0,
+            "dimension_names": [
+              "D1@草图10",
+              "D2@草图10",
+              "D3@草图10",
+              "D4@草图10",
+              "D5@草图10"
+            ],
+            "errors": [],
+            "name": "草图10",
+            "consumed_by": [
+              "Paired interface lands"
             ],
             "dangling": false
           },
@@ -1648,33 +1992,14 @@
             "relation_count": 6,
             "fix_count": 0,
             "dimension_names": [
-              "D1@草图10",
-              "D2@草图10",
-              "D3@草图10"
-            ],
-            "errors": [],
-            "name": "草图10",
-            "consumed_by": [
-              "Two blind pilot holes left"
-            ],
-            "dangling": false
-          },
-          {
-            "status": "pass",
-            "constrained_status": 3,
-            "dimension_count": 4,
-            "relation_count": 10,
-            "fix_count": 0,
-            "dimension_names": [
               "D1@草图11",
               "D2@草图11",
-              "D3@草图11",
-              "D4@草图11"
+              "D3@草图11"
             ],
             "errors": [],
             "name": "草图11",
             "consumed_by": [
-              "Expansion ear flat right"
+              "Two blind pilot holes left"
             ],
             "dangling": false
           },
@@ -1756,7 +2081,14 @@
           "warning": false
         },
         {
-          "name": "Expansion ear flat left",
+          "name": "Four continuous stealth chines",
+          "native_kind": "ICE",
+          "kind": "Cut",
+          "error": 0,
+          "warning": false
+        },
+        {
+          "name": "Paired interface lands",
           "native_kind": "ICE",
           "kind": "Cut",
           "error": 0,
@@ -1764,13 +2096,6 @@
         },
         {
           "name": "Two blind pilot holes left",
-          "native_kind": "ICE",
-          "kind": "Cut",
-          "error": 0,
-          "warning": false
-        },
-        {
-          "name": "Expansion ear flat right",
           "native_kind": "ICE",
           "kind": "Cut",
           "error": 0,
@@ -2678,31 +3003,31 @@
       "desk_contact_ok": true
     },
     {
-      "part": "VRQ_P10_LandingSkid.SLDPRT",
+      "part": "VRQ_P12_Stand_Base.SLDPRT",
       "status": "pass",
       "solid_bodies": 1,
       "bbox_mm": [
-        38.99999999999999,
         -65.0,
-        -58.0,
-        45.0,
-        -20.0,
-        58.0
+        -75.00000000000001,
+        -55.0,
+        65.0,
+        -65.0,
+        55.0
       ],
       "size_mm": [
-        6.000000000000005,
-        45.0,
-        116.0
+        130.0,
+        10.000000000000009,
+        110.0
       ],
-      "volume_mm3": 9226.635219956665,
+      "volume_mm3": 117836.09316023302,
       "sketches": {
         "status": "pass",
         "sketches": [
           {
             "status": "pass",
             "constrained_status": 3,
-            "dimension_count": 24,
-            "relation_count": 24,
+            "dimension_count": 16,
+            "relation_count": 16,
             "fix_count": 0,
             "dimension_names": [
               "D10@草图1",
@@ -2712,15 +3037,7 @@
               "D14@草图1",
               "D15@草图1",
               "D16@草图1",
-              "D17@草图1",
-              "D18@草图1",
-              "D19@草图1",
               "D1@草图1",
-              "D20@草图1",
-              "D21@草图1",
-              "D22@草图1",
-              "D23@草图1",
-              "D24@草图1",
               "D2@草图1",
               "D3@草图1",
               "D4@草图1",
@@ -2733,34 +3050,26 @@
             "errors": [],
             "name": "草图1",
             "consumed_by": [
-              "High-clearance ski outline"
+              "Asymmetric 30 degree plinth"
             ],
             "dangling": false
           },
           {
             "status": "pass",
             "constrained_status": 3,
-            "dimension_count": 12,
-            "relation_count": 12,
+            "dimension_count": 4,
+            "relation_count": 10,
             "fix_count": 0,
             "dimension_names": [
-              "D10@草图2",
-              "D11@草图2",
-              "D12@草图2",
               "D1@草图2",
               "D2@草图2",
               "D3@草图2",
-              "D4@草图2",
-              "D5@草图2",
-              "D6@草图2",
-              "D7@草图2",
-              "D8@草图2",
-              "D9@草图2"
+              "D4@草图2"
             ],
             "errors": [],
             "name": "草图2",
             "consumed_by": [
-              "Lightening window"
+              "Spine mortise"
             ],
             "dangling": false
           },
@@ -2779,7 +3088,7 @@
             "errors": [],
             "name": "草图3",
             "consumed_by": [
-              "Two horizontal M3 mounting holes"
+              "Two anchor holes"
             ],
             "dangling": false
           },
@@ -2798,7 +3107,24 @@
             "errors": [],
             "name": "草图4",
             "consumed_by": [
-              "Recessed side-leg screw heads"
+              "Deep anchor counterbores"
+            ],
+            "dangling": false
+          },
+          {
+            "status": "pass",
+            "constrained_status": 3,
+            "dimension_count": 2,
+            "relation_count": 8,
+            "fix_count": 0,
+            "dimension_names": [
+              "D1@草图5",
+              "D2@草图5"
+            ],
+            "errors": [],
+            "name": "草图5",
+            "consumed_by": [
+              "Front face V2 engraving"
             ],
             "dangling": false
           }
@@ -2806,28 +3132,35 @@
       },
       "standard_features": [
         {
-          "name": "High-clearance ski outline",
+          "name": "Asymmetric 30 degree plinth",
           "native_kind": "Extrusion",
           "kind": "Extrusion",
           "error": 0,
           "warning": false
         },
         {
-          "name": "Lightening window",
+          "name": "Spine mortise",
           "native_kind": "ICE",
           "kind": "Cut",
           "error": 0,
           "warning": false
         },
         {
-          "name": "Two horizontal M3 mounting holes",
+          "name": "Two anchor holes",
           "native_kind": "ICE",
           "kind": "Cut",
           "error": 0,
           "warning": false
         },
         {
-          "name": "Recessed side-leg screw heads",
+          "name": "Deep anchor counterbores",
+          "native_kind": "ICE",
+          "kind": "Cut",
+          "error": 0,
+          "warning": false
+        },
+        {
+          "name": "Front face V2 engraving",
           "native_kind": "ICE",
           "kind": "Cut",
           "error": 0,
@@ -2843,61 +3176,73 @@
       "desk_contact_ok": true
     },
     {
-      "part": "VRQ_P11_Skid_Bridge.SLDPRT",
+      "part": "VRQ_P13_Stand_Pillar.SLDPRT",
       "status": "pass",
       "solid_bodies": 1,
       "bbox_mm": [
-        -39.00000000000001,
-        -29.0,
-        -22.00000000000001,
-        39.000000000000156,
+        -22.0,
+        -68.0,
+        -41.0,
+        22.0,
         -16.999999999999996,
-        22.000000000000465
+        22.0
       ],
       "size_mm": [
-        78.00000000000017,
-        12.000000000000004,
-        44.000000000000476
+        44.0,
+        51.00000000000001,
+        63.0
       ],
-      "volume_mm3": 18377.564233575737,
+      "volume_mm3": 21174.48036400107,
       "sketches": {
         "status": "pass",
         "sketches": [
           {
             "status": "pass",
             "constrained_status": 3,
-            "dimension_count": 6,
-            "relation_count": 19,
+            "dimension_count": 12,
+            "relation_count": 12,
             "fix_count": 0,
             "dimension_names": [
+              "D10@草图1",
+              "D11@草图1",
+              "D12@草图1",
               "D1@草图1",
               "D2@草图1",
               "D3@草图1",
               "D4@草图1",
               "D5@草图1",
-              "D6@草图1"
+              "D6@草图1",
+              "D7@草图1",
+              "D8@草图1",
+              "D9@草图1"
             ],
             "errors": [],
             "name": "草图1",
             "consumed_by": [
-              "Chamfered bridge plate 78 by 44"
+              "Swept 45 degree spine"
             ],
             "dangling": false
           },
           {
             "status": "pass",
             "constrained_status": 3,
-            "dimension_count": 2,
-            "relation_count": 30,
+            "dimension_count": 8,
+            "relation_count": 8,
             "fix_count": 0,
             "dimension_names": [
               "D1@草图2",
-              "D2@草图2"
+              "D2@草图2",
+              "D3@草图2",
+              "D4@草图2",
+              "D5@草图2",
+              "D6@草图2",
+              "D7@草图2",
+              "D8@草图2"
             ],
             "errors": [],
             "name": "草图2",
             "consumed_by": [
-              "Pair of downward legs"
+              "Daylight slot"
             ],
             "dangling": false
           },
@@ -2905,7 +3250,7 @@
             "status": "pass",
             "constrained_status": 3,
             "dimension_count": 5,
-            "relation_count": 12,
+            "relation_count": 19,
             "fix_count": 0,
             "dimension_names": [
               "D1@草图3",
@@ -2917,7 +3262,7 @@
             "errors": [],
             "name": "草图3",
             "consumed_by": [
-              "Four holes on a 36 mm square"
+              "Tray with raked corners"
             ],
             "dangling": false
           },
@@ -2937,7 +3282,46 @@
             "errors": [],
             "name": "草图4",
             "consumed_by": [
-              "Four bridge screw head seats"
+              "Square quick-release pattern"
+            ],
+            "dangling": false
+          },
+          {
+            "status": "pass",
+            "constrained_status": 3,
+            "dimension_count": 5,
+            "relation_count": 12,
+            "fix_count": 0,
+            "dimension_names": [
+              "D1@草图5",
+              "D2@草图5",
+              "D3@草图5",
+              "D4@草图5",
+              "D5@草图5"
+            ],
+            "errors": [],
+            "name": "草图5",
+            "consumed_by": [
+              "Flush fastener clearances"
+            ],
+            "dangling": false
+          },
+          {
+            "status": "pass",
+            "constrained_status": 3,
+            "dimension_count": 4,
+            "relation_count": 10,
+            "fix_count": 0,
+            "dimension_names": [
+              "D1@草图6",
+              "D2@草图6",
+              "D3@草图6",
+              "D4@草图6"
+            ],
+            "errors": [],
+            "name": "草图6",
+            "consumed_by": [
+              "Rectangular locating tenon"
             ],
             "dangling": false
           },
@@ -2948,23 +3332,409 @@
             "relation_count": 6,
             "fix_count": 0,
             "dimension_names": [
-              "D1@草图5",
-              "D2@草图5",
-              "D3@草图5",
-              "D4@草图5"
+              "D1@草图7",
+              "D2@草图7",
+              "D3@草图7",
+              "D4@草图7"
             ],
             "errors": [],
-            "name": "草图5",
+            "name": "草图7",
             "consumed_by": [
-              "Two aligned pairs of side screw holes"
+              "Two anchor bores"
             ],
             "dangling": false
           },
           {
             "status": "pass",
             "constrained_status": 3,
-            "dimension_count": 24,
-            "relation_count": 24,
+            "dimension_count": 5,
+            "relation_count": 29,
+            "fix_count": 0,
+            "dimension_names": [
+              "D1@草图8",
+              "D2@草图8",
+              "D3@草图8",
+              "D4@草图8",
+              "D5@草图8"
+            ],
+            "errors": [],
+            "name": "草图8",
+            "consumed_by": [
+              "Sliding nut access"
+            ],
+            "dangling": false
+          }
+        ]
+      },
+      "standard_features": [
+        {
+          "name": "Swept 45 degree spine",
+          "native_kind": "Extrusion",
+          "kind": "Extrusion",
+          "error": 0,
+          "warning": false
+        },
+        {
+          "name": "Daylight slot",
+          "native_kind": "ICE",
+          "kind": "Cut",
+          "error": 0,
+          "warning": false
+        },
+        {
+          "name": "Tray with raked corners",
+          "native_kind": "ICE",
+          "kind": "Boss",
+          "error": 0,
+          "warning": false
+        },
+        {
+          "name": "Square quick-release pattern",
+          "native_kind": "ICE",
+          "kind": "Cut",
+          "error": 0,
+          "warning": false
+        },
+        {
+          "name": "Flush fastener clearances",
+          "native_kind": "ICE",
+          "kind": "Cut",
+          "error": 0,
+          "warning": false
+        },
+        {
+          "name": "Rectangular locating tenon",
+          "native_kind": "ICE",
+          "kind": "Boss",
+          "error": 0,
+          "warning": false
+        },
+        {
+          "name": "Two anchor bores",
+          "native_kind": "ICE",
+          "kind": "Cut",
+          "error": 0,
+          "warning": false
+        },
+        {
+          "name": "Sliding nut access",
+          "native_kind": "ICE",
+          "kind": "Cut",
+          "error": 0,
+          "warning": false
+        }
+      ],
+      "rollback": null,
+      "equations": {
+        "linked": true,
+        "file": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\equations.txt",
+        "count": 15
+      },
+      "desk_contact_ok": true
+    },
+    {
+      "part": "VRQ_P14_Shroud_Ring.SLDPRT",
+      "status": "pass",
+      "solid_bodies": 1,
+      "bbox_mm": [
+        8.0,
+        -5.0,
+        -56.0,
+        120.0,
+        26.500000000000004,
+        56.0
+      ],
+      "size_mm": [
+        111.99999999999999,
+        31.5,
+        112.0
+      ],
+      "volume_mm3": 13591.789842204296,
+      "sketches": {
+        "status": "pass",
+        "sketches": [
+          {
+            "status": "pass",
+            "constrained_status": 3,
+            "dimension_count": 64,
+            "relation_count": 64,
+            "fix_count": 0,
+            "dimension_names": [
+              "D10@草图1",
+              "D11@草图1",
+              "D12@草图1",
+              "D13@草图1",
+              "D14@草图1",
+              "D15@草图1",
+              "D16@草图1",
+              "D17@草图1",
+              "D18@草图1",
+              "D19@草图1",
+              "D1@草图1",
+              "D20@草图1",
+              "D21@草图1",
+              "D22@草图1",
+              "D23@草图1",
+              "D24@草图1",
+              "D25@草图1",
+              "D26@草图1",
+              "D27@草图1",
+              "D28@草图1",
+              "D29@草图1",
+              "D2@草图1",
+              "D30@草图1",
+              "D31@草图1",
+              "D32@草图1",
+              "D33@草图1",
+              "D34@草图1",
+              "D35@草图1",
+              "D36@草图1",
+              "D37@草图1",
+              "D38@草图1",
+              "D39@草图1",
+              "D3@草图1",
+              "D40@草图1",
+              "D41@草图1",
+              "D42@草图1",
+              "D43@草图1",
+              "D44@草图1",
+              "D45@草图1",
+              "D46@草图1",
+              "D47@草图1",
+              "D48@草图1",
+              "D49@草图1",
+              "D4@草图1",
+              "D50@草图1",
+              "D51@草图1",
+              "D52@草图1",
+              "D53@草图1",
+              "D54@草图1",
+              "D55@草图1",
+              "D56@草图1",
+              "D57@草图1",
+              "D58@草图1",
+              "D59@草图1",
+              "D5@草图1",
+              "D60@草图1",
+              "D61@草图1",
+              "D62@草图1",
+              "D63@草图1",
+              "D64@草图1",
+              "D6@草图1",
+              "D7@草图1",
+              "D8@草图1",
+              "D9@草图1"
+            ],
+            "errors": [],
+            "name": "草图1",
+            "consumed_by": [
+              "Faceted duct belt"
+            ],
+            "dangling": false
+          },
+          {
+            "status": "pass",
+            "constrained_status": 3,
+            "dimension_count": 64,
+            "relation_count": 64,
+            "fix_count": 0,
+            "dimension_names": [
+              "D10@草图2",
+              "D11@草图2",
+              "D12@草图2",
+              "D13@草图2",
+              "D14@草图2",
+              "D15@草图2",
+              "D16@草图2",
+              "D17@草图2",
+              "D18@草图2",
+              "D19@草图2",
+              "D1@草图2",
+              "D20@草图2",
+              "D21@草图2",
+              "D22@草图2",
+              "D23@草图2",
+              "D24@草图2",
+              "D25@草图2",
+              "D26@草图2",
+              "D27@草图2",
+              "D28@草图2",
+              "D29@草图2",
+              "D2@草图2",
+              "D30@草图2",
+              "D31@草图2",
+              "D32@草图2",
+              "D33@草图2",
+              "D34@草图2",
+              "D35@草图2",
+              "D36@草图2",
+              "D37@草图2",
+              "D38@草图2",
+              "D39@草图2",
+              "D3@草图2",
+              "D40@草图2",
+              "D41@草图2",
+              "D42@草图2",
+              "D43@草图2",
+              "D44@草图2",
+              "D45@草图2",
+              "D46@草图2",
+              "D47@草图2",
+              "D48@草图2",
+              "D49@草图2",
+              "D4@草图2",
+              "D50@草图2",
+              "D51@草图2",
+              "D52@草图2",
+              "D53@草图2",
+              "D54@草图2",
+              "D55@草图2",
+              "D56@草图2",
+              "D57@草图2",
+              "D58@草图2",
+              "D59@草图2",
+              "D5@草图2",
+              "D60@草图2",
+              "D61@草图2",
+              "D62@草图2",
+              "D63@草图2",
+              "D64@草图2",
+              "D6@草图2",
+              "D7@草图2",
+              "D8@草图2",
+              "D9@草图2"
+            ],
+            "errors": [],
+            "name": "草图2",
+            "consumed_by": [
+              "Inlet 45 degree facet"
+            ],
+            "dangling": false
+          },
+          {
+            "status": "pass",
+            "constrained_status": 3,
+            "dimension_count": 64,
+            "relation_count": 64,
+            "fix_count": 0,
+            "dimension_names": [
+              "D10@草图3",
+              "D11@草图3",
+              "D12@草图3",
+              "D13@草图3",
+              "D14@草图3",
+              "D15@草图3",
+              "D16@草图3",
+              "D17@草图3",
+              "D18@草图3",
+              "D19@草图3",
+              "D1@草图3",
+              "D20@草图3",
+              "D21@草图3",
+              "D22@草图3",
+              "D23@草图3",
+              "D24@草图3",
+              "D25@草图3",
+              "D26@草图3",
+              "D27@草图3",
+              "D28@草图3",
+              "D29@草图3",
+              "D2@草图3",
+              "D30@草图3",
+              "D31@草图3",
+              "D32@草图3",
+              "D33@草图3",
+              "D34@草图3",
+              "D35@草图3",
+              "D36@草图3",
+              "D37@草图3",
+              "D38@草图3",
+              "D39@草图3",
+              "D3@草图3",
+              "D40@草图3",
+              "D41@草图3",
+              "D42@草图3",
+              "D43@草图3",
+              "D44@草图3",
+              "D45@草图3",
+              "D46@草图3",
+              "D47@草图3",
+              "D48@草图3",
+              "D49@草图3",
+              "D4@草图3",
+              "D50@草图3",
+              "D51@草图3",
+              "D52@草图3",
+              "D53@草图3",
+              "D54@草图3",
+              "D55@草图3",
+              "D56@草图3",
+              "D57@草图3",
+              "D58@草图3",
+              "D59@草图3",
+              "D5@草图3",
+              "D60@草图3",
+              "D61@草图3",
+              "D62@草图3",
+              "D63@草图3",
+              "D64@草图3",
+              "D6@草图3",
+              "D7@草图3",
+              "D8@草图3",
+              "D9@草图3"
+            ],
+            "errors": [],
+            "name": "草图3",
+            "consumed_by": [
+              "Exit 45 degree facet"
+            ],
+            "dangling": false
+          },
+          {
+            "status": "pass",
+            "constrained_status": 3,
+            "dimension_count": 2,
+            "relation_count": 3,
+            "fix_count": 0,
+            "dimension_names": [
+              "D1@草图4",
+              "D2@草图4"
+            ],
+            "errors": [],
+            "name": "草图4",
+            "consumed_by": [
+              "105 mm cylindrical aperture"
+            ],
+            "dangling": false
+          },
+          {
+            "status": "pass",
+            "constrained_status": 3,
+            "dimension_count": 8,
+            "relation_count": 58,
+            "fix_count": 0,
+            "dimension_names": [
+              "D1@草图5",
+              "D2@草图5",
+              "D3@草图5",
+              "D4@草图5",
+              "D5@草图5",
+              "D6@草图5",
+              "D7@草图5",
+              "D8@草图5"
+            ],
+            "errors": [],
+            "name": "草图5",
+            "consumed_by": [
+              "Four recessed flow marks"
+            ],
+            "dangling": false
+          },
+          {
+            "status": "pass",
+            "constrained_status": 3,
+            "dimension_count": 36,
+            "relation_count": 36,
             "fix_count": 0,
             "dimension_names": [
               "D10@草图6",
@@ -2983,7 +3753,19 @@
               "D22@草图6",
               "D23@草图6",
               "D24@草图6",
+              "D25@草图6",
+              "D26@草图6",
+              "D27@草图6",
+              "D28@草图6",
+              "D29@草图6",
               "D2@草图6",
+              "D30@草图6",
+              "D31@草图6",
+              "D32@草图6",
+              "D33@草图6",
+              "D34@草图6",
+              "D35@草图6",
+              "D36@草图6",
               "D3@草图6",
               "D4@草图6",
               "D5@草图6",
@@ -2995,15 +3777,15 @@
             "errors": [],
             "name": "草图6",
             "consumed_by": [
-              "Side nut pockets -1"
+              "Swept yoke blades"
             ],
             "dangling": false
           },
           {
             "status": "pass",
             "constrained_status": 3,
-            "dimension_count": 24,
-            "relation_count": 24,
+            "dimension_count": 16,
+            "relation_count": 16,
             "fix_count": 0,
             "dimension_names": [
               "D10@草图7",
@@ -3013,15 +3795,7 @@
               "D14@草图7",
               "D15@草图7",
               "D16@草图7",
-              "D17@草图7",
-              "D18@草图7",
-              "D19@草图7",
               "D1@草图7",
-              "D20@草图7",
-              "D21@草图7",
-              "D22@草图7",
-              "D23@草图7",
-              "D24@草图7",
               "D2@草图7",
               "D3@草图7",
               "D4@草图7",
@@ -3034,7 +3808,74 @@
             "errors": [],
             "name": "草图7",
             "consumed_by": [
-              "Side nut pockets +1"
+              "Right interface pad"
+            ],
+            "dangling": false
+          },
+          {
+            "status": "pass",
+            "constrained_status": 3,
+            "dimension_count": 3,
+            "relation_count": 6,
+            "fix_count": 0,
+            "dimension_names": [
+              "D1@草图8",
+              "D2@草图8",
+              "D3@草图8"
+            ],
+            "errors": [],
+            "name": "草图8",
+            "consumed_by": [
+              "Right M3 mount holes"
+            ],
+            "dangling": false
+          },
+          {
+            "status": "pass",
+            "constrained_status": 3,
+            "dimension_count": 16,
+            "relation_count": 16,
+            "fix_count": 0,
+            "dimension_names": [
+              "D10@草图9",
+              "D11@草图9",
+              "D12@草图9",
+              "D13@草图9",
+              "D14@草图9",
+              "D15@草图9",
+              "D16@草图9",
+              "D1@草图9",
+              "D2@草图9",
+              "D3@草图9",
+              "D4@草图9",
+              "D5@草图9",
+              "D6@草图9",
+              "D7@草图9",
+              "D8@草图9",
+              "D9@草图9"
+            ],
+            "errors": [],
+            "name": "草图9",
+            "consumed_by": [
+              "Left interface pad"
+            ],
+            "dangling": false
+          },
+          {
+            "status": "pass",
+            "constrained_status": 3,
+            "dimension_count": 3,
+            "relation_count": 6,
+            "fix_count": 0,
+            "dimension_names": [
+              "D1@草图10",
+              "D2@草图10",
+              "D3@草图10"
+            ],
+            "errors": [],
+            "name": "草图10",
+            "consumed_by": [
+              "Left M3 mount holes"
             ],
             "dangling": false
           }
@@ -3042,49 +3883,70 @@
       },
       "standard_features": [
         {
-          "name": "Chamfered bridge plate 78 by 44",
+          "name": "Faceted duct belt",
           "native_kind": "Extrusion",
           "kind": "Extrusion",
           "error": 0,
           "warning": false
         },
         {
-          "name": "Pair of downward legs",
+          "name": "Inlet 45 degree facet",
           "native_kind": "ICE",
           "kind": "Boss",
           "error": 0,
           "warning": false
         },
         {
-          "name": "Four holes on a 36 mm square",
+          "name": "Exit 45 degree facet",
+          "native_kind": "ICE",
+          "kind": "Boss",
+          "error": 0,
+          "warning": false
+        },
+        {
+          "name": "105 mm cylindrical aperture",
           "native_kind": "ICE",
           "kind": "Cut",
           "error": 0,
           "warning": false
         },
         {
-          "name": "Four bridge screw head seats",
+          "name": "Four recessed flow marks",
           "native_kind": "ICE",
           "kind": "Cut",
           "error": 0,
           "warning": false
         },
         {
-          "name": "Two aligned pairs of side screw holes",
+          "name": "Swept yoke blades",
+          "native_kind": "ICE",
+          "kind": "Boss",
+          "error": 0,
+          "warning": false
+        },
+        {
+          "name": "Right interface pad",
+          "native_kind": "ICE",
+          "kind": "Boss",
+          "error": 0,
+          "warning": false
+        },
+        {
+          "name": "Right M3 mount holes",
           "native_kind": "ICE",
           "kind": "Cut",
           "error": 0,
           "warning": false
         },
         {
-          "name": "Side nut pockets -1",
+          "name": "Left interface pad",
           "native_kind": "ICE",
-          "kind": "Cut",
+          "kind": "Boss",
           "error": 0,
           "warning": false
         },
         {
-          "name": "Side nut pockets +1",
+          "name": "Left M3 mount holes",
           "native_kind": "ICE",
           "kind": "Cut",
           "error": 0,

@@ -1,5 +1,10 @@
 {
-  "equation_count": 15,
+  "part": "VRQ_P07_Motor_Dummy",
+  "rgb": [
+    38,
+    42,
+    48
+  ],
   "sketches": {
     "status": "pass",
     "sketches": [
@@ -10,11 +15,11 @@
         "relation_count": 3,
         "fix_count": 0,
         "dimension_names": [
-          "D1@草图1",
-          "D2@草图1"
+          "D1@\u8349\u56fe1",
+          "D2@\u8349\u56fe1"
         ],
         "errors": [],
-        "name": "草图1",
+        "name": "\u8349\u56fe1",
         "consumed_by": [
           "Cooling can diameter 24"
         ],
@@ -27,11 +32,11 @@
         "relation_count": 3,
         "fix_count": 0,
         "dimension_names": [
-          "D1@草图2",
-          "D2@草图2"
+          "D1@\u8349\u56fe2",
+          "D2@\u8349\u56fe2"
         ],
         "errors": [],
-        "name": "草图2",
+        "name": "\u8349\u56fe2",
         "consumed_by": [
           "45 degree cooling-can shoulder"
         ],
@@ -44,11 +49,11 @@
         "relation_count": 3,
         "fix_count": 0,
         "dimension_names": [
-          "D1@草图3",
-          "D2@草图3"
+          "D1@\u8349\u56fe3",
+          "D2@\u8349\u56fe3"
         ],
         "errors": [],
-        "name": "草图3",
+        "name": "\u8349\u56fe3",
         "consumed_by": [
           "Outer drive shoulder diameter 13"
         ],
@@ -61,11 +66,11 @@
         "relation_count": 3,
         "fix_count": 0,
         "dimension_names": [
-          "D1@草图4",
-          "D2@草图4"
+          "D1@\u8349\u56fe4",
+          "D2@\u8349\u56fe4"
         ],
         "errors": [],
-        "name": "草图4",
+        "name": "\u8349\u56fe4",
         "consumed_by": [
           "Spindle with free-running diameter"
         ],
@@ -78,11 +83,11 @@
         "relation_count": 3,
         "fix_count": 0,
         "dimension_names": [
-          "D1@草图5",
-          "D2@草图5"
+          "D1@\u8349\u56fe5",
+          "D2@\u8349\u56fe5"
         ],
         "errors": [],
-        "name": "草图5",
+        "name": "\u8349\u56fe5",
         "consumed_by": [
           "Pilot recess"
         ],
@@ -95,11 +100,11 @@
         "relation_count": 3,
         "fix_count": 0,
         "dimension_names": [
-          "D1@草图6",
-          "D2@草图6"
+          "D1@\u8349\u56fe6",
+          "D2@\u8349\u56fe6"
         ],
         "errors": [],
-        "name": "草图6",
+        "name": "\u8349\u56fe6",
         "consumed_by": [
           "M3 through bore"
         ],
@@ -112,13 +117,13 @@
         "relation_count": 10,
         "fix_count": 0,
         "dimension_names": [
-          "D1@草图7",
-          "D2@草图7",
-          "D3@草图7",
-          "D4@草图7"
+          "D1@\u8349\u56fe7",
+          "D2@\u8349\u56fe7",
+          "D3@\u8349\u56fe7",
+          "D4@\u8349\u56fe7"
         ],
         "errors": [],
-        "name": "草图7",
+        "name": "\u8349\u56fe7",
         "consumed_by": [
           "Single cooling vent"
         ],
@@ -131,29 +136,21 @@
         "relation_count": 18,
         "fix_count": 0,
         "dimension_names": [
-          "D1@草图8",
-          "D2@草图8",
-          "D3@草图8",
-          "D4@草图8",
-          "D5@草图8",
-          "D6@草图8",
-          "D7@草图8"
+          "D1@\u8349\u56fe8",
+          "D2@\u8349\u56fe8",
+          "D3@\u8349\u56fe8",
+          "D4@\u8349\u56fe8",
+          "D5@\u8349\u56fe8",
+          "D6@\u8349\u56fe8",
+          "D7@\u8349\u56fe8"
         ],
         "errors": [],
-        "name": "草图8",
+        "name": "\u8349\u56fe8",
         "consumed_by": [
           "Six top recesses"
         ],
         "dangling": false
       }
     ]
-  },
-  "box_mm": [
-    51.99999999999999,
-    9.0,
-    -12.000000000000004,
-    76.00000000000001,
-    23.8,
-    12.000000000000004
-  ]
+  }
 }

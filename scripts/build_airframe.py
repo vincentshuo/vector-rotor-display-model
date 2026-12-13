@@ -104,7 +104,7 @@ def top_cap(model, p):
             lambda s: circles(s, CAP_BOLT_CENTRES, p["D_M3_Thru"]), cut=True)
     extrude(model, "Recessed cap screw heads", "Y", 20, 17,
             lambda s: circles(s, CAP_BOLT_CENTRES, p["D_M3_Head"]), cut=True)
-    extrude(model, "VR-QUAD B1 engraving", "Y", 20, 19.6, engrave_cap, cut=True)
+    extrude(model, "VR-QUAD V2 engraving", "Y", 20, 19.6, engrave_cap, cut=True)
 
 
 def skid(model, p):

@@ -18,8 +18,8 @@ from sw_sketch_quality import fully_define_sketch, inspect_model_sketches, inspe
 ROOT = Path(__file__).resolve().parents[1]
 PARAMETERS = ROOT / "cad" / "equations.txt"
 AXES = {"X": (0, "Right Plane"), "Y": (1, "Top Plane"), "Z": (2, "Front Plane")}
-GRAPHITE = (50, 54, 60)
-ORANGE = (235, 105, 30)
+GRAPHITE = (38, 42, 48)
+ORANGE = (240, 80, 30)
 
 
 def parameter_values():
@@ -196,7 +196,7 @@ def keys(s):
 def ticks(section):
     for angle in (-90, -60, -30, 0, 30, 60, 90):
         length, width = {0: (3.4, 1), 30: (2, 0.7), 60: (3.4, 1), 90: (3, 0.8)}[abs(angle)]
-        inner, outer = 15.6 - length, 15.6
+        inner, outer = 14.72 - length * .74, 14.72
         u, v = cos(radians(angle)), sin(radians(angle))
         section.polygon([(r * u - t * v, r * v + t * u) for r, t in
                          [(inner, -width / 2), (outer, -width / 2),
@@ -208,7 +208,9 @@ def shaft_head(model, values):
     journal_r = values["D_Journal"] / 2
     turn(model, "Stepped journal and dial blank",
          [(32, bolt_r), (54, bolt_r), (54, journal_r - 0.8), (53.2, journal_r),
-          (44, journal_r), (44, 16), (40, 16), (40, 12), (32, 12)])
+          (44, journal_r), (44, 15), (40, 15), (40, 12), (32, 12)])
+    extrude(model, "Crescent lower relief R12", "X", 44, 40,
+            lambda s: s.sector(12,16,96,264), cut=True, dense=True)
     extrude(model, "20 degree mechanical stop", "X", 44, 47.5,
             lambda s: s.sector(7.5, 10.5, 170, 190))
     nut_half_width = values["W_M3_Nut"] / 2
@@ -234,6 +236,9 @@ def build_arm(model, p, *, stub=False):
     extrude(model, "12 by 16 truss section", "X", 7, 32, lambda s: s.polygon(
         [(-8, -6), (-5, -6), (-5, -2), (5, -2), (5, -6), (8, -6),
          (8, 6), (5, 6), (5, 2), (-5, 2), (-5, 6), (-8, 6)]))
+    extrude(model, "Converging spar facets", "Y", -9,9, lambda s: [
+        s.polygon([(7.01,sign*6.02),(32,sign*4.15),(32,sign*7),(7.01,sign*7)],coordinate_dimensions=True)
+        for sign in (1,-1)],cut=True,dense=True)
     extrude(model, "Two truss web windows", "Z", -6.1, 6.1, truss_windows, cut=True, dense=True)
     shaft_head(model, p)
     extrude(model, "Root access and flange through holes", "X", 0, 32, lambda s: (
@@ -271,10 +276,13 @@ def build_pod(model, p):
             lambda s: s.circle((64, 0), p["D_M3_Thru"]), cut=True)
     extrude(model, "Side-loading hex nut pocket", "Y", 6.9, 4.1,
             lambda s: pod_nut_slot(s, p["W_M3_Nut"]), cut=True, dense=True)
+    extrude(model, "Four continuous stealth chines", "X", 51, 75, lambda s: [
+        s.polygon([(a*2,b*13),(a*13,b*2),(a*13,b*13)],coordinate_dimensions=True)
+        for a in (-1,1) for b in (-1,1)],cut=True,dense=True)
+    extrude(model,"Paired interface lands","X",54,75,lambda s: [
+        s.rectangle((-12.5,k*11.5),(10,k*14)) for k in (-1,1)],cut=True,dense=True)
     for sign in (-1, 1):
         tag = "left" if sign < 0 else "right"
-        extrude(model, f"Expansion ear flat {tag}", "Z", sign * 13, sign * 11.5,
-                lambda s: s.rectangle((54, -12.5), (75, 10)), cut=True)
         extrude(model, f"Two blind pilot holes {tag}", "Z", sign * 11.5, sign * 7.0,
                 lambda s: circles(s, [(58, 0), (69, 0)], 2.8), cut=True)
 
@@ -317,7 +325,7 @@ def run(which, output):
         "motor": ("VRQ_P07_Motor_Dummy", build_motor, GRAPHITE),
         "spinner": ("VRQ_P09_Prop_Spinner", build_spinner, ORANGE),
         "prop": ("VRQ_P08A_Prop_CW", build_prop, GRAPHITE),
-        "pod": ("VRQ_P06_TiltPod_Body", build_pod, ORANGE),
+        "pod": ("VRQ_P06_TiltPod_Body", build_pod, GRAPHITE),
         "stub": ("VRQ_P05_Arm_Stub", lambda m, p: build_arm(m, p, stub=True), GRAPHITE),
     }
     with SolidWorksSession(version=2026, max_documents=30) as session:
@@ -339,6 +347,11 @@ def run(which, output):
                 check = inspect_model_sketches(model)
                 require(check["status"] == "pass", str(check))
                 require(set_document_appearance(model, color), f"Failed to verify {name} appearance")
+                if key=="pod":
+                    for face in com(bodies[0],"GetFaces"):
+                        b=com(face,"GetBox")
+                        if b[4]>.0122 and b[3]<.048 and b[1]>.011:
+                            face.MaterialPropertyValues=material_variant(material_values(ORANGE))
                 if key in {"arm", "stub"}:
                     highlight_dial(model)
                 model.ClearSelection2(True)

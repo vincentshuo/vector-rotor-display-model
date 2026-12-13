@@ -137,5 +137,9 @@ if __name__ == "__main__":
         if args.action == "print":
             print(json.dumps(export_coupons(session), indent=2))
         else:
-            exercise_joint(session)
+            session.sw.CommandInProgress=True
+            try:
+                exercise_joint(session)
+            finally:
+                session.sw.CommandInProgress=False
 

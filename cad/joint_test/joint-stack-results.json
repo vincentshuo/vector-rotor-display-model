@@ -8,18 +8,18 @@
       {
         "index": 0,
         "name": null,
-        "volume_mm3": 0.103296,
+        "volume_mm3": 0.531911,
         "components": [
+          {
+            "name": "VRQ_P08A_Prop_CW-1",
+            "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
+          },
           {
             "name": "VRQ_P09_Prop_Spinner-1",
             "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
-          },
-          {
-            "name": "HW_ISO4762_M3x20-1",
-            "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\hardware\\HW_ISO4762_M3x20.SLDPRT"
           }
         ],
-        "volume": 1.03296e-10
+        "volume": 5.31911e-10
       }
     ],
     "severity": "negligible",
@@ -32,6 +32,6 @@
       "include_multibody_part_interferences": false
     },
     "errors": [],
-    "max_volume_mm3": 0.103296
+    "max_volume_mm3": 0.531911
   }
 }

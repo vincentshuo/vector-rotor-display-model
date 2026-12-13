@@ -1,0 +1,54 @@
+{
+  "P01": {
+    "bed_contact_mm2": 1771.02,
+    "downward_under_45_projected_mm2": 619.24
+  },
+  "P02": {
+    "bed_contact_mm2": 115.18,
+    "downward_under_45_projected_mm2": 3871.11
+  },
+  "P03": {
+    "bed_contact_mm2": 2823.45,
+    "downward_under_45_projected_mm2": 667.7
+  },
+  "P04": {
+    "bed_contact_mm2": 110.24,
+    "downward_under_45_projected_mm2": 572.15
+  },
+  "P05": {
+    "bed_contact_mm2": 36.0,
+    "downward_under_45_projected_mm2": 1036.43
+  },
+  "P06": {
+    "bed_contact_mm2": 217.79,
+    "downward_under_45_projected_mm2": 244.13
+  },
+  "P07": {
+    "bed_contact_mm2": 371.31,
+    "downward_under_45_projected_mm2": 72.33
+  },
+  "P08A": {
+    "bed_contact_mm2": 0.0,
+    "downward_under_45_projected_mm2": 1557.48
+  },
+  "P08B": {
+    "bed_contact_mm2": 0.64,
+    "downward_under_45_projected_mm2": 1556.81
+  },
+  "P09": {
+    "bed_contact_mm2": 51.39,
+    "downward_under_45_projected_mm2": 84.52
+  },
+  "P12": {
+    "bed_contact_mm2": 13041.65,
+    "downward_under_45_projected_mm2": 56.48
+  },
+  "P13": {
+    "bed_contact_mm2": 200.0,
+    "downward_under_45_projected_mm2": 628.81
+  },
+  "P14": {
+    "bed_contact_mm2": 807.06,
+    "downward_under_45_projected_mm2": 502.04
+  }
+}

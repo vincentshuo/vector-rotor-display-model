@@ -133,6 +133,11 @@ def checked_poses(model, utility, controls_by_station, verbose=True):
         require(model.ForceRebuild3(False),f"Rebuild failed {name}")
         errors=mate_errors(model)
         report=interference_at(model)
+        for key,(_,pod,*_) in controls_by_station.items():
+            ring=next(child for child in com(pod,"GetChildren") if "P14_" in child.Name2)
+            err=max(abs(a-b) for a,b in zip(component_matrix(pod)[:12],component_matrix(ring)[:12]))
+            require(err<1e-6,f"{key} duct did not follow {err}")
+            pose[key]['duct_transform_error']=err
         records[name]={"angles":pose,"interference":report,"mate_errors":errors}
         if verbose:
             print(f"{name}: {report['structural_count']} structure, {len(report['retention_fits'])} cap fits, {len(errors)} mate issues",flush=True)
@@ -178,14 +183,18 @@ def run(assembly_path):
         result={"assembly":str(assembly_path),"neutral":interference_at(model)}
         output=ASSEMBLIES/"motion-and-interference.json"
         try:
+            session.sw.CommandInProgress=True
+            model.ActiveView.EnableGraphicsUpdate=False
             result["spin"]=check_spin(model,utility,stations)
             result["poses"]=checked_poses(model,utility,stations)
         except Exception as exc:
             result["failure"]=str(exc)
             raise
         finally:
+            session.sw.CommandInProgress=False
+            model.ActiveView.EnableGraphicsUpdate=True
             result["status"]= "pass" if result.get("spin") and result.get("poses") and all(
-                item["interference"]["structural_count"]==0 and not item["mate_errors"]
+                item["interference"]["structural_count"]==0 and item["interference"]["raw_count"]==4 and not item["mate_errors"]
                 for item in result["poses"].values()) else "review_required"
             output.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
         require(result["status"]=="pass",f"Motion and interference gate unmet: {output}")

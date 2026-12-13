@@ -1,104 +1,100 @@
-# VR-QUAD B1 工程验收记录
+# VR-QUAD v2 · 工程验证记录
 
-工程基线为 `origin/main` 的 `691f06fb89c3a6b98bde8316b81ea49c9a13c4c3`。执行分支为 `codex/vr-quad-b1-baseline`。本机为 GEEKBOOK，SOLIDWORKS 2026 SP0.0 的 COM 修订号为 `34.0.0`。
+**基准**　[已验收的 B1](https://github.com/vincentshuo/vector-rotor-display-model/tree/79260db33dd1c37fdc40dfa5041275f0b1cd8aa4)　　**执行环境**　GEEKBOOK · SOLIDWORKS Design Premium 2026 SP0.0
 
-## Phase 0 · 双件冒烟测试通过
+v2 单独在 `codex/vr-quad-v2-futurist` 分支开发。机械基准沿用 B1 的 [15 条方程](../cad/equations.txt) 和 [装配配合冒烟测试](../cad/smoke_test/phase-0-results.json)。B1 的雪橇、旧爆炸视图和旧截图留在原分支。
 
-- Ø12 轴颈与 Ø12.25 短舱孔以原生 `MateConcentric` 定轴，保留同心旋转。原生 `MateDistanceDim` 将两端面保持在 0.25 mm。
-- 使用 `CreateMateData(swMateANGLE)` 与 `CreateMate` 写入 `MateLimitPlanarAngleDim`。两张测量基准面在中位垂直，沿轴线指定方向参考。原生 0° 至 180° 对应实体姿态 −90° 至 +90°。
-- 以 `IDragOperator.Drag` 驱动短舱并回读组件变换。关闭重开后实达 −90°、−60°、0°、+60°、+90°，请求 ±105° 时止于 ±90°。各测试姿态的轴向平移为 0.25 mm，横向平移为 0，原生干涉均为 0。
-- 初次静默加载曾报 `NeedsRegen (32)`。重建并保存引用后关闭测试装配和两件零件，再以完全解析模式重开。最终加载错误 0、警告 0，三条配合回读均无错误或警告。
-- [生成及验收脚本](../scripts/smoke_tilt.py) · [实测 JSON](../cad/smoke_test/phase-0-results.json) · [原生装配](../cad/smoke_test/smoke_tilt.SLDASM)
-- [限位角配合 API](https://help.solidworks.com/2022/english/api/sldworksapi/SolidWorks.Interop.sldworks~SolidWorks.Interop.sldworks.IAngleMateFeatureData.html) · [原生拖动求解 API](https://help.solidworks.com/2023/english/api/sldworksapi/rotate_assembly_component_on_axis_example_vb.htm)
+## 改型与约束
 
-| 测试文件 | SHA256 |
-| --- | --- |
-| `smoke_tilt.SLDASM` | `83c1f99905fa458f6e34f1138f2cf59d7173d95c76a3a19a63c50a030d435185` |
-| `smoke_journal.SLDPRT` | `4b2006083fb933882f3a0c71e8bb213118417206368bf33caace639390b42db6` |
-| `smoke_pod.SLDPRT` | `e70cc6ce8e342c43b93be5b5b014f9fa728d8d7bfe318fdc023cca05d9b0591c` |
-| `phase-0-results.json` | `e6a006ba7e0579689a05876cb91652f7095f4da657aee96532a2caaf45d1f4b2` |
+- 保留 200 mm 轴距、Ø100 桨、21.9 mm 桨盘中面、Ø12 / Ø12.25 止口和 0.25 mm 端面间距。挡块与封闭槽分别覆盖 20° 和 200°。M3×35 阻尼轴、竖直轴、Ø4.75 × 3.8 桨座、桨毂卡扣沿用基线。改变装饰件前复用原 P01、P07、P08A/B、P09 实体，并更新外观与方程路径。
+- 上下甲前缘从 Z = 36 延至 47 mm，交界面在原八边形内收 1.8 mm，暗缝层高 1.25 mm。四个视窗最内侧距轴线约 17.47 mm，距中心沉台约 2.47 mm。中央盖采用上下两行 2.5 mm 字高的原生草图文字，深 0.4 mm。底座正面斜面另刻 VR-QUAD // V2。
+- P05 上弧 R15、下缘 R12。锥形桁架保留中心孔和两扇透空窗。P06 在配合区外切出四个倾斜面，左右平面合并为一个切除特征，盲孔位置和深度保持。
+- P14 内孔 Ø105，轴向位置 17.5 至 26.5 mm。正十六边形在外半径 56.5 mm 时的主壁最薄处约为 2.91 mm。采用十六边形再截角的 32 个切面，内切半径 56 mm，外接半径 56.271 mm。主壁厚 3.50–3.77 mm，双缘 1.2 × 45°，外周四个浅标记。安装采用一体双耳和局部 45° 过渡，长斜撑随可用高度收缓。每环四颗 M3×8，啮合段采用 Ø2.75 芯径简化，原 Ø2.8 盲孔保留，未对螺纹牙形做接触仿真。
+- P12 底面 130 × 110 mm，底面 Y = −75 mm，厚 10 mm。P13 柱身宽 26 mm，后掠 45°，顶托 44 × 44 mm。调整立柱后缘，保留榫槽和两颗 M3×10。P02 低脚高 3.5 mm。全角度展示需要安装底座。原始方程 H_Axis_Desk = 65 mm 保留为 B1 参考值，v2 由 P12、P13 的原生特征确定桌面到轴线的 75 mm 距离。
 
-## Phase 1 · 核心倾转单元通过
+## 原生实体复查
 
-采用任务给出的两螺栓最低净空 2.50 mm。规范第 8 节另列 3.00 mm，第 3.2 节与第 6.1 节的名义堆叠为 2.65 mm。最终以单臂实测值及适用阈值记录结果。
+[逐件草图、体积、包围盒、特征和回退数据](../cad/brep-verification.json) 覆盖 13 种自建零件、112 张吸收草图。每件均为单实体，所有草图完全定义，Fix 计数 0，标准特征数 5–12，无特征红黄警告。P05 轴颈、P06 轴孔与 P08A 放样均通过回退、重建和恢复。最大外形尺寸为 130 mm。全部零件均读到 15 条外部方程。尺寸由生成脚本和原生草图共同定义，未对任意外部参数变化后的全机自动重构作保证。
 
-P05 与 P06 的双件验证装配记录 9 次原生拖动检查。到达两侧端点时，含接触面的干涉计算各识别 1 处体积为 0.000000 mm³ 的接触。关闭面重合计入后，各姿态结构干涉为 0。该验收覆盖机臂和短舱两件。[单臂验证记录](../cad/joint_test/joint-motion-results.json)
+|零件|标准特征数|体积 mm³|
+|---|---:|---:|
+|P01|12|38466.59|
+|P02|8|21041.28|
+|P03|8|16520.06|
+|P04|8|3500.88|
+|P05|12|11834.31|
+|P06|12|9412.96|
+|P07|9|3972.73|
+|P08A|6|2587.24|
+|P08B|6|2588.99|
+|P09|9|366.92|
+|P12|5|117836.09|
+|P13|8|21174.48|
+|P14|10|13591.79|
 
-初次导出后在 Phase 4 采用与整机相同的网格参数重新导出 P05 刻度头试件和完整 P06 的 SOLIDWORKS 二进制 STL。按各自端面朝下旋转网格并移至打印床。P05 试件有 2,918 个三角面，P06 有 6,268 个。两份网格按 0.00001 mm 分辨率检查边邻接，均无非流形边或退化三角面。当前为数字试打件，实际配合间隙待打印实测。[试打 STL](../manufacturing/stl_test_joint/) · [导出记录](../cad/joint_test/stl-test-results.json)
+## 运动包络
 
-修订后，SOLIDWORKS 净空验证回读两颗螺栓最短实体间距 2.800 mm。区别于 2.65 mm 名义校核，该测量直接用螺钉实体直径，水平侧按螺钉半径 1.50 mm 计算。11 组件堆叠仅检出 P09 卡环与 M3×20 螺钉头之间的设计过盈 0.103296 mm³。卡环夹持螺钉头与随桨同转存在机械冲突，已在 Phase 2 改为卡持桨毂。[全堆叠原生结果](../cad/joint_test/joint-stack-results.json)
+[包络下界计算](../scripts/check_envelope.py) · [计算结果](../cad/envelope-bounds.json)
 
-- 发现短舱旋转体的轴向孔段未成形。改用独立 Ø3.20 mm 轴孔切除，保留 X=54.50 至 69.00 mm 的起止界面。电机座向臂根延至 X=52.00 mm，接纳 Ø24 mm 电机向内伸出的 2 mm。复跑中原有两处穿模均消失。
-- 防松螺母旋转 90°，以对边与槽侧壁对齐。桨叶放样从 R6.20 mm 启动以合并进桨毂，保留三站的弦长、厚度和桨距角，在叶根下方加了 Ø13.10 mm 微量避让。实测电机与桨叶穿模消失。
-- P07 与 P09 用原生拉伸、拔模和切除形成阶梯与锥面。Toolbox 安装了原始模板，已检查的螺钉和垫圈模板仅含 Default / PreviewCfg。M3 零件采用独立 ISO/DIN 名义外廓，Toolbox 标记为 0，螺纹以名义包络表示。
-- 实窗复核可辨认上半周七条亮橙凹刻和中位指针，图片含标题栏、工具栏和左侧装配树。[中位刻度截图](../evidence/screenshots/phase-1/dial-0deg.png)
+以短舱转轴为基准，环体位于轴向正半区。在 ±90° 行程内，轴向高度对世界竖直坐标的贡献非负，环体最低点距桌面至少 18.729 mm，距基座顶面至少 8.729 mm。以各自电机中心为球心包络相邻环体，球面间距至少 17.024 mm。对柱身的外轮廓作 0.25 mm 区间包围，结合环面投影，环体到柱身的保守下界为 30.78 mm。宽托盘单独计算，下界为 22.60 mm。这些是几何下界，原生离散姿态检查另列。
 
-| 试打文件 | SHA256 |
-| --- | --- |
-| `VRQ_P05_Arm_Stub.stl` | `bacd9e1319b7e862e15188c74b373b1100dd779e182e1291325b4bf7a5742403` |
-| `VRQ_P06_TiltPod_Body.stl` | `7fc8a324bd0a923590db43058fa036bb278077eb4e3e68e8c7c5546518a3c4db` |
+## 装配与配合
 
-## Phase 2 · 原生零件体检通过
+三种刚性子装配分别为[机身](../cad/assemblies/VRQ_SUB_Fuselage-interference.json)、[底座](../cad/assemblies/VRQ_SUB_MonolithStand-interference.json)和[带涵道短舱](../cad/assemblies/VRQ_SUB_TiltPod-interference.json)，各自原始干涉数均为 0。四组短舱和桨直接连接在总装层，原生件实例共 110 个。含 30 件打印件与 80 件五金，子装配节点不重复计数。[总装中位原始结果和 BOM](../cad/assemblies/initial-assembly-results.json)
 
-12 件自建零件重开并强制重建通过。每件为 1 个 B-Rep 实体，草图均完全定义且 Fix 为 0，标准特征为 4–12 个。最大单件为 P10，包络 116.00 × 45.00 × 6.00 mm，雪橇接地面为 Y = −65.00 mm。八种 M3 五金均为独立原生文件。P05 轴颈、P06 轴孔和 P08A 放样已经过回退和恢复。[原生检查数据](../cad/brep-verification.json)
+[总装原生求解与干涉记录](../cad/assemblies/motion-and-interference.json) 包含以下两类工况。每次拖动后读回四个短舱的姿态和环体变换。目标角与读数差小于 10⁻⁹°，环相对短舱的变换误差记录为 0。
 
-P08A/P08B 桨毂新增 Ø9.65 × 0.80 mm 浅座，P09 以 Ø9.70 mm 插环扣在桨毂上。P09 顶面高度和 Ø12 最大外径保持，内部避空让螺钉固定在电机侧时桨盖仍随桨自转。Phase 1 堆叠记录对应螺钉头卡环旧构造，最终以整机动检为准。P10 将两端和接地段用独立坐标尺寸约束，消除了草图自动推断引起的 1.60 mm 离地偏差。
+|检查|方法|结果|
+|---|---|---|
+|同向 5 组|四臂同步 0°、±60°、±90°|每组 0 配合错误、0 结构干涉|
+|相向 16 组|依次取 FR/RR、RR/RL、RL/FL、FL/FR，每对取 (+45°, −45°)、(−45°, +45°)、(+90°, −90°)、(−90°, +90°)，其余回中|每组 0 配合错误、0 结构干涉|
+|独立桨轴|逐根分六步各转 60°，读回其余轴姿态|四轴各累计 360°，其余轴保持|
 
-## Phase 3 · 总装验证
+各姿态原始结果均有 4 处 P08A/B 与 P09 的设计过盈，每处 0.531911 mm³。仅把这四对归入卡扣，保存配对名称、体积及原始数量。几何检查采用刚体模型，未模拟打印材料变形、表面粗糙度和卡扣寿命。
 
-总装含 95 个实体叶件，包括 27 件自建零件实例与 68 件 M3 五金，分为 3 种原生刚性子装配。机臂、短舱及桨座的同轴和端面配合使用最接近初始摆位的对齐分支，避免机臂求解后朝内。已回读四臂轴向，机身、机臂均保持在正确的径向位置。[总装](../cad/assemblies/VRQ_ASM_Full.SLDASM)
+## 爆炸与视频
 
-- 起落架子装配初测有四处侧腿螺母穿入 P11，各约 3.79 mm³。P11 螺母入口沿 X 从 ±35.00 mm 延至 ±33.50 mm，座面仍在 ±36.00 mm。原生复检为 0 干涉。[起落架复检](../cad/assemblies/VRQ_SUB_LandingGear-interference.json)
-- 初次总装中位曾检出四处机底螺母与 P01 骨架重叠，各 0.604920 mm³。P02 的 36 mm 方阵螺母槽由 1.50 mm 加深为 2.50 mm，螺母座移至 Y = −14.50 mm，上沿为 −12.10 mm。P02 重建、B-Rep 和草图复检通过。修正后中位结构干涉为 0，仅余四处 P08/P09 卡扣的设计过盈，各 0.531911 mm³。[修正前](../cad/assemblies/initial-assembly-results.json) · [修正后](../cad/assemblies/gear-nut-refit.json)
-- 将 P09 原来的整体锁定替换为桨毂浅座同心、肩面贴合和相位基准面平行三个配合。以 60° 为测量步长，逐桨实测六次连续拖动，总转角均为 360.000°。每次桨帽跟随桨叶，其余三桨位置与四个短舱角度均保持。
-- 中央骨架几何包含 Ø56 × 24 mm 环腔。在安装名义 M3×10 五金的 Baseline 构型中，顶盖螺钉伸至 Y = +7.00 mm，起落架快拆螺钉伸至 Y = −9.00 mm。装入后这些可拆紧固件局部进入环腔，拆下这两组紧固件才能腾出对应区域。
-- 外观细节有简化。P01 的传感器窗和散热槽为直边切口，未单独建周边 1 mm 倒角。P08A/B 用放样轮廓形成圆顺边界，未单独建叶根 R1 圆角。P10 端部用上翘折线轮廓，未单独建 R3 圆角和 0.8 mm 外棱倒角。P11 用裁角桥板，未单独建加强肋圆角。
-- 12 件原生零件各自保留 15 条外部全局方程及可编辑的尺寸约束。本次核对已读取方程值，尚未证明任意修改方程表后所有派生特征会同步更新。
-- 逐次回读四个短舱在同一姿态下的实际角度。中位、同步 ±60°、同步 ±90° 共 5 组，加上四组相邻桨各两种相向方向和两个角度（±45°、±90°），共 21 组。21 组均为 **0 结构干涉、0 配合警告或错误**。原生结果分别保留四处卡扣过盈的体积与组件名。[整机原生动检](../cad/assemblies/motion-and-interference.json)
+[原生视图与时间轴](../cad/assemblies/native-animation.json) 中的 `ExplodedView_Main` 包含 22 步。拆桨后，四个涵道和各自的安装螺钉成组上移，底座向下分离。实际拆装时先退出涵道两侧螺钉。爆炸是分组示意，未逐帧执行拆卸路径碰撞检测。
 
-### 原生爆炸视图与动画
+[16 秒演示视频](../evidence/animations/VRQ_V2_Futurist.mp4) 从重开的 `VRQ_V2_Tilt_Spin_Explode` 原生动画算例按时间取帧，由 SOLIDWORKS 视口输出后编码为 H.264。先自转，4–5 s 停在 +60°，7–8 s 停在 −60°，9 s 两条对角线分别到 +90° 与 −90°，10 s 回中，随后爆炸，16 s 复位。完整解码得到 1920 × 1080、30 fps、480 帧。[视频导出与变换读数](../cad/assemblies/video-export.json)
 
-`ExplodedView_Main` 包含 20 个拆装步骤。实测发现自动生成的首个空链使组件偏离，初次径向爆炸也未沿各机臂展开。移除该空链并启用 `DivergeFromAxis` 后，四臂参考点半径由 36 mm 变为 67 mm，四短舱变为 99 mm。四副桨上移 58 mm，四个整流帽上移 100 mm。末两步分别释放左右雪橇腿。
+## Pack and Go
 
-[原生时间线与关键帧读数](../cad/assemblies/native-animation.json) 记录了 `VRQ_B1_Tilt_Spin_Explode` 的 16 s Animation 算例。查看时先激活该算例并计算。0–2 s 四桨转动，4–5 s 和 7–8 s 停在 +60° 和 −60°，9 s 对角两组分别到达 ±90°，10 s 回中，13.25 s 完全展开，16 s 折叠。各姿态由同一算例的时间键保存。采用原生拖动关键帧，无动力马达。技能初检默认要求 1 台马达，因此初检 JSON 保留了一项不适用于本动画的失败记录。重开检查将此项设为 0，同时核对时长和组件变换。
+源装配在脚本打开时返回过重建提示 32，执行强制重建、检查配合并保存后，源文件重开仍返回此提示。交付入口为 [Pack and Go 压缩包](../cad/VRQ_V2_Pack_and_Go.zip)。[打包记录](../cad/assemblies/pack-result.json) 的 27 项状态码均为 0。包含 13 个打印件、9 个独立五金文件、3 个子装配、1 个总装和 1 份 equations.txt。
 
+[关闭全部文档后从打包目录重开](../cad/assemblies/pack-reopen.json)，首次与再次打开均为 0 警告。26 个文档和 13 条方程文件引用均在包内，装配实例与源 BOM 一致。通过强制重建、配合检查、22 步爆炸与折叠，读到指定原生算例。逐轴拖动与上述 21 组工况在此副本重测，结果相同。
 
-`SaveToAVI` 重开后直接调用返回失败。重新计算后按 `IMotionStudy.SetTime` 采样，使用 `SaveBMP` 保存原生视口，最后一帧取折叠终点。以 FFmpeg 编码 H.264，完整解码为 1920 × 1080、30 fps、480 帧、16.00 s。抽看了自转、正负倾转、极限位、展开和折叠画面。动画用于展示，干涉结论来自上述 21 组原生静态姿态检查，未对每一帧做动态接触求解。[视频](../evidence/animations/VRQ_B1_Baseline.mp4) · [导出与算例复查](../cad/assemblies/video-export.json)
+[同机异目录复测](../cad/assemblies/isolated-rebuild.json) 时，将全部 27 项复制到独立临时目录，暂时移开原打包目录的方程表，在新位置打开总装并强制重建。26 份文档和 13 份零件的方程表均在新目录解析，打开错误、警告、配合错误和中位结构干涉均为 0。测试后还原方程表并核对哈希。本项覆盖同机路径迁移，未在第二台电脑上运行。
 
-## Phase 4 · 打包与复验
+## 送印与配色
 
-[原生打包记录](../cad/assemblies/pack-result.json) · [包内总装](../cad/pack_and_go/VRQ_ASM_Full.SLDASM) · [关闭重开记录](../cad/assemblies/pack-reopen.json)
+[送印压缩包](../manufacturing/VRQ_V2_full.zip) 含 13 份二进制 STL、mesh-audit.json 与 PRINT.txt。按[装配清单](bom-and-interfaces.md)分色打印 30 件。逐项验证 ZIP 可解压，压缩包内各 STL 与导出文件逐字节一致。
 
-- pywin32 直接取得 IPackAndGo 失败，comtypes 生成文件的编码声明与本机解码不符。在临时目录修正生成副本的 UTF-8 声明，用技能的早绑定实现执行原生 SavePackAndGo。25 份输出包含 20 个零件、3 个子装配、1 个总装和 equations.txt。无漏项，返回码全为 0。
-- 开发目录总装打开时曾报 NeedsRegen (32)，重新逐件强制重建另存的一份测试包也复现此警告，该副本已隔离。交付采用重新打包的原始输出，复测只读回和拖动，未将测试状态写回。请从包内总装验收，移动时保留整个目录。
-- 在 GEEKBOOK 本机跨目录验证。关闭本次工程所有文档、确认文档数为 0，再从包内完全解析打开。首次错误 0、警告 0，24 个原生文件全在包内且初始 NeedsRebuild2 全为 0，12 件方程均解析到包内同一文件。95 个叶件汇总与原始清单一致。展开 20 步并折叠，检查原生算例名称。四桨各独立旋转一周，21 姿态复查均为 0 结构干涉、0 配合问题。再次关档重开仍为 0 警告。未在第二台物理计算机上验证。
+- [网格检查](../manufacturing/mesh-audit.json) 共 168,328 个三角面。按有向边唯一反向配对检查得到 0 坏边、0 退化面，网格与原生体积最大相对偏差 0.182%。尺寸单位为 mm，打印轴已转至 +Z。
+- [顺桨](../manufacturing/P08A-sweep.json)和[逆桨](../manufacturing/P08B-sweep.json)的最大网格半径约 50.0003 mm，与 Ø105 圆孔之间的名义 2.5 mm 余量在网格上约为 2.4997 mm。[涵道](../manufacturing/P14-sweep.json)外半径为 56.271 mm，端点姿态实际网格距桌面 19 mm，R51 内的支撑顶点最高为 14 mm。环带下缘 Y = 17.5，半月弧半径 15，两者在转轴法向截面上有 2.5 mm 余量。
+- [完整转动包络](../manufacturing/duct-clearance.json) 将各桨网格的最大半径向外放宽 0.01 mm，最低点下移 0.01 mm。将涵道含双耳的所有三角面裁到这个高度以上，用每个裁剪多边形到轴线的径向投影下界对比整周扫掠圆柱，两种桨均保留至少 2.41 mm 的径向余量。该检查针对数字网格，不包含首件翘曲和轴孔偏心。
+- [打印面检查](../manufacturing/print-faces.json) 统计首层平面及与水平面夹角小于 45° 的朝下三角面投影。统计包含可桥接区，不能直接换算成支撑量。P12 平底接触约 13,042 mm²。P13 侧躺时托盘宽于柱身，柱身下方悬空 9 mm。P02 底面由四脚抬高 3.5 mm。两种桨叶最低点接触面均不足 1 mm²。以上区域应布置支撑，并检查 P05 法兰和 P14 双耳斜撑。当前未完成实体试打或具体打印机切片验证，P13 未达到侧躺完全免支撑目标。
+- [色彩统计](../manufacturing/palette-audit.json) 按指定零件分为白 6 件、黑 19 件、橙 5 件。65 / 30 / 5 为视觉目标。按含底座、内壁和隐藏面的全部打印表面积，未补漆时白、黑、橙分别约为 33.71%、64.16%、2.13%。每臂再按 80 mm² 估算刻线与指针补色后，橙色约占 2.30%。没有把单个视角的可见色比或线材消耗量作为该指标。
 
+## 单关节与实物首件
 
-### 换目录与方程重连
+[单臂限位试验](../cad/joint_test/joint-motion-results.json) 由中位分别转到 ±60°、±90°，继续给出 ±105° 越程指令时，求解器返回 false，读数停在对应的 ±90°。启用“将重合视为干涉”后，两端各出现一处体积为 0 的接触，正常检测无实体重叠。[紧固件剖面装配](../cad/joint_test/joint-stack-results.json) 中两颗交叉 M3 的原生最小距离为 2.80 mm，高于本次沿用的 2.50 mm 验收门槛。原 B1 规范的阶段清单还写有 3.0 mm，当前实体未达到该数值。名义校核按 Ø3.30 孔包络得 2.65 mm，按 Ø3.00 螺栓实体得 2.80 mm。报告中的一处过盈来自桨毂卡扣。
 
-将 25 份文件复制到临时目录后，24 个原生文档均从新位置载入。旧位置仍可访问时，外部方程优先保留旧表路径。原位置不可访问时，刚打开的路径字段也可能仍是旧值。执行一次 **Ctrl+Q 强制重建** 后，实测 12 项链接均指向新目录的 equations.txt，外部引用计数为 0。逐件调用 UpdateValuesFromExternalEquationFile 同样通过。已恢复原包方程表并比对其哈希。若在同一台电脑上保留多份副本并需分别改参数，请对新副本重新执行 Pack and Go，修改前核对方程文件位置。[直接复制](../cad/assemblies/relocation.json) · [旧表不可访问时初始读数](../cad/assemblies/isolated-relocation.json) · [强制重建后](../cad/assemblies/isolated-rebuild.json) · [逐项刷新](../cad/assemblies/isolated-update.json)
+可先用[缩短轴颈与完整短舱](../manufacturing/stl_test_joint/)做低耗材配合试验。[试件网格检查](../cad/joint_test/stl-test-results.json) 两件均通过。轴颈试样只用于检查止口、限位及阻尼，整机请使用完整 P05。
 
-### 网格与首件
+## 原生窗口截图
 
-[打印清单与接口](bom-and-interfaces.md) · [12 件网格检查](../manufacturing/mesh-audit.json) · [试打两件](../manufacturing/stl_test_joint/) · [整机 12 种文件](../manufacturing/stl_full/)
+[27 张完整截图](../evidence/screenshots/) 均为 SOLIDWORKS 窗口采集，保留工具栏和特征树或对应的检测面板。局部特写使用原生视图缩放。
 
-原生默认网格的最大体积偏差约 1.52%。重新导出时请求弦高偏差 0.006 mm、角度公差 3°，随后还原用户导出设置。仅对导出的点和法向做刚体旋转，平移顶点使最低点位于 Z = 0。按落盘二进制数据重新核对，每条边有且只有一条反向共边，退化三角面为 0，整机各件与原实体体积偏差绝对值均小于 0.183%。P06 试打与整机文件相同。未做实体打印，阻尼、悬垂支撑及卡扣松紧尚待首件确认。
-
-### 真实窗口截图
-
-以下 15 张均为 SOLIDWORKS 完整窗口，分辨率 2240 × 1328。按图号逐张目视核对，保留原始界面。干涉检查时左侧为原生检查面板。
-
-|图号|内容|
+|检查内容|截图|
 |---|---|
-|[01](../evidence/screenshots/01_full_iso_0deg.png) · [01b](../evidence/screenshots/01b_full_oblique.png)|中位总装等轴测与斜视|
-|[02](../evidence/screenshots/02_axial_tilt_neg60.png) · [03](../evidence/screenshots/03_axial_tilt_0deg.png) · [04](../evidence/screenshots/04_axial_tilt_pos60.png) · [05](../evidence/screenshots/05_axial_tilt_90deg.png)|沿机臂轴观察 −60°、0°、+60° 和 +90°|
-|[06](../evidence/screenshots/06_section_joint_stackup.png)|通过两根轴线的前视剖面|
-|[07a 原始](../evidence/screenshots/07a_interference_raw.png) · [07 结构](../evidence/screenshots/07_interference_zero.png)|四处桨帽过盈各约 0.53 mm³。仅在面板临时忽略这四处后显示无干涉，保留“4 忽略的干涉”计数，未保存排除状态|
-|[08](../evidence/screenshots/08_exploded_view.png)|整机展开|
-|[09](../evidence/screenshots/09_interface_cavities.png) · [09b](../evidence/screenshots/09b_top_port.png) · [09c](../evidence/screenshots/09c_base_pattern.png) · [09d](../evidence/screenshots/09d_pod_ears.png) · [09e](../evidence/screenshots/09e_arm_flange.png)|中央腔、顶孔、底面方阵、侧向孔和机臂法兰|
+|整机|[中位](../evidence/screenshots/01_full_iso_0deg.png) · [斜视](../evidence/screenshots/01b_full_oblique.png) · [高视角](../evidence/screenshots/01c_gallery.png) · [俯视](../evidence/screenshots/14_plan.png)|
+|涵道随动|[+60°](../evidence/screenshots/10_iso_pos60.png) · [−60°](../evidence/screenshots/11_iso_neg60.png) · [对角 ±90°](../evidence/screenshots/15_diagonal.png)|
+|游标对准|[−60°](../evidence/screenshots/02_axial_tilt_neg60.png) · [0°](../evidence/screenshots/03_axial_tilt_0deg.png) · [+60°](../evidence/screenshots/04_axial_tilt_pos60.png) · [90°](../evidence/screenshots/05_axial_tilt_90deg.png)|
+|干涉与装配|[关节剖面](../evidence/screenshots/06_section_joint_stackup.png) · [原始 4 处](../evidence/screenshots/07a_interference_raw.png) · [仅隔离卡扣后](../evidence/screenshots/07_interference_zero.png) · [爆炸](../evidence/screenshots/08_exploded_view.png)|
+|机身与底座|[腔体](../evidence/screenshots/09_interface_cavities.png) · [顶甲正视](../evidence/screenshots/12_windows_inscription.png) · [透视窗斜视](../evidence/screenshots/12b_windows_oblique.png) · [字盖](../evidence/screenshots/detail_P04.png) · [侧面](../evidence/screenshots/13_monolith_side.png) · [底座刻字](../evidence/screenshots/detail_P12.png)|
+|零件细节|[下甲](../evidence/screenshots/detail_P02.png) · [上甲](../evidence/screenshots/detail_P03.png) · [机臂](../evidence/screenshots/detail_P05.png) · [短舱](../evidence/screenshots/detail_P06.png) · [立柱](../evidence/screenshots/detail_P13.png) · [涵道](../evidence/screenshots/detail_P14.png)|
 
-### 交付核对
+## 文件核验
 
-[文件清单和逐文件 SHA256](SHA256SUMS.txt) 以仓库根目录为基准，覆盖 CAD、制造文件、证据、脚本、工程基线和两份交付文档，排除清单本身、临时文件和缓存。打包文件的原生导出摘要另见 [pack-result.json](../cad/assemblies/pack-result.json)。分支保留在本地，待验收。
-
-[Pack and Go 压缩包](../cad/VRQ_B1_Pack_and_Go.zip) · [单关节试打包](../manufacturing/VRQ_B1_test_joint.zip) · [整机送印包](../manufacturing/VRQ_B1_full.zip)。两个送印包各含独立的 PRINT.txt，按文件名列出件数和颜色。
+[SHA256 清单](SHA256SUMS.txt) 按仓库相对路径列出 CAD、制造、证据、脚本、双语说明、B1 规范和本次两份工程文档。在完整 Git 检出目录运行 [check_delivery.py](../scripts/check_delivery.py) 可离线核对摘要、文档链接、压缩包内容与两次各 21 组姿态的记录。脚本只读取既有证据，重新求解需使用 SOLIDWORKS 2026。

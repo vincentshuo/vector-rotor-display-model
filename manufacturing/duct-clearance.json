@@ -1,0 +1,16 @@
+{
+  "P08A": {
+    "shaft_rotation_degrees": 360,
+    "inflated_radius_mm": 50.01031185030387,
+    "bottom_mm": 19.69256423950195,
+    "duct_radial_lower_bound_mm": 52.4233009800792,
+    "radial_margin_in_shared_height_mm": 2.412989129775326
+  },
+  "P08B": {
+    "shaft_rotation_degrees": 360,
+    "inflated_radius_mm": 50.010316411250436,
+    "bottom_mm": 19.70633720397949,
+    "duct_radial_lower_bound_mm": 52.4233009800792,
+    "radial_margin_in_shared_height_mm": 2.4129845688287617
+  }
+}

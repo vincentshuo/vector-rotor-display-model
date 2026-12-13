@@ -1,170 +1,245 @@
 {
-  "status": "pass",
-  "sketches": [
-    {
-      "status": "pass",
-      "constrained_status": 3,
-      "dimension_count": 4,
-      "relation_count": 19,
-      "fix_count": 0,
-      "dimension_names": [
-        "D1@草图1",
-        "D2@草图1",
-        "D3@草图1",
-        "D4@草图1"
-      ],
-      "errors": [],
-      "name": "草图1",
-      "consumed_by": [
-        "Upper shell base plate"
-      ],
-      "dangling": false
-    },
-    {
-      "status": "pass",
-      "constrained_status": 3,
-      "dimension_count": 4,
-      "relation_count": 19,
-      "fix_count": 0,
-      "dimension_names": [
-        "D1@草图2",
-        "D2@草图2",
-        "D3@草图2",
-        "D4@草图2"
-      ],
-      "errors": [],
-      "name": "草图2",
-      "consumed_by": [
-        "45 degree upper perimeter bevel"
-      ],
-      "dangling": false
-    },
-    {
-      "status": "pass",
-      "constrained_status": 3,
-      "dimension_count": 5,
-      "relation_count": 6,
-      "fix_count": 0,
-      "dimension_names": [
-        "D1@草图3",
-        "D2@草图3",
-        "D3@草图3",
-        "D4@草图3",
-        "D5@草图3"
-      ],
-      "errors": [],
-      "name": "草图3",
-      "consumed_by": [
-        "Pair of locating pins"
-      ],
-      "dangling": false
-    },
-    {
-      "status": "pass",
-      "constrained_status": 3,
-      "dimension_count": 9,
-      "relation_count": 20,
-      "fix_count": 0,
-      "dimension_names": [
-        "D1@草图4",
-        "D2@草图4",
-        "D3@草图4",
-        "D4@草图4",
-        "D5@草图4",
-        "D6@草图4",
-        "D7@草图4",
-        "D8@草图4",
-        "D9@草图4"
-      ],
-      "errors": [],
-      "name": "草图4",
-      "consumed_by": [
-        "Centre opening and six M3 through holes"
-      ],
-      "dangling": false
-    },
-    {
-      "status": "pass",
-      "constrained_status": 3,
-      "dimension_count": 1,
-      "relation_count": 2,
-      "fix_count": 0,
-      "dimension_names": [
-        "D1@草图5"
-      ],
-      "errors": [],
-      "name": "草图5",
-      "consumed_by": [
-        "30 mm cover seat"
-      ],
-      "dangling": false
-    },
-    {
-      "status": "pass",
-      "constrained_status": 3,
-      "dimension_count": 5,
-      "relation_count": 12,
-      "fix_count": 0,
-      "dimension_names": [
-        "D1@草图6",
-        "D2@草图6",
-        "D3@草图6",
-        "D4@草图6",
-        "D5@草图6"
-      ],
-      "errors": [],
-      "name": "草图6",
-      "consumed_by": [
-        "Four shell screw head seats"
-      ],
-      "dangling": false
-    },
-    {
-      "status": "pass",
-      "constrained_status": 3,
-      "dimension_count": 32,
-      "relation_count": 32,
-      "fix_count": 0,
-      "dimension_names": [
-        "D10@草图7",
-        "D11@草图7",
-        "D12@草图7",
-        "D13@草图7",
-        "D14@草图7",
-        "D15@草图7",
-        "D16@草图7",
-        "D17@草图7",
-        "D18@草图7",
-        "D19@草图7",
-        "D1@草图7",
-        "D20@草图7",
-        "D21@草图7",
-        "D22@草图7",
-        "D23@草图7",
-        "D24@草图7",
-        "D25@草图7",
-        "D26@草图7",
-        "D27@草图7",
-        "D28@草图7",
-        "D29@草图7",
-        "D2@草图7",
-        "D30@草图7",
-        "D31@草图7",
-        "D32@草图7",
-        "D3@草图7",
-        "D4@草图7",
-        "D5@草图7",
-        "D6@草图7",
-        "D7@草图7",
-        "D8@草图7",
-        "D9@草图7"
-      ],
-      "errors": [],
-      "name": "草图7",
-      "consumed_by": [
-        "Four radial shell ribs"
-      ],
-      "dangling": false
-    }
-  ]
+  "part": "VRQ_P03_Body_Upper",
+  "rgb": [
+    235,
+    238,
+    242
+  ],
+  "sketches": {
+    "status": "pass",
+    "sketches": [
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 4,
+        "relation_count": 19,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@\u8349\u56fe1",
+          "D2@\u8349\u56fe1",
+          "D3@\u8349\u56fe1",
+          "D4@\u8349\u56fe1"
+        ],
+        "errors": [],
+        "name": "\u8349\u56fe1",
+        "consumed_by": [
+          "Recessed shadow reveal"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 24,
+        "relation_count": 24,
+        "fix_count": 0,
+        "dimension_names": [
+          "D10@\u8349\u56fe2",
+          "D11@\u8349\u56fe2",
+          "D12@\u8349\u56fe2",
+          "D13@\u8349\u56fe2",
+          "D14@\u8349\u56fe2",
+          "D15@\u8349\u56fe2",
+          "D16@\u8349\u56fe2",
+          "D17@\u8349\u56fe2",
+          "D18@\u8349\u56fe2",
+          "D19@\u8349\u56fe2",
+          "D1@\u8349\u56fe2",
+          "D20@\u8349\u56fe2",
+          "D21@\u8349\u56fe2",
+          "D22@\u8349\u56fe2",
+          "D23@\u8349\u56fe2",
+          "D24@\u8349\u56fe2",
+          "D2@\u8349\u56fe2",
+          "D3@\u8349\u56fe2",
+          "D4@\u8349\u56fe2",
+          "D5@\u8349\u56fe2",
+          "D6@\u8349\u56fe2",
+          "D7@\u8349\u56fe2",
+          "D8@\u8349\u56fe2",
+          "D9@\u8349\u56fe2"
+        ],
+        "errors": [],
+        "name": "\u8349\u56fe2",
+        "consumed_by": [
+          "Swept arrow skin"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 24,
+        "relation_count": 24,
+        "fix_count": 0,
+        "dimension_names": [
+          "D10@\u8349\u56fe3",
+          "D11@\u8349\u56fe3",
+          "D12@\u8349\u56fe3",
+          "D13@\u8349\u56fe3",
+          "D14@\u8349\u56fe3",
+          "D15@\u8349\u56fe3",
+          "D16@\u8349\u56fe3",
+          "D17@\u8349\u56fe3",
+          "D18@\u8349\u56fe3",
+          "D19@\u8349\u56fe3",
+          "D1@\u8349\u56fe3",
+          "D20@\u8349\u56fe3",
+          "D21@\u8349\u56fe3",
+          "D22@\u8349\u56fe3",
+          "D23@\u8349\u56fe3",
+          "D24@\u8349\u56fe3",
+          "D2@\u8349\u56fe3",
+          "D3@\u8349\u56fe3",
+          "D4@\u8349\u56fe3",
+          "D5@\u8349\u56fe3",
+          "D6@\u8349\u56fe3",
+          "D7@\u8349\u56fe3",
+          "D8@\u8349\u56fe3",
+          "D9@\u8349\u56fe3"
+        ],
+        "errors": [],
+        "name": "\u8349\u56fe3",
+        "consumed_by": [
+          "Perimeter light break"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 5,
+        "relation_count": 6,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@\u8349\u56fe4",
+          "D2@\u8349\u56fe4",
+          "D3@\u8349\u56fe4",
+          "D4@\u8349\u56fe4",
+          "D5@\u8349\u56fe4"
+        ],
+        "errors": [],
+        "name": "\u8349\u56fe4",
+        "consumed_by": [
+          "Pair of locating pins"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 8,
+        "relation_count": 21,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@\u8349\u56fe5",
+          "D2@\u8349\u56fe5",
+          "D3@\u8349\u56fe5",
+          "D4@\u8349\u56fe5",
+          "D5@\u8349\u56fe5",
+          "D6@\u8349\u56fe5",
+          "D7@\u8349\u56fe5",
+          "D8@\u8349\u56fe5"
+        ],
+        "errors": [],
+        "name": "\u8349\u56fe5",
+        "consumed_by": [
+          "Central port and fasteners"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 1,
+        "relation_count": 2,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@\u8349\u56fe6"
+        ],
+        "errors": [],
+        "name": "\u8349\u56fe6",
+        "consumed_by": [
+          "Recess for identity disc"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 6,
+        "relation_count": 12,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@\u8349\u56fe7",
+          "D2@\u8349\u56fe7",
+          "D3@\u8349\u56fe7",
+          "D4@\u8349\u56fe7",
+          "D5@\u8349\u56fe7",
+          "D6@\u8349\u56fe7"
+        ],
+        "errors": [],
+        "name": "\u8349\u56fe7",
+        "consumed_by": [
+          "Shell counterbores"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 40,
+        "relation_count": 40,
+        "fix_count": 0,
+        "dimension_names": [
+          "D10@\u8349\u56fe8",
+          "D11@\u8349\u56fe8",
+          "D12@\u8349\u56fe8",
+          "D13@\u8349\u56fe8",
+          "D14@\u8349\u56fe8",
+          "D15@\u8349\u56fe8",
+          "D16@\u8349\u56fe8",
+          "D17@\u8349\u56fe8",
+          "D18@\u8349\u56fe8",
+          "D19@\u8349\u56fe8",
+          "D1@\u8349\u56fe8",
+          "D20@\u8349\u56fe8",
+          "D21@\u8349\u56fe8",
+          "D22@\u8349\u56fe8",
+          "D23@\u8349\u56fe8",
+          "D24@\u8349\u56fe8",
+          "D25@\u8349\u56fe8",
+          "D26@\u8349\u56fe8",
+          "D27@\u8349\u56fe8",
+          "D28@\u8349\u56fe8",
+          "D29@\u8349\u56fe8",
+          "D2@\u8349\u56fe8",
+          "D30@\u8349\u56fe8",
+          "D31@\u8349\u56fe8",
+          "D32@\u8349\u56fe8",
+          "D33@\u8349\u56fe8",
+          "D34@\u8349\u56fe8",
+          "D35@\u8349\u56fe8",
+          "D36@\u8349\u56fe8",
+          "D37@\u8349\u56fe8",
+          "D38@\u8349\u56fe8",
+          "D39@\u8349\u56fe8",
+          "D3@\u8349\u56fe8",
+          "D40@\u8349\u56fe8",
+          "D4@\u8349\u56fe8",
+          "D5@\u8349\u56fe8",
+          "D6@\u8349\u56fe8",
+          "D7@\u8349\u56fe8",
+          "D8@\u8349\u56fe8",
+          "D9@\u8349\u56fe8"
+        ],
+        "errors": [],
+        "name": "\u8349\u56fe8",
+        "consumed_by": [
+          "Four diagonal observation apertures"
+        ],
+        "dangling": false
+      }
+    ]
+  }
 }

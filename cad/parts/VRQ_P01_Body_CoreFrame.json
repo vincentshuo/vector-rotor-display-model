@@ -1,276 +1,284 @@
 {
-  "status": "pass",
-  "sketches": [
-    {
-      "status": "pass",
-      "constrained_status": 3,
-      "dimension_count": 4,
-      "relation_count": 19,
-      "fix_count": 0,
-      "dimension_names": [
-        "D1@草图1",
-        "D2@草图1",
-        "D3@草图1",
-        "D4@草图1"
-      ],
-      "errors": [],
-      "name": "草图1",
-      "consumed_by": [
-        "24 mm octagonal central frame"
-      ],
-      "dangling": false
-    },
-    {
-      "status": "pass",
-      "constrained_status": 3,
-      "dimension_count": 6,
-      "relation_count": 14,
-      "fix_count": 0,
-      "dimension_names": [
-        "D1@草图2",
-        "D2@草图2",
-        "D3@草图2",
-        "D4@草图2",
-        "D5@草图2",
-        "D6@草图2"
-      ],
-      "errors": [],
-      "name": "草图2",
-      "consumed_by": [
-        "56 mm cavity and shell bolt bores"
-      ],
-      "dangling": false
-    },
-    {
-      "status": "pass",
-      "constrained_status": 3,
-      "dimension_count": 5,
-      "relation_count": 6,
-      "fix_count": 0,
-      "dimension_names": [
-        "D1@草图3",
-        "D2@草图3",
-        "D3@草图3",
-        "D4@草图3",
-        "D5@草图3"
-      ],
-      "errors": [],
-      "name": "草图3",
-      "consumed_by": [
-        "Blind locating sockets -1"
-      ],
-      "dangling": false
-    },
-    {
-      "status": "pass",
-      "constrained_status": 3,
-      "dimension_count": 5,
-      "relation_count": 6,
-      "fix_count": 0,
-      "dimension_names": [
-        "D1@草图4",
-        "D2@草图4",
-        "D3@草图4",
-        "D4@草图4",
-        "D5@草图4"
-      ],
-      "errors": [],
-      "name": "草图4",
-      "consumed_by": [
-        "Blind locating sockets +1"
-      ],
-      "dangling": false
-    },
-    {
-      "status": "pass",
-      "constrained_status": 3,
-      "dimension_count": 4,
-      "relation_count": 8,
-      "fix_count": 0,
-      "dimension_names": [
-        "D1@草图5",
-        "D2@草图5",
-        "D3@草图5",
-        "D4@草图5"
-      ],
-      "errors": [],
-      "name": "草图5",
-      "consumed_by": [
-        "Flange and 10 mm service passage"
-      ],
-      "dangling": false
-    },
-    {
-      "status": "pass",
-      "constrained_status": 3,
-      "dimension_count": 5,
-      "relation_count": 29,
-      "fix_count": 0,
-      "dimension_names": [
-        "D1@草图6",
-        "D2@草图6",
-        "D3@草图6",
-        "D4@草图6",
-        "D5@草图6"
-      ],
-      "errors": [],
-      "name": "草图6",
-      "consumed_by": [
-        "Two flange key pockets"
-      ],
-      "dangling": false
-    },
-    {
-      "status": "pass",
-      "constrained_status": 3,
-      "dimension_count": 24,
-      "relation_count": 24,
-      "fix_count": 0,
-      "dimension_names": [
-        "D10@草图7",
-        "D11@草图7",
-        "D12@草图7",
-        "D13@草图7",
-        "D14@草图7",
-        "D15@草图7",
-        "D16@草图7",
-        "D17@草图7",
-        "D18@草图7",
-        "D19@草图7",
-        "D1@草图7",
-        "D20@草图7",
-        "D21@草图7",
-        "D22@草图7",
-        "D23@草图7",
-        "D24@草图7",
-        "D2@草图7",
-        "D3@草图7",
-        "D4@草图7",
-        "D5@草图7",
-        "D6@草图7",
-        "D7@草图7",
-        "D8@草图7",
-        "D9@草图7"
-      ],
-      "errors": [],
-      "name": "草图7",
-      "consumed_by": [
-        "Two inner flange nut seats"
-      ],
-      "dangling": false
-    },
-    {
-      "status": "pass",
-      "constrained_status": 3,
-      "dimension_count": 5,
-      "relation_count": 29,
-      "fix_count": 0,
-      "dimension_names": [
-        "D1@草图8",
-        "D2@草图8",
-        "D3@草图8",
-        "D4@草图8",
-        "D5@草图8"
-      ],
-      "errors": [],
-      "name": "草图8",
-      "consumed_by": [
-        "Dual forward sensor windows"
-      ],
-      "dangling": false
-    },
-    {
-      "status": "pass",
-      "constrained_status": 3,
-      "dimension_count": 16,
-      "relation_count": 16,
-      "fix_count": 0,
-      "dimension_names": [
-        "D10@草图9",
-        "D11@草图9",
-        "D12@草图9",
-        "D13@草图9",
-        "D14@草图9",
-        "D15@草图9",
-        "D16@草图9",
-        "D1@草图9",
-        "D2@草图9",
-        "D3@草图9",
-        "D4@草图9",
-        "D5@草图9",
-        "D6@草图9",
-        "D7@草图9",
-        "D8@草图9",
-        "D9@草图9"
-      ],
-      "errors": [],
-      "name": "草图9",
-      "consumed_by": [
-        "Twin cooling slots at 90"
-      ],
-      "dangling": false
-    },
-    {
-      "status": "pass",
-      "constrained_status": 3,
-      "dimension_count": 16,
-      "relation_count": 16,
-      "fix_count": 0,
-      "dimension_names": [
-        "D10@草图10",
-        "D11@草图10",
-        "D12@草图10",
-        "D13@草图10",
-        "D14@草图10",
-        "D15@草图10",
-        "D16@草图10",
-        "D1@草图10",
-        "D2@草图10",
-        "D3@草图10",
-        "D4@草图10",
-        "D5@草图10",
-        "D6@草图10",
-        "D7@草图10",
-        "D8@草图10",
-        "D9@草图10"
-      ],
-      "errors": [],
-      "name": "草图10",
-      "consumed_by": [
-        "Twin cooling slots at 180"
-      ],
-      "dangling": false
-    },
-    {
-      "status": "pass",
-      "constrained_status": 3,
-      "dimension_count": 16,
-      "relation_count": 16,
-      "fix_count": 0,
-      "dimension_names": [
-        "D10@草图11",
-        "D11@草图11",
-        "D12@草图11",
-        "D13@草图11",
-        "D14@草图11",
-        "D15@草图11",
-        "D16@草图11",
-        "D1@草图11",
-        "D2@草图11",
-        "D3@草图11",
-        "D4@草图11",
-        "D5@草图11",
-        "D6@草图11",
-        "D7@草图11",
-        "D8@草图11",
-        "D9@草图11"
-      ],
-      "errors": [],
-      "name": "草图11",
-      "consumed_by": [
-        "Twin cooling slots at 270"
-      ],
-      "dangling": false
-    }
-  ]
+  "part": "VRQ_P01_Body_CoreFrame",
+  "rgb": [
+    38,
+    42,
+    48
+  ],
+  "sketches": {
+    "status": "pass",
+    "sketches": [
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 4,
+        "relation_count": 19,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@\u8349\u56fe1",
+          "D2@\u8349\u56fe1",
+          "D3@\u8349\u56fe1",
+          "D4@\u8349\u56fe1"
+        ],
+        "errors": [],
+        "name": "\u8349\u56fe1",
+        "consumed_by": [
+          "24 mm octagonal central frame"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 6,
+        "relation_count": 14,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@\u8349\u56fe2",
+          "D2@\u8349\u56fe2",
+          "D3@\u8349\u56fe2",
+          "D4@\u8349\u56fe2",
+          "D5@\u8349\u56fe2",
+          "D6@\u8349\u56fe2"
+        ],
+        "errors": [],
+        "name": "\u8349\u56fe2",
+        "consumed_by": [
+          "56 mm cavity and shell bolt bores"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 5,
+        "relation_count": 6,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@\u8349\u56fe3",
+          "D2@\u8349\u56fe3",
+          "D3@\u8349\u56fe3",
+          "D4@\u8349\u56fe3",
+          "D5@\u8349\u56fe3"
+        ],
+        "errors": [],
+        "name": "\u8349\u56fe3",
+        "consumed_by": [
+          "Blind locating sockets -1"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 5,
+        "relation_count": 6,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@\u8349\u56fe4",
+          "D2@\u8349\u56fe4",
+          "D3@\u8349\u56fe4",
+          "D4@\u8349\u56fe4",
+          "D5@\u8349\u56fe4"
+        ],
+        "errors": [],
+        "name": "\u8349\u56fe4",
+        "consumed_by": [
+          "Blind locating sockets +1"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 4,
+        "relation_count": 8,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@\u8349\u56fe5",
+          "D2@\u8349\u56fe5",
+          "D3@\u8349\u56fe5",
+          "D4@\u8349\u56fe5"
+        ],
+        "errors": [],
+        "name": "\u8349\u56fe5",
+        "consumed_by": [
+          "Flange and 10 mm service passage"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 5,
+        "relation_count": 29,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@\u8349\u56fe6",
+          "D2@\u8349\u56fe6",
+          "D3@\u8349\u56fe6",
+          "D4@\u8349\u56fe6",
+          "D5@\u8349\u56fe6"
+        ],
+        "errors": [],
+        "name": "\u8349\u56fe6",
+        "consumed_by": [
+          "Two flange key pockets"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 24,
+        "relation_count": 24,
+        "fix_count": 0,
+        "dimension_names": [
+          "D10@\u8349\u56fe7",
+          "D11@\u8349\u56fe7",
+          "D12@\u8349\u56fe7",
+          "D13@\u8349\u56fe7",
+          "D14@\u8349\u56fe7",
+          "D15@\u8349\u56fe7",
+          "D16@\u8349\u56fe7",
+          "D17@\u8349\u56fe7",
+          "D18@\u8349\u56fe7",
+          "D19@\u8349\u56fe7",
+          "D1@\u8349\u56fe7",
+          "D20@\u8349\u56fe7",
+          "D21@\u8349\u56fe7",
+          "D22@\u8349\u56fe7",
+          "D23@\u8349\u56fe7",
+          "D24@\u8349\u56fe7",
+          "D2@\u8349\u56fe7",
+          "D3@\u8349\u56fe7",
+          "D4@\u8349\u56fe7",
+          "D5@\u8349\u56fe7",
+          "D6@\u8349\u56fe7",
+          "D7@\u8349\u56fe7",
+          "D8@\u8349\u56fe7",
+          "D9@\u8349\u56fe7"
+        ],
+        "errors": [],
+        "name": "\u8349\u56fe7",
+        "consumed_by": [
+          "Two inner flange nut seats"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 5,
+        "relation_count": 29,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@\u8349\u56fe8",
+          "D2@\u8349\u56fe8",
+          "D3@\u8349\u56fe8",
+          "D4@\u8349\u56fe8",
+          "D5@\u8349\u56fe8"
+        ],
+        "errors": [],
+        "name": "\u8349\u56fe8",
+        "consumed_by": [
+          "Dual forward sensor windows"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 16,
+        "relation_count": 16,
+        "fix_count": 0,
+        "dimension_names": [
+          "D10@\u8349\u56fe9",
+          "D11@\u8349\u56fe9",
+          "D12@\u8349\u56fe9",
+          "D13@\u8349\u56fe9",
+          "D14@\u8349\u56fe9",
+          "D15@\u8349\u56fe9",
+          "D16@\u8349\u56fe9",
+          "D1@\u8349\u56fe9",
+          "D2@\u8349\u56fe9",
+          "D3@\u8349\u56fe9",
+          "D4@\u8349\u56fe9",
+          "D5@\u8349\u56fe9",
+          "D6@\u8349\u56fe9",
+          "D7@\u8349\u56fe9",
+          "D8@\u8349\u56fe9",
+          "D9@\u8349\u56fe9"
+        ],
+        "errors": [],
+        "name": "\u8349\u56fe9",
+        "consumed_by": [
+          "Twin cooling slots at 90"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 16,
+        "relation_count": 16,
+        "fix_count": 0,
+        "dimension_names": [
+          "D10@\u8349\u56fe10",
+          "D11@\u8349\u56fe10",
+          "D12@\u8349\u56fe10",
+          "D13@\u8349\u56fe10",
+          "D14@\u8349\u56fe10",
+          "D15@\u8349\u56fe10",
+          "D16@\u8349\u56fe10",
+          "D1@\u8349\u56fe10",
+          "D2@\u8349\u56fe10",
+          "D3@\u8349\u56fe10",
+          "D4@\u8349\u56fe10",
+          "D5@\u8349\u56fe10",
+          "D6@\u8349\u56fe10",
+          "D7@\u8349\u56fe10",
+          "D8@\u8349\u56fe10",
+          "D9@\u8349\u56fe10"
+        ],
+        "errors": [],
+        "name": "\u8349\u56fe10",
+        "consumed_by": [
+          "Twin cooling slots at 180"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 16,
+        "relation_count": 16,
+        "fix_count": 0,
+        "dimension_names": [
+          "D10@\u8349\u56fe11",
+          "D11@\u8349\u56fe11",
+          "D12@\u8349\u56fe11",
+          "D13@\u8349\u56fe11",
+          "D14@\u8349\u56fe11",
+          "D15@\u8349\u56fe11",
+          "D16@\u8349\u56fe11",
+          "D1@\u8349\u56fe11",
+          "D2@\u8349\u56fe11",
+          "D3@\u8349\u56fe11",
+          "D4@\u8349\u56fe11",
+          "D5@\u8349\u56fe11",
+          "D6@\u8349\u56fe11",
+          "D7@\u8349\u56fe11",
+          "D8@\u8349\u56fe11",
+          "D9@\u8349\u56fe11"
+        ],
+        "errors": [],
+        "name": "\u8349\u56fe11",
+        "consumed_by": [
+          "Twin cooling slots at 270"
+        ],
+        "dangling": false
+      }
+    ]
+  }
 }

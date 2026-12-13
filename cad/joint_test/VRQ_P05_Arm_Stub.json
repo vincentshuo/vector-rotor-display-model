@@ -6,10 +6,11 @@
       {
         "status": "pass",
         "constrained_status": 3,
-        "dimension_count": 9,
+        "dimension_count": 10,
         "relation_count": 20,
         "fix_count": 0,
         "dimension_names": [
+          "D10@草图1",
           "D1@草图1",
           "D2@草图1",
           "D3@草图1",
@@ -31,7 +32,7 @@
         "status": "pass",
         "constrained_status": 3,
         "dimension_count": 3,
-        "relation_count": 10,
+        "relation_count": 11,
         "fix_count": 0,
         "dimension_names": [
           "D1@草图2",
@@ -40,6 +41,24 @@
         ],
         "errors": [],
         "name": "草图2",
+        "consumed_by": [
+          "Crescent lower relief R12"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 3,
+        "relation_count": 10,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@草图3",
+          "D2@草图3",
+          "D3@草图3"
+        ],
+        "errors": [],
+        "name": "草图3",
         "consumed_by": [
           "20 degree mechanical stop"
         ],
@@ -52,12 +71,12 @@
         "relation_count": 12,
         "fix_count": 0,
         "dimension_names": [
-          "D1@草图3",
-          "D2@草图3",
-          "D3@草图3"
+          "D1@草图4",
+          "D2@草图4",
+          "D3@草图4"
         ],
         "errors": [],
-        "name": "草图3",
+        "name": "草图4",
         "consumed_by": [
           "DIN 985 underside insertion channel"
         ],
@@ -70,28 +89,28 @@
         "relation_count": 87,
         "fix_count": 0,
         "dimension_names": [
-          "D10@草图4",
-          "D11@草图4",
-          "D12@草图4",
-          "D13@草图4",
-          "D14@草图4",
-          "D15@草图4",
-          "D16@草图4",
-          "D17@草图4",
-          "D18@草图4",
-          "D19@草图4",
-          "D1@草图4",
-          "D2@草图4",
-          "D3@草图4",
-          "D4@草图4",
-          "D5@草图4",
-          "D6@草图4",
-          "D7@草图4",
-          "D8@草图4",
-          "D9@草图4"
+          "D10@草图5",
+          "D11@草图5",
+          "D12@草图5",
+          "D13@草图5",
+          "D14@草图5",
+          "D15@草图5",
+          "D16@草图5",
+          "D17@草图5",
+          "D18@草图5",
+          "D19@草图5",
+          "D1@草图5",
+          "D2@草图5",
+          "D3@草图5",
+          "D4@草图5",
+          "D5@草图5",
+          "D6@草图5",
+          "D7@草图5",
+          "D8@草图5",
+          "D9@草图5"
         ],
         "errors": [],
-        "name": "草图4",
+        "name": "草图5",
         "consumed_by": [
           "Seven engraved dial graduations"
         ],
@@ -101,10 +120,10 @@
   },
   "box_mm": [
     31.999999999999993,
-    -16.0,
-    -16.0,
+    -12.0,
+    -15.0,
     54.0,
-    16.0,
-    16.0
+    15.0,
+    15.0
   ]
 }

@@ -1,0 +1,181 @@
+{
+  "part": "VRQ_P13_Stand_Pillar",
+  "rgb": [
+    38,
+    42,
+    48
+  ],
+  "sketches": {
+    "status": "pass",
+    "sketches": [
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 12,
+        "relation_count": 12,
+        "fix_count": 0,
+        "dimension_names": [
+          "D10@\u8349\u56fe1",
+          "D11@\u8349\u56fe1",
+          "D12@\u8349\u56fe1",
+          "D1@\u8349\u56fe1",
+          "D2@\u8349\u56fe1",
+          "D3@\u8349\u56fe1",
+          "D4@\u8349\u56fe1",
+          "D5@\u8349\u56fe1",
+          "D6@\u8349\u56fe1",
+          "D7@\u8349\u56fe1",
+          "D8@\u8349\u56fe1",
+          "D9@\u8349\u56fe1"
+        ],
+        "errors": [],
+        "name": "\u8349\u56fe1",
+        "consumed_by": [
+          "Swept 45 degree spine"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 8,
+        "relation_count": 8,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@\u8349\u56fe2",
+          "D2@\u8349\u56fe2",
+          "D3@\u8349\u56fe2",
+          "D4@\u8349\u56fe2",
+          "D5@\u8349\u56fe2",
+          "D6@\u8349\u56fe2",
+          "D7@\u8349\u56fe2",
+          "D8@\u8349\u56fe2"
+        ],
+        "errors": [],
+        "name": "\u8349\u56fe2",
+        "consumed_by": [
+          "Daylight slot"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 5,
+        "relation_count": 19,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@\u8349\u56fe3",
+          "D2@\u8349\u56fe3",
+          "D3@\u8349\u56fe3",
+          "D4@\u8349\u56fe3",
+          "D5@\u8349\u56fe3"
+        ],
+        "errors": [],
+        "name": "\u8349\u56fe3",
+        "consumed_by": [
+          "Tray with raked corners"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 5,
+        "relation_count": 12,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@\u8349\u56fe4",
+          "D2@\u8349\u56fe4",
+          "D3@\u8349\u56fe4",
+          "D4@\u8349\u56fe4",
+          "D5@\u8349\u56fe4"
+        ],
+        "errors": [],
+        "name": "\u8349\u56fe4",
+        "consumed_by": [
+          "Square quick-release pattern"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 5,
+        "relation_count": 12,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@\u8349\u56fe5",
+          "D2@\u8349\u56fe5",
+          "D3@\u8349\u56fe5",
+          "D4@\u8349\u56fe5",
+          "D5@\u8349\u56fe5"
+        ],
+        "errors": [],
+        "name": "\u8349\u56fe5",
+        "consumed_by": [
+          "Flush fastener clearances"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 4,
+        "relation_count": 10,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@\u8349\u56fe6",
+          "D2@\u8349\u56fe6",
+          "D3@\u8349\u56fe6",
+          "D4@\u8349\u56fe6"
+        ],
+        "errors": [],
+        "name": "\u8349\u56fe6",
+        "consumed_by": [
+          "Rectangular locating tenon"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 4,
+        "relation_count": 6,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@\u8349\u56fe7",
+          "D2@\u8349\u56fe7",
+          "D3@\u8349\u56fe7",
+          "D4@\u8349\u56fe7"
+        ],
+        "errors": [],
+        "name": "\u8349\u56fe7",
+        "consumed_by": [
+          "Two anchor bores"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 5,
+        "relation_count": 29,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@\u8349\u56fe8",
+          "D2@\u8349\u56fe8",
+          "D3@\u8349\u56fe8",
+          "D4@\u8349\u56fe8",
+          "D5@\u8349\u56fe8"
+        ],
+        "errors": [],
+        "name": "\u8349\u56fe8",
+        "consumed_by": [
+          "Sliding nut access"
+        ],
+        "dangling": false
+      }
+    ]
+  }
+}

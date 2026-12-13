@@ -1,0 +1,13 @@
+{
+  "outer_radius_mm": 56.27096005307344,
+  "main_wall_mm": [
+    3.5,
+    3.7709600530734377
+  ],
+  "table_clearance_lower_bound_mm": 18.729039946926562,
+  "plinth_clearance_lower_bound_mm": 8.729039946926562,
+  "spine_clearance_lower_bound_mm": 30.784774767545375,
+  "tray_clearance_lower_bound_mm": 22.602464024418076,
+  "yoke_to_spine_lower_bound_mm": 59.866233815926435,
+  "adjacent_ring_conservative_gap_mm": 17.024074188309953
+}

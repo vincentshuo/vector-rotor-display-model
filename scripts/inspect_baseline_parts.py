@@ -1,4 +1,4 @@
-"""Check saved baseline parts in native SOLIDWORKS before final assembly."""
+"""Check saved V2 parts in native SOLIDWORKS before final assembly."""
 
 import json
 from pathlib import Path
@@ -66,9 +66,9 @@ def inspect(model, path):
     equation_manager = com(model, "GetEquationMgr")
     equations = {"linked": bool(equation_manager.LinkToFile),
                  "file": str(equation_manager.FilePath), "count": com(equation_manager, "GetCount")}
-    desk_contact_ok = path.stem != "VRQ_P10_LandingSkid" or abs(box[1] * 1000 + 65.0) < 0.02
+    desk_contact_ok = path.stem != "VRQ_P12_Stand_Base" or abs(box[1] * 1000 + 75.0) < 0.02
     passes = (
-        len(bodies) == 1 and max(size) <= 145.0 and volume > 0 and quality["status"] == "pass"
+        len(bodies) == 1 and max(size) <= 150.0 and volume > 0 and quality["status"] == "pass"
         and desk_contact_ok and equations["linked"] and equations["count"] >= 15
         and 4 <= len(operations) <= 12 and all(not row["error"] and not row["warning"] for row in operations)
     )
@@ -83,6 +83,7 @@ def run():
     parts = sorted((ROOT / "cad" / "parts").glob("VRQ_*.SLDPRT"))
     records = []
     with SolidWorksSession(version=2026, max_documents=30) as session:
+        session.sw.CommandInProgress=True
         for path in parts:
             try:
                 model = session.open(path, read_only=True, silent=True)
@@ -101,7 +102,8 @@ def run():
                 condensed["fully_defined"] = record["sketches"]["status"] == "pass"
                 condensed["equations_linked"] = record["equations"]["linked"]
             print(json.dumps(condensed, ensure_ascii=False), flush=True)
-    result = {"status": "pass" if len(records) == 12 and all(r["status"] == "pass" for r in records)
+        session.sw.CommandInProgress=False
+    result = {"status": "pass" if len(records) == 13 and all(r["status"] == "pass" for r in records)
               else "review_required", "count": len(records), "parts": records}
     output = ROOT / "cad" / "brep-verification.json"
     output.write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")

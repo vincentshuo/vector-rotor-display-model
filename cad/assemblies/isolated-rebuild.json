@@ -1,22 +1,121 @@
 {
-  "reopen_warning": 0,
-  "loaded": 24,
-  "files_outside": [],
-  "equations_outside": [],
-  "forced_rebuild": true,
-  "resolved_equations": [
+  "open_errors": 0,
+  "open_warnings": 0,
+  "rebuild": true,
+  "documents": [
     "VRQ_P01_Body_CoreFrame.SLDPRT",
     "VRQ_P02_Body_Lower.SLDPRT",
     "VRQ_P03_Body_Upper.SLDPRT",
     "VRQ_P04_Top_CenterCap.SLDPRT",
-    "VRQ_P11_Skid_Bridge.SLDPRT",
-    "VRQ_P10_LandingSkid.SLDPRT",
+    "HW_ISO4762_M3x30.SLDPRT",
+    "HW_ISO4032_M3_Nut.SLDPRT",
+    "HW_ISO4762_M3x10.SLDPRT",
+    "VRQ_P12_Stand_Base.SLDPRT",
+    "VRQ_P13_Stand_Pillar.SLDPRT",
     "VRQ_P05_Arm.SLDPRT",
     "VRQ_P06_TiltPod_Body.SLDPRT",
     "VRQ_P07_Motor_Dummy.SLDPRT",
+    "HW_ISO4762_M3x20.SLDPRT",
+    "HW_ISO7089_M3_Washer.SLDPRT",
+    "VRQ_P14_Shroud_Ring.SLDPRT",
+    "HW_ISO4762_M3x8.SLDPRT",
+    "VRQ_P08A_Prop_CW.SLDPRT",
+    "VRQ_P09_Prop_Spinner.SLDPRT",
+    "HW_ISO4762_M3x12.SLDPRT",
+    "HW_ISO4762_M3x35.SLDPRT",
+    "HW_DIN985_M3_Locknut.SLDPRT",
+    "VRQ_P08B_Prop_CCW.SLDPRT",
+    "VRQ_ASM_Full.SLDASM",
+    "VRQ_SUB_Fuselage.SLDASM",
+    "VRQ_SUB_MonolithStand.SLDASM",
+    "VRQ_SUB_TiltPod.SLDASM"
+  ],
+  "equations": [
+    "VRQ_P01_Body_CoreFrame.SLDPRT",
+    "VRQ_P02_Body_Lower.SLDPRT",
+    "VRQ_P03_Body_Upper.SLDPRT",
+    "VRQ_P04_Top_CenterCap.SLDPRT",
+    "VRQ_P12_Stand_Base.SLDPRT",
+    "VRQ_P13_Stand_Pillar.SLDPRT",
+    "VRQ_P05_Arm.SLDPRT",
+    "VRQ_P06_TiltPod_Body.SLDPRT",
+    "VRQ_P07_Motor_Dummy.SLDPRT",
+    "VRQ_P14_Shroud_Ring.SLDPRT",
     "VRQ_P08A_Prop_CW.SLDPRT",
     "VRQ_P09_Prop_Spinner.SLDPRT",
     "VRQ_P08B_Prop_CCW.SLDPRT"
   ],
-  "rebuild": true
+  "mates": [],
+  "interference": {
+    "raw_count": 4,
+    "retention_fits": [
+      {
+        "index": 0,
+        "name": null,
+        "volume_mm3": 0.531911,
+        "components": [
+          {
+            "name": "VRQ_P08B_Prop_CCW-2",
+            "path": "C:\\Users\\shiw2\\AppData\\Local\\Temp\\VRQ-V2-move-w79027sk\\VRQ_P08B_Prop_CCW.SLDPRT"
+          },
+          {
+            "name": "VRQ_P09_Prop_Spinner-4",
+            "path": "C:\\Users\\shiw2\\AppData\\Local\\Temp\\VRQ-V2-move-w79027sk\\VRQ_P09_Prop_Spinner.SLDPRT"
+          }
+        ],
+        "volume": 5.31911e-10
+      },
+      {
+        "index": 1,
+        "name": null,
+        "volume_mm3": 0.531911,
+        "components": [
+          {
+            "name": "VRQ_P08A_Prop_CW-2",
+            "path": "C:\\Users\\shiw2\\AppData\\Local\\Temp\\VRQ-V2-move-w79027sk\\VRQ_P08A_Prop_CW.SLDPRT"
+          },
+          {
+            "name": "VRQ_P09_Prop_Spinner-3",
+            "path": "C:\\Users\\shiw2\\AppData\\Local\\Temp\\VRQ-V2-move-w79027sk\\VRQ_P09_Prop_Spinner.SLDPRT"
+          }
+        ],
+        "volume": 5.31911e-10
+      },
+      {
+        "index": 2,
+        "name": null,
+        "volume_mm3": 0.531911,
+        "components": [
+          {
+            "name": "VRQ_P08A_Prop_CW-1",
+            "path": "C:\\Users\\shiw2\\AppData\\Local\\Temp\\VRQ-V2-move-w79027sk\\VRQ_P08A_Prop_CW.SLDPRT"
+          },
+          {
+            "name": "VRQ_P09_Prop_Spinner-1",
+            "path": "C:\\Users\\shiw2\\AppData\\Local\\Temp\\VRQ-V2-move-w79027sk\\VRQ_P09_Prop_Spinner.SLDPRT"
+          }
+        ],
+        "volume": 5.31911e-10
+      },
+      {
+        "index": 3,
+        "name": null,
+        "volume_mm3": 0.531911,
+        "components": [
+          {
+            "name": "VRQ_P08B_Prop_CCW-1",
+            "path": "C:\\Users\\shiw2\\AppData\\Local\\Temp\\VRQ-V2-move-w79027sk\\VRQ_P08B_Prop_CCW.SLDPRT"
+          },
+          {
+            "name": "VRQ_P09_Prop_Spinner-2",
+            "path": "C:\\Users\\shiw2\\AppData\\Local\\Temp\\VRQ-V2-move-w79027sk\\VRQ_P09_Prop_Spinner.SLDPRT"
+          }
+        ],
+        "volume": 5.31911e-10
+      }
+    ],
+    "structural_count": 0,
+    "structural_items": []
+  },
+  "status": "pass"
 }

@@ -90,17 +90,24 @@
         "errors": [],
         "name": "草图4",
         "consumed_by": [
-          "Two truss web windows"
+          "Converging spar facets"
         ],
         "dangling": false
       },
       {
         "status": "pass",
         "constrained_status": 3,
-        "dimension_count": 8,
-        "relation_count": 21,
+        "dimension_count": 16,
+        "relation_count": 16,
         "fix_count": 0,
         "dimension_names": [
+          "D10@草图5",
+          "D11@草图5",
+          "D12@草图5",
+          "D13@草图5",
+          "D14@草图5",
+          "D15@草图5",
+          "D16@草图5",
           "D1@草图5",
           "D2@草图5",
           "D3@草图5",
@@ -108,12 +115,55 @@
           "D5@草图5",
           "D6@草图5",
           "D7@草图5",
-          "D8@草图5"
+          "D8@草图5",
+          "D9@草图5"
         ],
         "errors": [],
         "name": "草图5",
         "consumed_by": [
+          "Two truss web windows"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 9,
+        "relation_count": 21,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@草图6",
+          "D2@草图6",
+          "D3@草图6",
+          "D4@草图6",
+          "D5@草图6",
+          "D6@草图6",
+          "D7@草图6",
+          "D8@草图6",
+          "D9@草图6"
+        ],
+        "errors": [],
+        "name": "草图6",
+        "consumed_by": [
           "Stepped journal and dial blank"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 3,
+        "relation_count": 11,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@草图7",
+          "D2@草图7",
+          "D3@草图7"
+        ],
+        "errors": [],
+        "name": "草图7",
+        "consumed_by": [
+          "Crescent lower relief R12"
         ],
         "dangling": false
       },
@@ -124,12 +174,12 @@
         "relation_count": 10,
         "fix_count": 0,
         "dimension_names": [
-          "D1@草图6",
-          "D2@草图6",
-          "D3@草图6"
+          "D1@草图8",
+          "D2@草图8",
+          "D3@草图8"
         ],
         "errors": [],
-        "name": "草图6",
+        "name": "草图8",
         "consumed_by": [
           "20 degree mechanical stop"
         ],
@@ -142,12 +192,12 @@
         "relation_count": 12,
         "fix_count": 0,
         "dimension_names": [
-          "D1@草图7",
-          "D2@草图7",
-          "D3@草图7"
+          "D1@草图9",
+          "D2@草图9",
+          "D3@草图9"
         ],
         "errors": [],
-        "name": "草图7",
+        "name": "草图9",
         "consumed_by": [
           "DIN 985 underside insertion channel"
         ],
@@ -160,28 +210,28 @@
         "relation_count": 87,
         "fix_count": 0,
         "dimension_names": [
-          "D10@草图8",
-          "D11@草图8",
-          "D12@草图8",
-          "D13@草图8",
-          "D14@草图8",
-          "D15@草图8",
-          "D16@草图8",
-          "D17@草图8",
-          "D18@草图8",
-          "D19@草图8",
-          "D1@草图8",
-          "D2@草图8",
-          "D3@草图8",
-          "D4@草图8",
-          "D5@草图8",
-          "D6@草图8",
-          "D7@草图8",
-          "D8@草图8",
-          "D9@草图8"
+          "D10@草图10",
+          "D11@草图10",
+          "D12@草图10",
+          "D13@草图10",
+          "D14@草图10",
+          "D15@草图10",
+          "D16@草图10",
+          "D17@草图10",
+          "D18@草图10",
+          "D19@草图10",
+          "D1@草图10",
+          "D2@草图10",
+          "D3@草图10",
+          "D4@草图10",
+          "D5@草图10",
+          "D6@草图10",
+          "D7@草图10",
+          "D8@草图10",
+          "D9@草图10"
         ],
         "errors": [],
-        "name": "草图8",
+        "name": "草图10",
         "consumed_by": [
           "Seven engraved dial graduations"
         ],
@@ -194,13 +244,13 @@
         "relation_count": 8,
         "fix_count": 0,
         "dimension_names": [
-          "D1@草图9",
-          "D2@草图9",
-          "D3@草图9",
-          "D4@草图9"
+          "D1@草图11",
+          "D2@草图11",
+          "D3@草图11",
+          "D4@草图11"
         ],
         "errors": [],
-        "name": "草图9",
+        "name": "草图11",
         "consumed_by": [
           "Root access and flange through holes"
         ],
@@ -213,12 +263,12 @@
         "relation_count": 6,
         "fix_count": 0,
         "dimension_names": [
-          "D1@草图10",
-          "D2@草图10",
-          "D3@草图10"
+          "D1@草图12",
+          "D2@草图12",
+          "D3@草图12"
         ],
         "errors": [],
-        "name": "草图10",
+        "name": "草图12",
         "consumed_by": [
           "Flange screw head seats"
         ],
@@ -228,10 +278,10 @@
   },
   "box_mm": [
     -1.800000000000003,
-    -16.0,
-    -16.0,
+    -12.0,
+    -15.0,
     54.0,
-    16.0,
-    16.0
+    15.0,
+    15.0
   ]
 }

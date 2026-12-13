@@ -29,6 +29,11 @@ def screw(model, length):
             lambda s: s.polygon(hexagon(2.5)), cut=True)
 
 
+def tapped(m):
+    # Root diameter in the engaged length, full envelope across the yoke.
+    screw(m,4)
+    extrude(m,"Tapped M3 engagement core","Y",-4,-8,lambda s:s.circle((0,0),2.75))
+
 def nut(model, lock=False):
     metal_height = 3 if lock else 2.4
     extrude(model, "Hexagon AF 5.5", "Y", 0, metal_height, lambda s: s.polygon(hexagon(5.5)))
@@ -46,6 +51,7 @@ def washer(model):
 
 
 HARDWARE = {
+    "M3x8": ("HW_ISO4762_M3x8",lambda m: tapped(m)),
     **{f"M3x{length}": (f"HW_ISO4762_M3x{length}", lambda model, length=length: screw(model, length))
        for length in (10, 12, 20, 30, 35)},
     "nut": ("HW_ISO4032_M3_Nut", nut),

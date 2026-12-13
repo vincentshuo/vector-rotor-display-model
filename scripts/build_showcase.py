@@ -9,7 +9,7 @@ import pythoncom
 from win32com.client import VARIANT
 
 from build_full_assembly import (
-    ASSEMBLIES, MAIN, P01, P02, P03, P04, P06, P07, P10, P11, PODS,
+    ASSEMBLIES, MAIN, P01, P02, P03, P04, P06, P07, P12, P13, P14, PODS,
     by_path, cylinder, heading, matmul, component_matrix, require, com,
 )
 from check_full_motion import controls, get_path_stem, radians_x, tilt_angle
@@ -21,7 +21,7 @@ from sw_session import SolidWorksSession
 
 
 EXPLODE_NAME = "ExplodedView_Main"
-STUDY_NAME = "VRQ_B1_Tilt_Spin_Explode"
+STUDY_NAME = "VRQ_V2_Tilt_Spin_Explode"
 ANIMATIONS = MAIN.parents[2] / "evidence" / "animations"
 DURATION = 16.0
 
@@ -90,7 +90,7 @@ def create_explosion(model):
     if names:
         config=model.ConfigurationManager.ActiveConfiguration
         existing=names[-1]
-        name=find_explosion_name(model,existing)
+        name=existing if existing==EXPLODE_NAME else find_explosion_name(model,existing)
         require(model.ShowExploded2(True,name),"Cannot open existing exploded view")
         try:
             count=com(config,"GetNumberOfExplodeSteps")
@@ -115,7 +115,7 @@ def create_explosion(model):
 
     top=tuple(model.GetComponents(True))
     fuselage=components_named(top,"VRQ_SUB_Fuselage")[0]
-    gear=components_named(top,"VRQ_SUB_LandingGear")[0]
+    gear=components_named(top,"VRQ_SUB_MonolithStand")[0]
     pods=[item[1] for item in stations.values()]
     fuse_children=tuple(com(fuselage,"GetChildren"))
     gear_children=tuple(com(gear,"GetChildren"))
@@ -130,10 +130,11 @@ def create_explosion(model):
     require(model.ShowExploded2(True,original),"Cannot activate native explosion")
     steps=[]
     linear=(
-        ("01 Spinner caps",caps,100),
-        ("02 Vertical M3 shafts",components_named(pod_children,"HW_ISO4762_M3x20"),84),
-        ("03 Vertical washers",components_named(pod_children,"HW_ISO7089_M3_Washer"),73),
-        ("04 Propellers",props,58),
+        ("01 Spinner caps",caps,164),
+        ("02 Vertical M3 shafts",components_named(pod_children,"HW_ISO4762_M3x20"),146),
+        ("03 Vertical washers",components_named(pod_children,"HW_ISO7089_M3_Washer"),135),
+        ("04 Propellers",props,112),
+        ("04b Lift four duct carriers",components_named(pod_children,P14)+components_named(pod_children,"HW_ISO4762_M3x8"),67),
         ("05 Motor housings",components_named(pod_children,P07),40),
         ("06 Vertical nuts",components_named(pod_children,"HW_ISO4032_M3_Nut"),26),
     )
@@ -153,18 +154,18 @@ def create_explosion(model):
         ("14 Lift centre cover",components_named(fuse_children,P04),81),
         ("15 Unscrew shell",components_named(fuse_children,"HW_ISO4762_M3x30"),71),
         ("16 Lift upper shell",components_named(fuse_children,P03),47),
-        ("17 Remove lower shell",components_named(fuse_children,P02),-27),
-        ("18 Remove landing gear", [gear],-60),
+        ("17 Remove four tray screws",components_named(top,"HW_ISO4762_M3x10"),-139),
+        ("18 Drop cantilever and plinth",[gear],-51),
+        ("19 Withdraw plinth bolts",components_named(gear_children,"HW_ISO4762_M3x10"),-66),
+        ("20 Release keyed plinth",components_named(gear_children,P12),-33),
+        ("21 Remove underside skin",components_named(fuse_children,P02),-26),
     ):
         steps.append(straight_step(model,config,name,components,distance))
-    for side,tag in ((-1,"left"),(1,"right")):
-        skids=[c for c in components_named(gear_children,P10) if component_matrix(c)[0]*side>0]
-        steps.append(straight_step(model,config,f"19 Release {tag} skid",skids,side*36,direction=0))
     require(model.ShowExploded2(False,original),"Cannot collapse native explosion")
     name=find_explosion_name(model,original)
     require(model.ShowExploded2(True,name) and model.ShowExploded2(False,name),"Cannot reopen and fold explosion")
     print(f"Created native explosion: {name}, {len(steps)} ordered steps",flush=True)
-    return name,steps
+    return create_explosion(model)
 
 
 def call(obj, method, *parameters):
@@ -238,8 +239,8 @@ def create_study(model, utility):
         targets={label:value if value is not None else (90 if i%2==0 else -90)
                  for i,(label,*_) in enumerate(PODS)}
         key_tilt(model,utility,stations,targets)
-    require(call(study,"CreateByExplode",False,3.0,10.25),"Cannot add explosion to timeline")
-    require(call(study,"CreateByCollapse",False,2.7,13.3),"Cannot add collapse to timeline")
+    require(call(study,"CreateByExplode",False,2.60,10.15),"Cannot add explosion to timeline")
+    require(call(study,"CreateByCollapse",False,2.6,13.4),"Cannot add collapse to timeline")
     model.ClearSelection2(True)
     require(call(study,"Calculate"),"SOLIDWORKS Animation calculation failed")
     time.sleep(DURATION+.35)
@@ -275,7 +276,7 @@ def create_study(model, utility):
 
 def save_native_video(manager, study):
     ANIMATIONS.mkdir(parents=True,exist_ok=True)
-    output=ANIMATIONS/"VRQ_B1_Baseline.avi"
+    output=ANIMATIONS/"VRQ_V2_Futurist.avi"
     param=call(manager,"CreateAVIParameter")
     require(param is not None,"Cannot create native AVI parameter object")
     param.ScreenRatio=False

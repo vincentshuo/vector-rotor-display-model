@@ -8,8 +8,8 @@
       72.0,
       24.0
     ],
-    "volume_mm3": 38481.2003984951,
-    "delta_percent": 0.03798677093984626,
+    "volume_mm3": 38481.20138123257,
+    "delta_percent": 0.03798932572183222,
     "bad_edges": 0,
     "degenerate": 0,
     "passed": true
@@ -17,14 +17,14 @@
   {
     "file": "VRQ_P02_Body_Lower.stl",
     "up": "+Y",
-    "triangles": 5684,
+    "triangles": 5408,
     "size_mm": [
       72.0,
-      72.0,
-      6.500000953674316
+      83.0,
+      10.0
     ],
-    "volume_mm3": 19606.707231248954,
-    "delta_percent": 0.0011342764717481302,
+    "volume_mm3": 21041.323632256594,
+    "delta_percent": 0.0002142169545304995,
     "bad_edges": 0,
     "degenerate": 0,
     "passed": true
@@ -32,14 +32,14 @@
   {
     "file": "VRQ_P03_Body_Upper.stl",
     "up": "-Y",
-    "triangles": 7206,
+    "triangles": 7218,
     "size_mm": [
       72.0,
-      72.0,
-      7.700000762939453
+      83.0,
+      6.5
     ],
-    "volume_mm3": 18427.029156805922,
-    "delta_percent": 0.0055208235417714135,
+    "volume_mm3": 16521.087380111294,
+    "delta_percent": 0.006189985092031058,
     "bad_edges": 0,
     "degenerate": 0,
     "passed": true
@@ -47,14 +47,14 @@
   {
     "file": "VRQ_P04_Top_CenterCap.stl",
     "up": "+Y",
-    "triangles": 6064,
+    "triangles": 7174,
     "size_mm": [
       29.850000381469727,
       29.850000381469727,
       8.0
     ],
-    "volume_mm3": 3494.7702460273763,
-    "delta_percent": -0.04556899918316537,
+    "volume_mm3": 3499.283108125436,
+    "delta_percent": -0.04549246473830593,
     "bad_edges": 0,
     "degenerate": 0,
     "passed": true
@@ -62,14 +62,14 @@
   {
     "file": "VRQ_P05_Arm.stl",
     "up": "+X",
-    "triangles": 6206,
+    "triangles": 6034,
     "size_mm": [
-      32.0,
-      32.0,
-      55.80000305175781
+      27.0,
+      30.0,
+      55.79999923706055
     ],
-    "volume_mm3": 12968.139154105047,
-    "delta_percent": -0.02545746909200508,
+    "volume_mm3": 11831.405844753826,
+    "delta_percent": -0.024501617265271225,
     "bad_edges": 0,
     "degenerate": 0,
     "passed": true
@@ -77,14 +77,14 @@
   {
     "file": "VRQ_P06_TiltPod_Body.stl",
     "up": "-X",
-    "triangles": 6268,
+    "triangles": 6558,
     "size_mm": [
       25.5,
       24.0,
       29.75
     ],
-    "volume_mm3": 10149.066407450106,
-    "delta_percent": -0.031212294458482504,
+    "volume_mm3": 9411.904801089475,
+    "delta_percent": -0.011205145714898723,
     "bad_edges": 0,
     "degenerate": 0,
     "passed": true
@@ -98,8 +98,8 @@
       24.0,
       14.80000114440918
     ],
-    "volume_mm3": 3971.3952622047564,
-    "delta_percent": -0.03364347691241498,
+    "volume_mm3": 3971.3952836985723,
+    "delta_percent": -0.03364293587877487,
     "bad_edges": 0,
     "degenerate": 0,
     "passed": true
@@ -110,11 +110,11 @@
     "triangles": 44508,
     "size_mm": [
       89.40677642822266,
-      80.36029815673828,
+      80.36030578613281,
       4.394870758056641
     ],
-    "volume_mm3": 2582.559672469038,
-    "delta_percent": -0.18108138351978775,
+    "volume_mm3": 2582.559614190238,
+    "delta_percent": -0.18108363606282873,
     "bad_edges": 0,
     "degenerate": 0,
     "passed": true
@@ -125,11 +125,11 @@
     "triangles": 55406,
     "size_mm": [
       89.40679168701172,
-      80.36033630371094,
+      80.3603286743164,
       4.3673248291015625
     ],
-    "volume_mm3": 2584.2836460490744,
-    "delta_percent": -0.18187347554862177,
+    "volume_mm3": 2584.283598285109,
+    "delta_percent": -0.18187532043494326,
     "bad_edges": 0,
     "degenerate": 0,
     "passed": true
@@ -143,38 +143,53 @@
       12.0,
       6.899999618530273
     ],
-    "volume_mm3": 366.77119766588544,
-    "delta_percent": -0.04152334109979172,
+    "volume_mm3": 366.7711972377865,
+    "delta_percent": -0.04152345777229671,
     "bad_edges": 0,
     "degenerate": 0,
     "passed": true
   },
   {
-    "file": "VRQ_P10_LandingSkid.stl",
+    "file": "VRQ_P12_Stand_Base.stl",
+    "up": "+Y",
+    "triangles": 6034,
+    "size_mm": [
+      130.0,
+      110.0,
+      10.0
+    ],
+    "volume_mm3": 117836.2780220909,
+    "delta_percent": 0.0001568805048757227,
+    "bad_edges": 0,
+    "degenerate": 0,
+    "passed": true
+  },
+  {
+    "file": "VRQ_P13_Stand_Pillar.stl",
     "up": "+X",
-    "triangles": 2000,
+    "triangles": 5926,
     "size_mm": [
-      44.999996185302734,
-      116.0,
-      6.0
+      51.0,
+      63.0,
+      44.0
     ],
-    "volume_mm3": 9226.745456292776,
-    "delta_percent": 0.0011947620501162604,
+    "volume_mm3": 21174.730600192725,
+    "delta_percent": 0.0011817819722370615,
     "bad_edges": 0,
     "degenerate": 0,
     "passed": true
   },
   {
-    "file": "VRQ_P11_Skid_Bridge.stl",
+    "file": "VRQ_P14_Shroud_Ring.stl",
     "up": "-Y",
-    "triangles": 5980,
+    "triangles": 3240,
     "size_mm": [
-      78.0,
-      44.0,
-      11.999998092651367
+      112.0,
+      112.0,
+      31.5
     ],
-    "volume_mm3": 18377.80456137752,
-    "delta_percent": 0.0013077239112258,
+    "volume_mm3": 13603.699977121316,
+    "delta_percent": 0.08762742107766286,
     "bad_edges": 0,
     "degenerate": 0,
     "passed": true

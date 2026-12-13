@@ -58,7 +58,7 @@ def verify():
                 eq=com(d,'GetEquationMgr')
                 require(eq.LinkToFile and Path(eq.FilePath)==DEST/'equations.txt',str(p))
                 report['equations'][p.name]=eq.FilePath
-        require(len(report['documents'])==24 and len(report['equations'])==12 and not any(report['documents'].values()),str(report['documents']))
+        require(len(report['documents'])==26 and len(report['equations'])==13 and not any(report['documents'].values()),str(report['documents']))
         leaf=Counter()
         for c in m.GetComponents(False):
             p=Path(com(c,'GetPathName'))
@@ -77,13 +77,19 @@ def verify():
         require(STUDY_NAME in report['study_names'],'study')
         require(m.ShowExploded2(True,EXPLODE_NAME),'expand')
         report['steps']=com(m.ConfigurationManager.ActiveConfiguration,'GetNumberOfExplodeSteps')
-        require(report['steps']==20,'steps')
+        require(report['steps']==22,'steps')
         for arm,pod,*_ in stations.values():
             require(abs(math.dist(component_matrix(pod)[9:12],(0,0,0))-.099)<.0001,pod.Name2)
         require(m.ShowExploded2(False,EXPLODE_NAME),'fold')
         print('loaded',sum(leaf.values()),'steps',report['steps'],flush=True)
-        report['spin']=check_spin(m,utility,controls(m))
-        report['poses']=checked_poses(m,utility,stations)
+        try:
+            ss.sw.CommandInProgress=True
+            m.ActiveView.EnableGraphicsUpdate=False
+            report['spin']=check_spin(m,utility,controls(m))
+            report['poses']=checked_poses(m,utility,stations)
+        finally:
+            ss.sw.CommandInProgress=False
+            m.ActiveView.EnableGraphicsUpdate=True
         require(all(r['interference']['structural_count']==0 and not r['mate_errors'] and r['interference']['raw_count']==4
                     for r in report['poses'].values()),'structural contacts or mate errors')
         ss.close(m)

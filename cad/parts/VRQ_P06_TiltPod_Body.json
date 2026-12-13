@@ -1,5 +1,10 @@
 {
-  "equation_count": 15,
+  "part": "VRQ_P06_TiltPod_Body",
+  "rgb": [
+    38,
+    42,
+    48
+  ],
   "sketches": {
     "status": "pass",
     "sketches": [
@@ -10,17 +15,17 @@
         "relation_count": 26,
         "fix_count": 0,
         "dimension_names": [
-          "D1@草图1",
-          "D2@草图1",
-          "D3@草图1",
-          "D4@草图1",
-          "D5@草图1",
-          "D6@草图1",
-          "D7@草图1",
-          "D9@草图1"
+          "D1@\u8349\u56fe1",
+          "D2@\u8349\u56fe1",
+          "D3@\u8349\u56fe1",
+          "D4@\u8349\u56fe1",
+          "D5@\u8349\u56fe1",
+          "D6@\u8349\u56fe1",
+          "D7@\u8349\u56fe1",
+          "D9@\u8349\u56fe1"
         ],
         "errors": [],
-        "name": "草图1",
+        "name": "\u8349\u56fe1",
         "consumed_by": [
           "Nacelle envelope and stepped bearing bore"
         ],
@@ -33,10 +38,10 @@
         "relation_count": 3,
         "fix_count": 0,
         "dimension_names": [
-          "D1@草图2"
+          "D1@\u8349\u56fe2"
         ],
         "errors": [],
-        "name": "草图2",
+        "name": "\u8349\u56fe2",
         "consumed_by": [
           "Axial M3 pivot bore"
         ],
@@ -49,12 +54,12 @@
         "relation_count": 11,
         "fix_count": 0,
         "dimension_names": [
-          "D1@草图3",
-          "D2@草图3",
-          "D3@草图3"
+          "D1@\u8349\u56fe3",
+          "D2@\u8349\u56fe3",
+          "D3@\u8349\u56fe3"
         ],
         "errors": [],
-        "name": "草图3",
+        "name": "\u8349\u56fe3",
         "consumed_by": [
           "200 degree positive-stop channel"
         ],
@@ -67,12 +72,12 @@
         "relation_count": 6,
         "fix_count": 0,
         "dimension_names": [
-          "D1@草图4",
-          "D2@草图4",
-          "D3@草图4"
+          "D1@\u8349\u56fe4",
+          "D2@\u8349\u56fe4",
+          "D3@\u8349\u56fe4"
         ],
         "errors": [],
-        "name": "草图4",
+        "name": "\u8349\u56fe4",
         "consumed_by": [
           "Dial pointer"
         ],
@@ -85,13 +90,13 @@
         "relation_count": 10,
         "fix_count": 0,
         "dimension_names": [
-          "D1@草图5",
-          "D2@草图5",
-          "D3@草图5",
-          "D4@草图5"
+          "D1@\u8349\u56fe5",
+          "D2@\u8349\u56fe5",
+          "D3@\u8349\u56fe5",
+          "D4@\u8349\u56fe5"
         ],
         "errors": [],
-        "name": "草图5",
+        "name": "\u8349\u56fe5",
         "consumed_by": [
           "Horizontal motor mounting seat"
         ],
@@ -104,11 +109,11 @@
         "relation_count": 3,
         "fix_count": 0,
         "dimension_names": [
-          "D1@草图6",
-          "D2@草图6"
+          "D1@\u8349\u56fe6",
+          "D2@\u8349\u56fe6"
         ],
         "errors": [],
-        "name": "草图6",
+        "name": "\u8349\u56fe6",
         "consumed_by": [
           "Motor pilot collar"
         ],
@@ -121,11 +126,11 @@
         "relation_count": 3,
         "fix_count": 0,
         "dimension_names": [
-          "D1@草图7",
-          "D2@草图7"
+          "D1@\u8349\u56fe7",
+          "D2@\u8349\u56fe7"
         ],
         "errors": [],
-        "name": "草图7",
+        "name": "\u8349\u56fe7",
         "consumed_by": [
           "Blind motor screw seat"
         ],
@@ -138,19 +143,19 @@
         "relation_count": 10,
         "fix_count": 0,
         "dimension_names": [
-          "D10@草图8",
-          "D1@草图8",
-          "D2@草图8",
-          "D3@草图8",
-          "D4@草图8",
-          "D5@草图8",
-          "D6@草图8",
-          "D7@草图8",
-          "D8@草图8",
-          "D9@草图8"
+          "D10@\u8349\u56fe8",
+          "D1@\u8349\u56fe8",
+          "D2@\u8349\u56fe8",
+          "D3@\u8349\u56fe8",
+          "D4@\u8349\u56fe8",
+          "D5@\u8349\u56fe8",
+          "D6@\u8349\u56fe8",
+          "D7@\u8349\u56fe8",
+          "D8@\u8349\u56fe8",
+          "D9@\u8349\u56fe8"
         ],
         "errors": [],
-        "name": "草图8",
+        "name": "\u8349\u56fe8",
         "consumed_by": [
           "Side-loading hex nut pocket"
         ],
@@ -159,19 +164,59 @@
       {
         "status": "pass",
         "constrained_status": 3,
-        "dimension_count": 4,
-        "relation_count": 10,
+        "dimension_count": 24,
+        "relation_count": 24,
         "fix_count": 0,
         "dimension_names": [
-          "D1@草图9",
-          "D2@草图9",
-          "D3@草图9",
-          "D4@草图9"
+          "D10@\u8349\u56fe9",
+          "D11@\u8349\u56fe9",
+          "D12@\u8349\u56fe9",
+          "D13@\u8349\u56fe9",
+          "D14@\u8349\u56fe9",
+          "D15@\u8349\u56fe9",
+          "D16@\u8349\u56fe9",
+          "D17@\u8349\u56fe9",
+          "D18@\u8349\u56fe9",
+          "D19@\u8349\u56fe9",
+          "D1@\u8349\u56fe9",
+          "D20@\u8349\u56fe9",
+          "D21@\u8349\u56fe9",
+          "D22@\u8349\u56fe9",
+          "D23@\u8349\u56fe9",
+          "D24@\u8349\u56fe9",
+          "D2@\u8349\u56fe9",
+          "D3@\u8349\u56fe9",
+          "D4@\u8349\u56fe9",
+          "D5@\u8349\u56fe9",
+          "D6@\u8349\u56fe9",
+          "D7@\u8349\u56fe9",
+          "D8@\u8349\u56fe9",
+          "D9@\u8349\u56fe9"
         ],
         "errors": [],
-        "name": "草图9",
+        "name": "\u8349\u56fe9",
         "consumed_by": [
-          "Expansion ear flat left"
+          "Four continuous stealth chines"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 5,
+        "relation_count": 29,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@\u8349\u56fe10",
+          "D2@\u8349\u56fe10",
+          "D3@\u8349\u56fe10",
+          "D4@\u8349\u56fe10",
+          "D5@\u8349\u56fe10"
+        ],
+        "errors": [],
+        "name": "\u8349\u56fe10",
+        "consumed_by": [
+          "Paired interface lands"
         ],
         "dangling": false
       },
@@ -182,12 +227,12 @@
         "relation_count": 6,
         "fix_count": 0,
         "dimension_names": [
-          "D1@草图10",
-          "D2@草图10",
-          "D3@草图10"
+          "D1@\u8349\u56fe11",
+          "D2@\u8349\u56fe11",
+          "D3@\u8349\u56fe11"
         ],
         "errors": [],
-        "name": "草图10",
+        "name": "\u8349\u56fe11",
         "consumed_by": [
           "Two blind pilot holes left"
         ],
@@ -196,48 +241,21 @@
       {
         "status": "pass",
         "constrained_status": 3,
-        "dimension_count": 4,
-        "relation_count": 10,
-        "fix_count": 0,
-        "dimension_names": [
-          "D1@草图11",
-          "D2@草图11",
-          "D3@草图11",
-          "D4@草图11"
-        ],
-        "errors": [],
-        "name": "草图11",
-        "consumed_by": [
-          "Expansion ear flat right"
-        ],
-        "dangling": false
-      },
-      {
-        "status": "pass",
-        "constrained_status": 3,
         "dimension_count": 3,
         "relation_count": 6,
         "fix_count": 0,
         "dimension_names": [
-          "D1@草图12",
-          "D2@草图12",
-          "D3@草图12"
+          "D1@\u8349\u56fe12",
+          "D2@\u8349\u56fe12",
+          "D3@\u8349\u56fe12"
         ],
         "errors": [],
-        "name": "草图12",
+        "name": "\u8349\u56fe12",
         "consumed_by": [
           "Two blind pilot holes right"
         ],
         "dangling": false
       }
     ]
-  },
-  "box_mm": [
-    44.25,
-    -11.999999999999996,
-    -11.999999999999996,
-    74.0,
-    13.5,
-    11.999999999999996
-  ]
+  }
 }

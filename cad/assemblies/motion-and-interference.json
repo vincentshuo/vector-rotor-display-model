@@ -9,11 +9,11 @@
         "volume_mm3": 0.531911,
         "components": [
           {
-            "name": "VRQ_P08B_Prop_CCW-2",
-            "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
+            "name": "VRQ_P08A_Prop_CW-2",
+            "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
           },
           {
-            "name": "VRQ_P09_Prop_Spinner-4",
+            "name": "VRQ_P09_Prop_Spinner-3",
             "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
           }
         ],
@@ -25,11 +25,11 @@
         "volume_mm3": 0.531911,
         "components": [
           {
-            "name": "VRQ_P08A_Prop_CW-1",
-            "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
+            "name": "VRQ_P08B_Prop_CCW-2",
+            "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
           },
           {
-            "name": "VRQ_P09_Prop_Spinner-1",
+            "name": "VRQ_P09_Prop_Spinner-4",
             "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
           }
         ],
@@ -57,11 +57,11 @@
         "volume_mm3": 0.531911,
         "components": [
           {
-            "name": "VRQ_P08A_Prop_CW-2",
+            "name": "VRQ_P08A_Prop_CW-1",
             "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
           },
           {
-            "name": "VRQ_P09_Prop_Spinner-3",
+            "name": "VRQ_P09_Prop_Spinner-1",
             "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
           }
         ],
@@ -73,50 +73,50 @@
   },
   "spin": {
     "FR": {
-      "degrees": 359.99999999999994,
+      "degrees": 359.9999999999999,
       "step_readback_deg": [
         59.999999999999986,
-        59.99999999999997,
+        59.99999999999999,
+        59.99999999999999,
         59.999999999999986,
         59.999999999999986,
-        60.00000000000001,
-        60.00000000000001
+        59.99999999999997
       ],
       "other_axes_held": true
     },
     "RR": {
-      "degrees": 360.0,
+      "degrees": 359.9999999999999,
       "step_readback_deg": [
         59.999999999999986,
-        60.00000000000001,
-        60.00000000000001,
-        60.00000000000001,
-        59.99999999999999,
-        60.00000000000001
+        59.999999999999986,
+        59.99999999999997,
+        59.999999999999986,
+        59.99999999999997,
+        59.999999999999986
       ],
       "other_axes_held": true
     },
     "RL": {
-      "degrees": 360.0,
+      "degrees": 359.9999999999999,
       "step_readback_deg": [
         59.999999999999986,
-        60.00000000000001,
-        60.00000000000001,
-        60.00000000000001,
-        59.99999999999999,
-        60.00000000000001
+        59.999999999999986,
+        59.99999999999997,
+        59.999999999999986,
+        59.99999999999997,
+        59.999999999999986
       ],
       "other_axes_held": true
     },
     "FL": {
       "degrees": 359.99999999999994,
       "step_readback_deg": [
-        59.99999999999997,
-        59.99999999999997,
+        59.99999999999999,
+        59.99999999999999,
         59.999999999999986,
-        60.00000000000001,
-        60.00000000000001,
-        60.00000000000001
+        59.999999999999986,
+        59.999999999999986,
+        59.999999999999986
       ],
       "other_axes_held": true
     }
@@ -127,22 +127,26 @@
         "FR": {
           "target_deg": 0,
           "actual_deg": 0.0,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RR": {
           "target_deg": 0,
           "actual_deg": 0.0,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RL": {
           "target_deg": 0,
           "actual_deg": 0.0,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "FL": {
           "target_deg": 0,
           "actual_deg": 0.0,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         }
       },
       "interference": {
@@ -154,11 +158,11 @@
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08B_Prop_CCW-1",
+                "name": "VRQ_P08B_Prop_CCW-2",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
               },
               {
-                "name": "VRQ_P09_Prop_Spinner-2",
+                "name": "VRQ_P09_Prop_Spinner-4",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -166,22 +170,6 @@
           },
           {
             "index": 1,
-            "name": null,
-            "volume_mm3": 0.531911,
-            "components": [
-              {
-                "name": "VRQ_P08A_Prop_CW-2",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
-              },
-              {
-                "name": "VRQ_P09_Prop_Spinner-3",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
-              }
-            ],
-            "volume": 5.31911e-10
-          },
-          {
-            "index": 2,
             "name": null,
             "volume_mm3": 0.531911,
             "components": [
@@ -197,16 +185,32 @@
             "volume": 5.31911e-10
           },
           {
+            "index": 2,
+            "name": null,
+            "volume_mm3": 0.531911,
+            "components": [
+              {
+                "name": "VRQ_P08B_Prop_CCW-1",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
+              },
+              {
+                "name": "VRQ_P09_Prop_Spinner-2",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
+              }
+            ],
+            "volume": 5.31911e-10
+          },
+          {
             "index": 3,
             "name": null,
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08B_Prop_CCW-2",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
+                "name": "VRQ_P08A_Prop_CW-2",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
               },
               {
-                "name": "VRQ_P09_Prop_Spinner-4",
+                "name": "VRQ_P09_Prop_Spinner-3",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -223,22 +227,26 @@
         "FR": {
           "target_deg": 60,
           "actual_deg": 60.000000000000036,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RR": {
           "target_deg": 60,
           "actual_deg": 59.99999999999999,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RL": {
           "target_deg": 60,
           "actual_deg": 59.99999999999999,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "FL": {
           "target_deg": 60,
           "actual_deg": 59.99999999999999,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         }
       },
       "interference": {
@@ -266,11 +274,11 @@
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08B_Prop_CCW-1",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
+                "name": "VRQ_P08A_Prop_CW-2",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
               },
               {
-                "name": "VRQ_P09_Prop_Spinner-2",
+                "name": "VRQ_P09_Prop_Spinner-3",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -282,11 +290,11 @@
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08A_Prop_CW-1",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
+                "name": "VRQ_P08B_Prop_CCW-1",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
               },
               {
-                "name": "VRQ_P09_Prop_Spinner-1",
+                "name": "VRQ_P09_Prop_Spinner-2",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -298,11 +306,11 @@
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08A_Prop_CW-2",
+                "name": "VRQ_P08A_Prop_CW-1",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
               },
               {
-                "name": "VRQ_P09_Prop_Spinner-3",
+                "name": "VRQ_P09_Prop_Spinner-1",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -319,22 +327,26 @@
         "FR": {
           "target_deg": -60,
           "actual_deg": -59.99999999999996,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RR": {
           "target_deg": -60,
           "actual_deg": -59.99999999999999,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RL": {
           "target_deg": -60,
           "actual_deg": -60.00000000000002,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "FL": {
           "target_deg": -60,
           "actual_deg": -59.99999999999999,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         }
       },
       "interference": {
@@ -342,38 +354,6 @@
         "retention_fits": [
           {
             "index": 0,
-            "name": null,
-            "volume_mm3": 0.531911,
-            "components": [
-              {
-                "name": "VRQ_P08B_Prop_CCW-2",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
-              },
-              {
-                "name": "VRQ_P09_Prop_Spinner-4",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
-              }
-            ],
-            "volume": 5.31911e-10
-          },
-          {
-            "index": 1,
-            "name": null,
-            "volume_mm3": 0.531911,
-            "components": [
-              {
-                "name": "VRQ_P08A_Prop_CW-2",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
-              },
-              {
-                "name": "VRQ_P09_Prop_Spinner-3",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
-              }
-            ],
-            "volume": 5.31911e-10
-          },
-          {
-            "index": 2,
             "name": null,
             "volume_mm3": 0.531911,
             "components": [
@@ -389,7 +369,23 @@
             "volume": 5.31911e-10
           },
           {
-            "index": 3,
+            "index": 1,
+            "name": null,
+            "volume_mm3": 0.531911,
+            "components": [
+              {
+                "name": "VRQ_P08B_Prop_CCW-2",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
+              },
+              {
+                "name": "VRQ_P09_Prop_Spinner-4",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
+              }
+            ],
+            "volume": 5.31911e-10
+          },
+          {
+            "index": 2,
             "name": null,
             "volume_mm3": 0.531911,
             "components": [
@@ -399,6 +395,22 @@
               },
               {
                 "name": "VRQ_P09_Prop_Spinner-2",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
+              }
+            ],
+            "volume": 5.31911e-10
+          },
+          {
+            "index": 3,
+            "name": null,
+            "volume_mm3": 0.531911,
+            "components": [
+              {
+                "name": "VRQ_P08A_Prop_CW-2",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
+              },
+              {
+                "name": "VRQ_P09_Prop_Spinner-3",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -415,22 +427,26 @@
         "FR": {
           "target_deg": 90,
           "actual_deg": 89.99999999999994,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RR": {
           "target_deg": 90,
           "actual_deg": 90.00000000000003,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RL": {
           "target_deg": 90,
           "actual_deg": 89.99999999999997,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "FL": {
           "target_deg": 90,
           "actual_deg": 89.99999999999993,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         }
       },
       "interference": {
@@ -438,38 +454,6 @@
         "retention_fits": [
           {
             "index": 0,
-            "name": null,
-            "volume_mm3": 0.531911,
-            "components": [
-              {
-                "name": "VRQ_P08A_Prop_CW-2",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
-              },
-              {
-                "name": "VRQ_P09_Prop_Spinner-3",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
-              }
-            ],
-            "volume": 5.31911e-10
-          },
-          {
-            "index": 1,
-            "name": null,
-            "volume_mm3": 0.531911,
-            "components": [
-              {
-                "name": "VRQ_P08B_Prop_CCW-1",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
-              },
-              {
-                "name": "VRQ_P09_Prop_Spinner-2",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
-              }
-            ],
-            "volume": 5.31911e-10
-          },
-          {
-            "index": 2,
             "name": null,
             "volume_mm3": 0.531911,
             "components": [
@@ -485,7 +469,23 @@
             "volume": 5.31911e-10
           },
           {
-            "index": 3,
+            "index": 1,
+            "name": null,
+            "volume_mm3": 0.531911,
+            "components": [
+              {
+                "name": "VRQ_P08A_Prop_CW-2",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
+              },
+              {
+                "name": "VRQ_P09_Prop_Spinner-3",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
+              }
+            ],
+            "volume": 5.31911e-10
+          },
+          {
+            "index": 2,
             "name": null,
             "volume_mm3": 0.531911,
             "components": [
@@ -495,6 +495,22 @@
               },
               {
                 "name": "VRQ_P09_Prop_Spinner-4",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
+              }
+            ],
+            "volume": 5.31911e-10
+          },
+          {
+            "index": 3,
+            "name": null,
+            "volume_mm3": 0.531911,
+            "components": [
+              {
+                "name": "VRQ_P08B_Prop_CCW-1",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
+              },
+              {
+                "name": "VRQ_P09_Prop_Spinner-2",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -511,22 +527,26 @@
         "FR": {
           "target_deg": -90,
           "actual_deg": -89.99999999999996,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RR": {
           "target_deg": -90,
           "actual_deg": -89.99999999999999,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RL": {
           "target_deg": -90,
           "actual_deg": -89.99999999999997,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "FL": {
           "target_deg": -90,
           "actual_deg": -90.00000000000003,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         }
       },
       "interference": {
@@ -570,11 +590,11 @@
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08A_Prop_CW-2",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
+                "name": "VRQ_P08B_Prop_CCW-2",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
               },
               {
-                "name": "VRQ_P09_Prop_Spinner-3",
+                "name": "VRQ_P09_Prop_Spinner-4",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -586,11 +606,11 @@
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08B_Prop_CCW-2",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
+                "name": "VRQ_P08A_Prop_CW-2",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
               },
               {
-                "name": "VRQ_P09_Prop_Spinner-4",
+                "name": "VRQ_P09_Prop_Spinner-3",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -607,22 +627,26 @@
         "FR": {
           "target_deg": -90,
           "actual_deg": -89.99999999999996,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RR": {
           "target_deg": 90,
           "actual_deg": 89.99999999999999,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RL": {
           "target_deg": 0,
           "actual_deg": 1.7991934265579767e-14,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "FL": {
           "target_deg": 0,
           "actual_deg": 1.686743837398105e-14,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         }
       },
       "interference": {
@@ -630,22 +654,6 @@
         "retention_fits": [
           {
             "index": 0,
-            "name": null,
-            "volume_mm3": 0.531911,
-            "components": [
-              {
-                "name": "VRQ_P08B_Prop_CCW-1",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
-              },
-              {
-                "name": "VRQ_P09_Prop_Spinner-2",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
-              }
-            ],
-            "volume": 5.31911e-10
-          },
-          {
-            "index": 1,
             "name": null,
             "volume_mm3": 0.531911,
             "components": [
@@ -661,16 +669,32 @@
             "volume": 5.31911e-10
           },
           {
+            "index": 1,
+            "name": null,
+            "volume_mm3": 0.531911,
+            "components": [
+              {
+                "name": "VRQ_P08B_Prop_CCW-1",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
+              },
+              {
+                "name": "VRQ_P09_Prop_Spinner-2",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
+              }
+            ],
+            "volume": 5.31911e-10
+          },
+          {
             "index": 2,
             "name": null,
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08B_Prop_CCW-2",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
+                "name": "VRQ_P08A_Prop_CW-2",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
               },
               {
-                "name": "VRQ_P09_Prop_Spinner-4",
+                "name": "VRQ_P09_Prop_Spinner-3",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -682,11 +706,11 @@
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08A_Prop_CW-2",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
+                "name": "VRQ_P08B_Prop_CCW-2",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
               },
               {
-                "name": "VRQ_P09_Prop_Spinner-3",
+                "name": "VRQ_P09_Prop_Spinner-4",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -703,22 +727,26 @@
         "FR": {
           "target_deg": -45,
           "actual_deg": -45.00000000000001,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RR": {
           "target_deg": 45,
           "actual_deg": 44.99999999999997,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RL": {
           "target_deg": 0,
           "actual_deg": 1.7991934265579767e-14,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "FL": {
           "target_deg": 0,
           "actual_deg": 1.686743837398105e-14,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         }
       },
       "interference": {
@@ -726,38 +754,6 @@
         "retention_fits": [
           {
             "index": 0,
-            "name": null,
-            "volume_mm3": 0.531911,
-            "components": [
-              {
-                "name": "VRQ_P08A_Prop_CW-1",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
-              },
-              {
-                "name": "VRQ_P09_Prop_Spinner-1",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
-              }
-            ],
-            "volume": 5.31911e-10
-          },
-          {
-            "index": 1,
-            "name": null,
-            "volume_mm3": 0.531911,
-            "components": [
-              {
-                "name": "VRQ_P08B_Prop_CCW-2",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
-              },
-              {
-                "name": "VRQ_P09_Prop_Spinner-4",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
-              }
-            ],
-            "volume": 5.31911e-10
-          },
-          {
-            "index": 2,
             "name": null,
             "volume_mm3": 0.531911,
             "components": [
@@ -773,7 +769,23 @@
             "volume": 5.31911e-10
           },
           {
-            "index": 3,
+            "index": 1,
+            "name": null,
+            "volume_mm3": 0.531911,
+            "components": [
+              {
+                "name": "VRQ_P08A_Prop_CW-1",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
+              },
+              {
+                "name": "VRQ_P09_Prop_Spinner-1",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
+              }
+            ],
+            "volume": 5.31911e-10
+          },
+          {
+            "index": 2,
             "name": null,
             "volume_mm3": 0.531911,
             "components": [
@@ -783,6 +795,22 @@
               },
               {
                 "name": "VRQ_P09_Prop_Spinner-2",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
+              }
+            ],
+            "volume": 5.31911e-10
+          },
+          {
+            "index": 3,
+            "name": null,
+            "volume_mm3": 0.531911,
+            "components": [
+              {
+                "name": "VRQ_P08B_Prop_CCW-2",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
+              },
+              {
+                "name": "VRQ_P09_Prop_Spinner-4",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -799,22 +827,26 @@
         "FR": {
           "target_deg": 45,
           "actual_deg": 44.99999999999999,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RR": {
           "target_deg": -45,
           "actual_deg": -45.0,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RL": {
           "target_deg": 0,
           "actual_deg": 1.7991934265579767e-14,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "FL": {
           "target_deg": 0,
           "actual_deg": 1.686743837398105e-14,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         }
       },
       "interference": {
@@ -826,11 +858,11 @@
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08B_Prop_CCW-1",
+                "name": "VRQ_P08B_Prop_CCW-2",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
               },
               {
-                "name": "VRQ_P09_Prop_Spinner-2",
+                "name": "VRQ_P09_Prop_Spinner-4",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -842,11 +874,11 @@
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08B_Prop_CCW-2",
+                "name": "VRQ_P08B_Prop_CCW-1",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
               },
               {
-                "name": "VRQ_P09_Prop_Spinner-4",
+                "name": "VRQ_P09_Prop_Spinner-2",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -895,22 +927,26 @@
         "FR": {
           "target_deg": 90,
           "actual_deg": 89.99999999999999,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RR": {
           "target_deg": -90,
           "actual_deg": -89.99999999999999,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RL": {
           "target_deg": 0,
           "actual_deg": 1.7991934265579767e-14,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "FL": {
           "target_deg": 0,
           "actual_deg": 1.686743837398105e-14,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         }
       },
       "interference": {
@@ -918,22 +954,6 @@
         "retention_fits": [
           {
             "index": 0,
-            "name": null,
-            "volume_mm3": 0.531911,
-            "components": [
-              {
-                "name": "VRQ_P08B_Prop_CCW-1",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
-              },
-              {
-                "name": "VRQ_P09_Prop_Spinner-2",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
-              }
-            ],
-            "volume": 5.31911e-10
-          },
-          {
-            "index": 1,
             "name": null,
             "volume_mm3": 0.531911,
             "components": [
@@ -949,7 +969,7 @@
             "volume": 5.31911e-10
           },
           {
-            "index": 2,
+            "index": 1,
             "name": null,
             "volume_mm3": 0.531911,
             "components": [
@@ -959,6 +979,22 @@
               },
               {
                 "name": "VRQ_P09_Prop_Spinner-3",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
+              }
+            ],
+            "volume": 5.31911e-10
+          },
+          {
+            "index": 2,
+            "name": null,
+            "volume_mm3": 0.531911,
+            "components": [
+              {
+                "name": "VRQ_P08B_Prop_CCW-1",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
+              },
+              {
+                "name": "VRQ_P09_Prop_Spinner-2",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -991,22 +1027,26 @@
         "FR": {
           "target_deg": 0,
           "actual_deg": -5.1726811013541874e-14,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RR": {
           "target_deg": -90,
           "actual_deg": -89.99999999999999,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RL": {
           "target_deg": 90,
           "actual_deg": 89.99999999999997,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "FL": {
           "target_deg": 0,
           "actual_deg": 1.686743837398105e-14,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         }
       },
       "interference": {
@@ -1018,11 +1058,11 @@
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08B_Prop_CCW-1",
+                "name": "VRQ_P08B_Prop_CCW-2",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
               },
               {
-                "name": "VRQ_P09_Prop_Spinner-2",
+                "name": "VRQ_P09_Prop_Spinner-4",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -1034,11 +1074,11 @@
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08B_Prop_CCW-2",
+                "name": "VRQ_P08B_Prop_CCW-1",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
               },
               {
-                "name": "VRQ_P09_Prop_Spinner-4",
+                "name": "VRQ_P09_Prop_Spinner-2",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -1087,22 +1127,26 @@
         "FR": {
           "target_deg": 0,
           "actual_deg": -5.1726811013541874e-14,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RR": {
           "target_deg": -45,
           "actual_deg": -44.999999999999986,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RL": {
           "target_deg": 45,
           "actual_deg": 44.999999999999964,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "FL": {
           "target_deg": 0,
           "actual_deg": 1.686743837398105e-14,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         }
       },
       "interference": {
@@ -1130,11 +1174,11 @@
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08B_Prop_CCW-2",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
+                "name": "VRQ_P08A_Prop_CW-1",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
               },
               {
-                "name": "VRQ_P09_Prop_Spinner-4",
+                "name": "VRQ_P09_Prop_Spinner-1",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -1146,11 +1190,11 @@
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08A_Prop_CW-1",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
+                "name": "VRQ_P08B_Prop_CCW-2",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
               },
               {
-                "name": "VRQ_P09_Prop_Spinner-1",
+                "name": "VRQ_P09_Prop_Spinner-4",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -1183,22 +1227,26 @@
         "FR": {
           "target_deg": 0,
           "actual_deg": -5.1726811013541874e-14,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RR": {
           "target_deg": 45,
           "actual_deg": 44.99999999999998,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RL": {
           "target_deg": -45,
           "actual_deg": -45.00000000000003,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "FL": {
           "target_deg": 0,
           "actual_deg": 1.686743837398105e-14,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         }
       },
       "interference": {
@@ -1206,22 +1254,6 @@
         "retention_fits": [
           {
             "index": 0,
-            "name": null,
-            "volume_mm3": 0.531911,
-            "components": [
-              {
-                "name": "VRQ_P08A_Prop_CW-1",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
-              },
-              {
-                "name": "VRQ_P09_Prop_Spinner-1",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
-              }
-            ],
-            "volume": 5.31911e-10
-          },
-          {
-            "index": 1,
             "name": null,
             "volume_mm3": 0.531911,
             "components": [
@@ -1237,16 +1269,32 @@
             "volume": 5.31911e-10
           },
           {
+            "index": 1,
+            "name": null,
+            "volume_mm3": 0.531911,
+            "components": [
+              {
+                "name": "VRQ_P08A_Prop_CW-1",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
+              },
+              {
+                "name": "VRQ_P09_Prop_Spinner-1",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
+              }
+            ],
+            "volume": 5.31911e-10
+          },
+          {
             "index": 2,
             "name": null,
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08B_Prop_CCW-1",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
+                "name": "VRQ_P08A_Prop_CW-2",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
               },
               {
-                "name": "VRQ_P09_Prop_Spinner-2",
+                "name": "VRQ_P09_Prop_Spinner-3",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -1258,11 +1306,11 @@
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08A_Prop_CW-2",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
+                "name": "VRQ_P08B_Prop_CCW-1",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
               },
               {
-                "name": "VRQ_P09_Prop_Spinner-3",
+                "name": "VRQ_P09_Prop_Spinner-2",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -1279,22 +1327,26 @@
         "FR": {
           "target_deg": 0,
           "actual_deg": -5.1726811013541874e-14,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RR": {
           "target_deg": 90,
           "actual_deg": 89.99999999999999,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RL": {
           "target_deg": -90,
           "actual_deg": -89.99999999999999,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "FL": {
           "target_deg": 0,
           "actual_deg": 1.686743837398105e-14,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         }
       },
       "interference": {
@@ -1322,11 +1374,11 @@
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08A_Prop_CW-1",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
+                "name": "VRQ_P08B_Prop_CCW-2",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
               },
               {
-                "name": "VRQ_P09_Prop_Spinner-1",
+                "name": "VRQ_P09_Prop_Spinner-4",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -1338,11 +1390,11 @@
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08B_Prop_CCW-2",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
+                "name": "VRQ_P08A_Prop_CW-1",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
               },
               {
-                "name": "VRQ_P09_Prop_Spinner-4",
+                "name": "VRQ_P09_Prop_Spinner-1",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -1375,22 +1427,26 @@
         "FR": {
           "target_deg": 0,
           "actual_deg": -5.1726811013541874e-14,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RR": {
           "target_deg": 0,
           "actual_deg": 1.1244958915987364e-14,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RL": {
           "target_deg": -90,
           "actual_deg": -89.99999999999999,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "FL": {
           "target_deg": 90,
           "actual_deg": 89.99999999999999,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         }
       },
       "interference": {
@@ -1418,22 +1474,6 @@
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08A_Prop_CW-1",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
-              },
-              {
-                "name": "VRQ_P09_Prop_Spinner-1",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
-              }
-            ],
-            "volume": 5.31911e-10
-          },
-          {
-            "index": 2,
-            "name": null,
-            "volume_mm3": 0.531911,
-            "components": [
-              {
                 "name": "VRQ_P08B_Prop_CCW-1",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
               },
@@ -1445,7 +1485,7 @@
             "volume": 5.31911e-10
           },
           {
-            "index": 3,
+            "index": 2,
             "name": null,
             "volume_mm3": 0.531911,
             "components": [
@@ -1455,6 +1495,22 @@
               },
               {
                 "name": "VRQ_P09_Prop_Spinner-4",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
+              }
+            ],
+            "volume": 5.31911e-10
+          },
+          {
+            "index": 3,
+            "name": null,
+            "volume_mm3": 0.531911,
+            "components": [
+              {
+                "name": "VRQ_P08A_Prop_CW-1",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
+              },
+              {
+                "name": "VRQ_P09_Prop_Spinner-1",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -1471,22 +1527,26 @@
         "FR": {
           "target_deg": 0,
           "actual_deg": -5.1726811013541874e-14,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RR": {
           "target_deg": 0,
           "actual_deg": 1.1244958915987364e-14,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RL": {
           "target_deg": -45,
           "actual_deg": -44.99999999999998,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "FL": {
           "target_deg": 45,
           "actual_deg": 44.99999999999998,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         }
       },
       "interference": {
@@ -1498,11 +1558,11 @@
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08A_Prop_CW-1",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
+                "name": "VRQ_P08B_Prop_CCW-2",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
               },
               {
-                "name": "VRQ_P09_Prop_Spinner-1",
+                "name": "VRQ_P09_Prop_Spinner-4",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -1510,22 +1570,6 @@
           },
           {
             "index": 1,
-            "name": null,
-            "volume_mm3": 0.531911,
-            "components": [
-              {
-                "name": "VRQ_P08A_Prop_CW-2",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
-              },
-              {
-                "name": "VRQ_P09_Prop_Spinner-3",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
-              }
-            ],
-            "volume": 5.31911e-10
-          },
-          {
-            "index": 2,
             "name": null,
             "volume_mm3": 0.531911,
             "components": [
@@ -1541,16 +1585,32 @@
             "volume": 5.31911e-10
           },
           {
+            "index": 2,
+            "name": null,
+            "volume_mm3": 0.531911,
+            "components": [
+              {
+                "name": "VRQ_P08A_Prop_CW-1",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
+              },
+              {
+                "name": "VRQ_P09_Prop_Spinner-1",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
+              }
+            ],
+            "volume": 5.31911e-10
+          },
+          {
             "index": 3,
             "name": null,
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08B_Prop_CCW-2",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
+                "name": "VRQ_P08A_Prop_CW-2",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
               },
               {
-                "name": "VRQ_P09_Prop_Spinner-4",
+                "name": "VRQ_P09_Prop_Spinner-3",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -1567,22 +1627,26 @@
         "FR": {
           "target_deg": 0,
           "actual_deg": -5.1726811013541874e-14,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RR": {
           "target_deg": 0,
           "actual_deg": 1.1244958915987364e-14,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RL": {
           "target_deg": 45,
           "actual_deg": 45.00000000000003,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "FL": {
           "target_deg": -45,
           "actual_deg": -44.99999999999998,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         }
       },
       "interference": {
@@ -1590,22 +1654,6 @@
         "retention_fits": [
           {
             "index": 0,
-            "name": null,
-            "volume_mm3": 0.531911,
-            "components": [
-              {
-                "name": "VRQ_P08A_Prop_CW-2",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
-              },
-              {
-                "name": "VRQ_P09_Prop_Spinner-3",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
-              }
-            ],
-            "volume": 5.31911e-10
-          },
-          {
-            "index": 1,
             "name": null,
             "volume_mm3": 0.531911,
             "components": [
@@ -1621,7 +1669,7 @@
             "volume": 5.31911e-10
           },
           {
-            "index": 2,
+            "index": 1,
             "name": null,
             "volume_mm3": 0.531911,
             "components": [
@@ -1637,7 +1685,7 @@
             "volume": 5.31911e-10
           },
           {
-            "index": 3,
+            "index": 2,
             "name": null,
             "volume_mm3": 0.531911,
             "components": [
@@ -1647,6 +1695,22 @@
               },
               {
                 "name": "VRQ_P09_Prop_Spinner-1",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
+              }
+            ],
+            "volume": 5.31911e-10
+          },
+          {
+            "index": 3,
+            "name": null,
+            "volume_mm3": 0.531911,
+            "components": [
+              {
+                "name": "VRQ_P08A_Prop_CW-2",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
+              },
+              {
+                "name": "VRQ_P09_Prop_Spinner-3",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -1663,22 +1727,26 @@
         "FR": {
           "target_deg": 0,
           "actual_deg": -5.1726811013541874e-14,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RR": {
           "target_deg": 0,
           "actual_deg": 1.1244958915987364e-14,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RL": {
           "target_deg": 90,
           "actual_deg": 89.99999999999999,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "FL": {
           "target_deg": -90,
           "actual_deg": -90.00000000000001,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         }
       },
       "interference": {
@@ -1690,11 +1758,11 @@
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08A_Prop_CW-2",
+                "name": "VRQ_P08A_Prop_CW-1",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
               },
               {
-                "name": "VRQ_P09_Prop_Spinner-3",
+                "name": "VRQ_P09_Prop_Spinner-1",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -1706,11 +1774,11 @@
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08B_Prop_CCW-2",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
+                "name": "VRQ_P08A_Prop_CW-2",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
               },
               {
-                "name": "VRQ_P09_Prop_Spinner-4",
+                "name": "VRQ_P09_Prop_Spinner-3",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -1738,11 +1806,11 @@
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08A_Prop_CW-1",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
+                "name": "VRQ_P08B_Prop_CCW-2",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
               },
               {
-                "name": "VRQ_P09_Prop_Spinner-1",
+                "name": "VRQ_P09_Prop_Spinner-4",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -1759,22 +1827,26 @@
         "FR": {
           "target_deg": 90,
           "actual_deg": 90.00000000000006,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RR": {
           "target_deg": 0,
           "actual_deg": 1.1244958915987364e-14,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RL": {
           "target_deg": 0,
           "actual_deg": -7.983920830351025e-14,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "FL": {
           "target_deg": -90,
           "actual_deg": -90.00000000000001,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         }
       },
       "interference": {
@@ -1786,11 +1858,11 @@
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08B_Prop_CCW-2",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
+                "name": "VRQ_P08A_Prop_CW-1",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
               },
               {
-                "name": "VRQ_P09_Prop_Spinner-4",
+                "name": "VRQ_P09_Prop_Spinner-1",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -1834,11 +1906,11 @@
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08A_Prop_CW-1",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
+                "name": "VRQ_P08B_Prop_CCW-2",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
               },
               {
-                "name": "VRQ_P09_Prop_Spinner-1",
+                "name": "VRQ_P09_Prop_Spinner-4",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -1855,22 +1927,26 @@
         "FR": {
           "target_deg": 45,
           "actual_deg": 45.00000000000003,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RR": {
           "target_deg": 0,
           "actual_deg": 1.1244958915987364e-14,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RL": {
           "target_deg": 0,
           "actual_deg": -7.983920830351025e-14,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "FL": {
           "target_deg": -45,
           "actual_deg": -45.00000000000002,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         }
       },
       "interference": {
@@ -1882,11 +1958,11 @@
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08B_Prop_CCW-2",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
+                "name": "VRQ_P08A_Prop_CW-1",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
               },
               {
-                "name": "VRQ_P09_Prop_Spinner-4",
+                "name": "VRQ_P09_Prop_Spinner-1",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -1898,11 +1974,11 @@
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08A_Prop_CW-2",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
+                "name": "VRQ_P08B_Prop_CCW-2",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
               },
               {
-                "name": "VRQ_P09_Prop_Spinner-3",
+                "name": "VRQ_P09_Prop_Spinner-4",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -1930,11 +2006,11 @@
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08A_Prop_CW-1",
+                "name": "VRQ_P08A_Prop_CW-2",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
               },
               {
-                "name": "VRQ_P09_Prop_Spinner-1",
+                "name": "VRQ_P09_Prop_Spinner-3",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -1951,22 +2027,26 @@
         "FR": {
           "target_deg": -45,
           "actual_deg": -44.99999999999996,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RR": {
           "target_deg": 0,
           "actual_deg": 1.1244958915987364e-14,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RL": {
           "target_deg": 0,
           "actual_deg": -7.983920830351025e-14,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "FL": {
           "target_deg": 45,
           "actual_deg": 44.999999999999936,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         }
       },
       "interference": {
@@ -2010,11 +2090,11 @@
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08B_Prop_CCW-2",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
+                "name": "VRQ_P08A_Prop_CW-1",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
               },
               {
-                "name": "VRQ_P09_Prop_Spinner-4",
+                "name": "VRQ_P09_Prop_Spinner-1",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -2026,11 +2106,11 @@
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08A_Prop_CW-1",
-                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
+                "name": "VRQ_P08B_Prop_CCW-2",
+                "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08B_Prop_CCW.SLDPRT"
               },
               {
-                "name": "VRQ_P09_Prop_Spinner-1",
+                "name": "VRQ_P09_Prop_Spinner-4",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -2047,22 +2127,26 @@
         "FR": {
           "target_deg": -90,
           "actual_deg": -90.00000000000001,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RR": {
           "target_deg": 0,
           "actual_deg": 1.1244958915987364e-14,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "RL": {
           "target_deg": 0,
           "actual_deg": -7.983920830351025e-14,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         },
         "FL": {
           "target_deg": 90,
           "actual_deg": 89.99999999999999,
-          "drag_result": true
+          "drag_result": true,
+          "duct_transform_error": 0.0
         }
       },
       "interference": {
@@ -2090,11 +2174,11 @@
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08A_Prop_CW-1",
+                "name": "VRQ_P08A_Prop_CW-2",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
               },
               {
-                "name": "VRQ_P09_Prop_Spinner-1",
+                "name": "VRQ_P09_Prop_Spinner-3",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],
@@ -2106,11 +2190,11 @@
             "volume_mm3": 0.531911,
             "components": [
               {
-                "name": "VRQ_P08A_Prop_CW-2",
+                "name": "VRQ_P08A_Prop_CW-1",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P08A_Prop_CW.SLDPRT"
               },
               {
-                "name": "VRQ_P09_Prop_Spinner-3",
+                "name": "VRQ_P09_Prop_Spinner-1",
                 "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\parts\\VRQ_P09_Prop_Spinner.SLDPRT"
               }
             ],

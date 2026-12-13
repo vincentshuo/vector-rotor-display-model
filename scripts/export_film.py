@@ -4,7 +4,7 @@ from pathlib import Path
 import os
 import subprocess
 
-frames=Path(os.environ['TEMP'])/'vrq-frames'
+frames=Path(os.environ['TEMP'])/'vrq-v2-frames'
 frames.mkdir(exist_ok=True)
 with SolidWorksSession(version=2026,max_documents=42) as ss:
     m=ss.open(MAIN,silent=True)
@@ -32,15 +32,17 @@ with SolidWorksSession(version=2026,max_documents=42) as ss:
             require(call(st,'SetTime',t),f"Playback {t}")
         smooth=max(0,min(1,(t-9.6)/1.35,(16.-t)/1.35))
         view.Orientation3=orient
-        view.Scale2=zoom*(1.12-.36*smooth*smooth*(3-2*smooth))
+        view.Scale2=zoom*(1.12-.53*smooth*smooth*(3-2*smooth))
         view.Translation3=base
+        if 7.85<t<10.3:
+            view.RotateAboutAxis(.40*math.sin(math.pi*(t-7.85)/2.45)**2,0.,0.,0.,0.,1.,0.)
         m.GraphicsRedraw2()
         require(m.SaveBMP(str(frames/f'{i:04}.bmp'),1920,1080),f"Save frame {i}")
         if i%30==0 or i in (398,479):
             print('frame',i,flush=True)
             trace.append({'frame':i,'time':t,'FR':[tuple(co.GetTotalTransform(True).ArrayData) for co in stations['FR']]})
     call(st,'SetTime',0.)
-output=ANIMATIONS/'VRQ_B1_Baseline.mp4'
+output=ANIMATIONS/'VRQ_V2_Futurist.mp4'
 subprocess.run([os.environ['FFMPEG'],'-v','error','-y','-framerate','30','-i',str(frames/'%04d.bmp'),
     '-frames:v','480','-c:v','libx264','-crf','15','-preset','medium','-pix_fmt','yuv420p','-movflags','+faststart',str(output)],check=True)
 (ASSEMBLIES/'video-export.json').write_text(json.dumps(dict(file=output.name,bytes=output.stat().st_size,

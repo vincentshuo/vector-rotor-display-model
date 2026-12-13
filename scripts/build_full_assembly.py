@@ -1,4 +1,4 @@
-"""Create the rigid subassemblies and the eight-motion-axis VR-QUAD B1 assembly."""
+"""Create the rigid subassemblies and the eight-motion-axis VR-QUAD V2 assembly."""
 
 from collections import Counter
 import argparse
@@ -30,8 +30,9 @@ P05 = "VRQ_P05_Arm"
 P06 = "VRQ_P06_TiltPod_Body"
 P07 = "VRQ_P07_Motor_Dummy"
 P09 = "VRQ_P09_Prop_Spinner"
-P10 = "VRQ_P10_LandingSkid"
-P11 = "VRQ_P11_Skid_Bridge"
+P12 = "VRQ_P12_Stand_Base"
+P13 = "VRQ_P13_Stand_Pillar"
+P14 = "VRQ_P14_Shroud_Ring"
 PODS = [("FR", 45, "VRQ_P08A_Prop_CW"), ("RR", 135, "VRQ_P08B_Prop_CCW"),
         ("RL", 225, "VRQ_P08A_Prop_CW"), ("FL", 315, "VRQ_P08B_Prop_CCW")]
 Y_DOWN = (1, 0, 0, 0, -1, 0, 0, 0, -1)
@@ -192,20 +193,21 @@ def fuse_stack():
 
 
 def gear_stack():
-    entries = [(part(P11), (0,0,0), IDENTITY),
-               (part(P10), (0,0,0), IDENTITY),
-               (part(P10), (0,0,0), TURN_Y_180)]
-    for side, rotation in ((1,Y_TO_X), (-1,Y_TO_NEG_X)):
-        for z in (-16,16):
-            entries.extend([(hw("M3x10"), (side*41.7,-24,z), rotation),
-                            (hw("nut"), (side*33.6,-24,z), rotation)])
+    entries=[(part(name),(0,0,0),IDENTITY) for name in (P12,P13)]
+    for x in (-7,7):
+        entries.extend([(hw("M3x10"),(x,-70,-33.5),Y_DOWN),
+                        (hw("nut"),(x,-62.5,-33.5),IDENTITY)])
     return entries
 
 
 def pod_stack():
-    return [(part(P06), (0,0,0), IDENTITY), (part(P07), (0,0,0), IDENTITY),
-            (hw("M3x20"), (64,24.3,0), IDENTITY), (hw("washer"), (64,23.8,0), IDENTITY),
-            (hw("nut"), (64,4.5,0), IDENTITY)]
+    entries=[(part(P06),(0,0,0),IDENTITY),(part(P07),(0,0,0),IDENTITY),
+             (hw("M3x20"),(64,24.3,0),IDENTITY),(hw("washer"),(64,23.8,0),IDENTITY),
+             (hw("nut"),(64,4.5,0),IDENTITY),(part(P14),(0,0,0),IDENTITY)]
+    for k in (-1,1):
+        for x in (58,69):
+            entries.append((hw("M3x8"),(x,0,k*15.5),(1,0,0,0,0,k,0,-k,0)))
+    return entries
 
 
 def save_model(session, model, path):
@@ -220,6 +222,8 @@ def save_model(session, model, path):
 def build_subassembly(session, stem, entries):
     path = ASSEMBLIES / (stem + ".SLDASM")
     if path.exists():
+        saved=json.loads((ASSEMBLIES/f"{stem}-interference.json").read_text(encoding="utf8"))
+        require(saved["interference_count"]==0 and not saved["errors"],"Resolve "+stem)
         return path
     for dependency in dict.fromkeys(row[0] for row in entries):
         session.open(dependency, silent=True)
@@ -232,17 +236,18 @@ def build_subassembly(session, stem, entries):
     (ASSEMBLIES / f"{stem}-interference.json").write_text(json.dumps(result, indent=2, ensure_ascii=False),encoding="utf-8")
     print(f"{stem}: {result['interference_count']} raw interferences", flush=True)
     session.close(model)
+    require(result["interference_count"]==0,str(result)[:550])
     return path
 
 
 def attach_gear(model, fuse, gear):
     lower = by_path(fuse,P02)
-    bridge = by_path(gear,P11)
-    mate(model, "Landing bridge seat", 0, plane_face(lower,1,-17), plane_face(bridge,1,-17))
+    bridge = by_path(gear,P13)
+    mate(model, "Stand tray seat", 0, plane_face(lower,1,-17), plane_face(bridge,1,-17))
     axis_y = (0,1,0)
     for index, x in enumerate((-18,18),1):
         origin = (x,0,x)
-        mate(model, f"Landing pattern diagonal {index}", 1,
+        mate(model, f"Tray pattern diagonal {index}", 1,
              cylinder(lower,1.65,axis_y,origin),cylinder(bridge,1.65,axis_y,origin))
 
 
@@ -352,7 +357,7 @@ def create_full(session, subassemblies):
         if path.lower().endswith(".sldprt"):
             leaf[path.rsplit("\\",1)[-1]] += 1
     count = sum(leaf.values())
-    require(count==95,f"Expected 95 physical parts, found {count}")
+    require(count==110,f"Expected 110 physical parts, found {count}")
     require(model.ForceRebuild3(False),"Full assembly initial rebuild failed")
     errors = mate_errors(model)
     result = get_interference_detection(model)
@@ -369,14 +374,22 @@ def main():
     parser.add_argument("--subassemblies-only",action="store_true")
     args=parser.parse_args()
     report=json.loads((ROOT/"cad"/"brep-verification.json").read_text(encoding="utf-8"))
-    require(report["status"]=="pass" and report["count"]==12,"Phase 2 gate not passed")
+    require(report["status"]=="pass" and report["count"]==13,"Phase 2 gate not passed")
+    require(all(len(p['standard_features'])<=12 for p in report['parts']),'Refine any feature trees over 12 before assembly')
     ASSEMBLIES.mkdir(exist_ok=True)
-    with SolidWorksSession(version=2026,max_documents=36) as session:
-        subassemblies=tuple(build_subassembly(session,stem,builder()) for stem,builder in (
-            ("VRQ_SUB_Fuselage",fuse_stack),("VRQ_SUB_LandingGear",gear_stack),("VRQ_SUB_TiltPod",pod_stack),
-        ))
-        if not args.subassemblies_only:
-            create_full(session,subassemblies)
+    with SolidWorksSession(version=2026,max_documents=45) as session:
+        session.sw.CommandInProgress=True
+        try:
+            stand=build_subassembly(session,"VRQ_SUB_MonolithStand",gear_stack())
+            pod=build_subassembly(session,"VRQ_SUB_TiltPod",pod_stack())
+            if any(f['name']=='Series V2' for part_report in report['parts'] for f in part_report['standard_features']):
+                body=build_subassembly(session,"VRQ_SUB_Fuselage",fuse_stack())
+                if not args.subassemblies_only:
+                    create_full(session,(body,stand,pod))
+            else:
+                print('Complete the two-line cap before closing the fuselage.')
+        finally:
+            session.sw.CommandInProgress=False
 
 
 if __name__=="__main__":

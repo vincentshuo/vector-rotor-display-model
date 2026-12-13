@@ -1,4 +1,6 @@
 # Preserve the original delivery bytes checked by docs/SHA256SUMS.txt.
+/README.md -text
+/README.zh-CN.md -text
 /cad/** -text
 /manufacturing/** -text
 /evidence/** -text
