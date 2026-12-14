@@ -1,0 +1,90 @@
+{
+  "model": "Mirrored prismatic tips. Imposed cantilever deflection. No friction or load prediction.",
+  "sections": 191,
+  "raw_native_comparisons": [
+    {
+      "u": 0,
+      "predicted": 0.0,
+      "native": 0,
+      "error": 0.0
+    },
+    {
+      "u": 8.660254037844386,
+      "predicted": 0.0,
+      "native": 0,
+      "error": 0.0
+    },
+    {
+      "u": -8.660254037844386,
+      "predicted": 0.0,
+      "native": 0,
+      "error": 0.0
+    },
+    {
+      "u": 5,
+      "predicted": 6.912042706176877,
+      "native": 6.912042,
+      "error": 7.061768778626742e-07
+    },
+    {
+      "u": -5,
+      "predicted": 6.912042706176877,
+      "native": 6.912042,
+      "error": 7.061768778626742e-07
+    },
+    {
+      "u": 9.4,
+      "predicted": 0.671235849303564,
+      "native": 0.671236,
+      "error": 1.5069643610754468e-07
+    },
+    {
+      "u": -9.4,
+      "predicted": 0.6712358493035663,
+      "native": 0.671236,
+      "error": 1.5069643377607633e-07
+    },
+    {
+      "u": 0,
+      "predicted": 0.0,
+      "native": 0,
+      "error": 0.0
+    }
+  ],
+  "ranges": {
+    "u": [
+      -9.4,
+      9.4
+    ],
+    "rigid_volume_mm3": [
+      0.0,
+      7.3069090909090875
+    ],
+    "load_point_shift_mm": [
+      0.0,
+      0.5999999999999996
+    ],
+    "free_tip_shift_mm": [
+      0.0,
+      0.7294117647058819
+    ],
+    "flex_gap_mm": [
+      0.0,
+      0.10000000000000053
+    ],
+    "relief_margin_mm": [
+      0.27058823529411846,
+      1.0
+    ],
+    "nominal_root_strain": [
+      0.0,
+      0.007689350249903877
+    ]
+  },
+  "sweep": {
+    "n": 143,
+    "max_error_mm3": 1.1120177210721671e-06,
+    "max_angle_error_deg": 9.094947017729282e-13,
+    "spring_contacts": 123
+  }
+}

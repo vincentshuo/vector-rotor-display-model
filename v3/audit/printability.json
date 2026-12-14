@@ -1,0 +1,248 @@
+{
+  "VR3_P15_PhaseCrank": {
+    "+X": {
+      "bed_mm2": 21.4,
+      "steep_projected_mm2": 78.57,
+      "unsupported_face_height_max_mm": 21.75,
+      "build_height_mm": 30.3
+    },
+    "-X": {
+      "bed_mm2": 8.04,
+      "steep_projected_mm2": 81.54,
+      "unsupported_face_height_max_mm": 28.65,
+      "build_height_mm": 30.3
+    },
+    "+Y": {
+      "bed_mm2": 21.2,
+      "steep_projected_mm2": 59.21,
+      "unsupported_face_height_max_mm": 11.85,
+      "build_height_mm": 13.7
+    },
+    "-Y": {
+      "bed_mm2": 29.0,
+      "steep_projected_mm2": 53.01,
+      "unsupported_face_height_max_mm": 11.3,
+      "build_height_mm": 13.7
+    },
+    "+Z": {
+      "bed_mm2": 188.12,
+      "steep_projected_mm2": 14.58,
+      "unsupported_face_height_max_mm": 6.37,
+      "build_height_mm": 10.1
+    },
+    "-Z": {
+      "bed_mm2": 8.4,
+      "steep_projected_mm2": 185.6,
+      "unsupported_face_height_max_mm": 8.1,
+      "build_height_mm": 10.1
+    }
+  },
+  "VR3_P16_Beam": {
+    "+X": {
+      "bed_mm2": 50.0,
+      "steep_projected_mm2": 249.62,
+      "unsupported_face_height_max_mm": 82.15,
+      "build_height_mm": 86.0
+    },
+    "-X": {
+      "bed_mm2": 111.45,
+      "steep_projected_mm2": 188.17,
+      "unsupported_face_height_max_mm": 79.65,
+      "build_height_mm": 86.0
+    },
+    "+Y": {
+      "bed_mm2": 660.0,
+      "steep_projected_mm2": 591.6,
+      "unsupported_face_height_max_mm": 9.0,
+      "build_height_mm": 12.0
+    },
+    "-Y": {
+      "bed_mm2": 660.0,
+      "steep_projected_mm2": 591.6,
+      "unsupported_face_height_max_mm": 9.0,
+      "build_height_mm": 12.0
+    },
+    "+Z": {
+      "bed_mm2": 661.03,
+      "steep_projected_mm2": 25.32,
+      "unsupported_face_height_max_mm": 6.65,
+      "build_height_mm": 10.0
+    },
+    "-Z": {
+      "bed_mm2": 661.03,
+      "steep_projected_mm2": 25.32,
+      "unsupported_face_height_max_mm": 6.65,
+      "build_height_mm": 10.0
+    }
+  },
+  "VR3_P17_Slot": {
+    "+X": {
+      "bed_mm2": 40.0,
+      "steep_projected_mm2": 142.35,
+      "unsupported_face_height_max_mm": 53.7,
+      "build_height_mm": 55.5
+    },
+    "-X": {
+      "bed_mm2": 96.8,
+      "steep_projected_mm2": 113.55,
+      "unsupported_face_height_max_mm": 51.15,
+      "build_height_mm": 55.5
+    },
+    "+Y": {
+      "bed_mm2": 22.0,
+      "steep_projected_mm2": 258.95,
+      "unsupported_face_height_max_mm": 25.9,
+      "build_height_mm": 27.2
+    },
+    "-Y": {
+      "bed_mm2": 22.0,
+      "steep_projected_mm2": 258.95,
+      "unsupported_face_height_max_mm": 25.9,
+      "build_height_mm": 27.2
+    },
+    "+Z": {
+      "bed_mm2": 664.25,
+      "steep_projected_mm2": 0.68,
+      "unsupported_face_height_max_mm": 4.0,
+      "build_height_mm": 7.5
+    },
+    "-Z": {
+      "bed_mm2": 22.4,
+      "steep_projected_mm2": 642.53,
+      "unsupported_face_height_max_mm": 3.5,
+      "build_height_mm": 7.5
+    }
+  },
+  "VR3_P18_Carriage": {
+    "+X": {
+      "grid_mm": 0.4,
+      "vertical_void_cm3": 11.559,
+      "max_gap_mm": 61.692,
+      "bed_mm2": 240.0,
+      "steep_projected_mm2": 572.32,
+      "unsupported_face_height_max_mm": 63.52,
+      "build_height_mm": 70.0
+    },
+    "-X": {
+      "grid_mm": 0.4,
+      "vertical_void_cm3": 11.409,
+      "max_gap_mm": 30.0,
+      "bed_mm2": 240.0,
+      "steep_projected_mm2": 566.22,
+      "unsupported_face_height_max_mm": 63.52,
+      "build_height_mm": 70.0
+    },
+    "+Y": {
+      "grid_mm": 0.4,
+      "vertical_void_cm3": 9.176,
+      "max_gap_mm": 34.25,
+      "bed_mm2": 104.0,
+      "steep_projected_mm2": 474.1,
+      "unsupported_face_height_max_mm": 75.52,
+      "build_height_mm": 82.0
+    },
+    "-Y": {
+      "grid_mm": 0.4,
+      "vertical_void_cm3": 15.796,
+      "max_gap_mm": 61.692,
+      "bed_mm2": 120.0,
+      "steep_projected_mm2": 475.55,
+      "unsupported_face_height_max_mm": 78.65,
+      "build_height_mm": 82.0
+    },
+    "+Z": {
+      "grid_mm": 0.4,
+      "vertical_void_cm3": 12.884,
+      "max_gap_mm": 3.6,
+      "bed_mm2": 62.0,
+      "steep_projected_mm2": 3606.83,
+      "unsupported_face_height_max_mm": 3.6,
+      "build_height_mm": 16.6
+    },
+    "-Z": {
+      "grid_mm": 0.4,
+      "vertical_void_cm3": 31.579,
+      "max_gap_mm": 9.0,
+      "bed_mm2": 129.38,
+      "steep_projected_mm2": 3539.46,
+      "unsupported_face_height_max_mm": 9.0,
+      "build_height_mm": 16.6
+    }
+  },
+  "VR3_P19_Guide": {
+    "+X": {
+      "bed_mm2": 18.0,
+      "steep_projected_mm2": 472.3,
+      "unsupported_face_height_max_mm": 41.65,
+      "build_height_mm": 44.0
+    },
+    "-X": {
+      "bed_mm2": 18.0,
+      "steep_projected_mm2": 472.3,
+      "unsupported_face_height_max_mm": 41.65,
+      "build_height_mm": 44.0
+    },
+    "+Y": {
+      "bed_mm2": 78.2,
+      "steep_projected_mm2": 534.8,
+      "unsupported_face_height_max_mm": 8.65,
+      "build_height_mm": 15.0
+    },
+    "-Y": {
+      "bed_mm2": 102.0,
+      "steep_projected_mm2": 505.0,
+      "unsupported_face_height_max_mm": 9.65,
+      "build_height_mm": 15.0
+    },
+    "+Z": {
+      "bed_mm2": 469.9,
+      "steep_projected_mm2": 68.0,
+      "unsupported_face_height_max_mm": 3.0,
+      "build_height_mm": 42.0
+    },
+    "-Z": {
+      "bed_mm2": 144.0,
+      "steep_projected_mm2": 400.2,
+      "unsupported_face_height_max_mm": 39.0,
+      "build_height_mm": 42.0
+    }
+  },
+  "VR3_P20_Click": {
+    "+X": {
+      "bed_mm2": 17.0,
+      "steep_projected_mm2": 128.75,
+      "unsupported_face_height_max_mm": 25.65,
+      "build_height_mm": 28.0
+    },
+    "-X": {
+      "bed_mm2": 17.0,
+      "steep_projected_mm2": 128.75,
+      "unsupported_face_height_max_mm": 25.65,
+      "build_height_mm": 28.0
+    },
+    "+Y": {
+      "bed_mm2": 81.6,
+      "steep_projected_mm2": 23.35,
+      "unsupported_face_height_max_mm": 22.3,
+      "build_height_mm": 24.5
+    },
+    "-Y": {
+      "bed_mm2": 13.6,
+      "steep_projected_mm2": 104.95,
+      "unsupported_face_height_max_mm": 22.15,
+      "build_height_mm": 24.5
+    },
+    "+Z": {
+      "bed_mm2": 249.74,
+      "steep_projected_mm2": 0.0,
+      "unsupported_face_height_max_mm": 0.0,
+      "build_height_mm": 3.4
+    },
+    "-Z": {
+      "bed_mm2": 249.74,
+      "steep_projected_mm2": 0.0,
+      "unsupported_face_height_max_mm": 0.0,
+      "build_height_mm": 3.4
+    }
+  }
+}

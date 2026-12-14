@@ -1,0 +1,304 @@
+{
+  "part": "VR3_P18_Carriage.SLDPRT",
+  "status": "pass",
+  "solid_bodies": 1,
+  "bbox_mm": [
+    -35.0,
+    -55.599999999999994,
+    -35.0,
+    35.0,
+    -39.0,
+    47.0
+  ],
+  "size_mm": [
+    70.0,
+    16.599999999999998,
+    82.0
+  ],
+  "volume_mm3": 16340.17833601442,
+  "sketches": {
+    "status": "pass",
+    "sketches": [
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 36,
+        "relation_count": 36,
+        "fix_count": 0,
+        "dimension_names": [
+          "D10@草图1",
+          "D11@草图1",
+          "D12@草图1",
+          "D13@草图1",
+          "D14@草图1",
+          "D15@草图1",
+          "D16@草图1",
+          "D17@草图1",
+          "D18@草图1",
+          "D19@草图1",
+          "D1@草图1",
+          "D20@草图1",
+          "D21@草图1",
+          "D22@草图1",
+          "D23@草图1",
+          "D24@草图1",
+          "D25@草图1",
+          "D26@草图1",
+          "D27@草图1",
+          "D28@草图1",
+          "D29@草图1",
+          "D2@草图1",
+          "D30@草图1",
+          "D31@草图1",
+          "D32@草图1",
+          "D33@草图1",
+          "D34@草图1",
+          "D35@草图1",
+          "D36@草图1",
+          "D3@草图1",
+          "D4@草图1",
+          "D5@草图1",
+          "D6@草图1",
+          "D7@草图1",
+          "D8@草图1",
+          "D9@草图1"
+        ],
+        "errors": [],
+        "name": "草图1",
+        "consumed_by": [
+          "Open spider around rear spine"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 4,
+        "relation_count": 10,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@草图2",
+          "D2@草图2",
+          "D3@草图2",
+          "D4@草图2"
+        ],
+        "errors": [],
+        "name": "草图2",
+        "consumed_by": [
+          "Rear guide sleeve"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 3,
+        "relation_count": 10,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@草图3",
+          "D2@草图3",
+          "D3@草图3"
+        ],
+        "errors": [],
+        "name": "草图3",
+        "consumed_by": [
+          "Square rail running fit"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 5,
+        "relation_count": 29,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@草图4",
+          "D2@草图4",
+          "D3@草图4",
+          "D4@草图4",
+          "D5@草图4"
+        ],
+        "errors": [],
+        "name": "草图4",
+        "consumed_by": [
+          "Detent tip relief"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 5,
+        "relation_count": 12,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@草图5",
+          "D2@草图5",
+          "D3@草图5",
+          "D4@草图5",
+          "D5@草图5"
+        ],
+        "errors": [],
+        "name": "草图5",
+        "consumed_by": [
+          "Four outrigger seats"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 4,
+        "relation_count": 6,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@草图6",
+          "D2@草图6",
+          "D3@草图6",
+          "D4@草图6"
+        ],
+        "errors": [],
+        "name": "草图6",
+        "consumed_by": [
+          "Detent cartridge holes"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 32,
+        "relation_count": 32,
+        "fix_count": 0,
+        "dimension_names": [
+          "D10@草图7",
+          "D11@草图7",
+          "D12@草图7",
+          "D13@草图7",
+          "D14@草图7",
+          "D15@草图7",
+          "D16@草图7",
+          "D17@草图7",
+          "D18@草图7",
+          "D19@草图7",
+          "D1@草图7",
+          "D20@草图7",
+          "D21@草图7",
+          "D22@草图7",
+          "D23@草图7",
+          "D24@草图7",
+          "D25@草图7",
+          "D26@草图7",
+          "D27@草图7",
+          "D28@草图7",
+          "D29@草图7",
+          "D2@草图7",
+          "D30@草图7",
+          "D31@草图7",
+          "D32@草图7",
+          "D3@草图7",
+          "D4@草图7",
+          "D5@草图7",
+          "D6@草图7",
+          "D7@草图7",
+          "D8@草图7",
+          "D9@草图7"
+        ],
+        "errors": [],
+        "name": "草图7",
+        "consumed_by": [
+          "Tongue registration ledges"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 5,
+        "relation_count": 29,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@草图8",
+          "D2@草图8",
+          "D3@草图8",
+          "D4@草图8",
+          "D5@草图8"
+        ],
+        "errors": [],
+        "name": "草图8",
+        "consumed_by": [
+          "Lower travel stop lands"
+        ],
+        "dangling": false
+      }
+    ]
+  },
+  "standard_features": [
+    {
+      "name": "Open spider around rear spine",
+      "native_kind": "Extrusion",
+      "kind": "Extrusion",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Rear guide sleeve",
+      "native_kind": "ICE",
+      "kind": "Boss",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Square rail running fit",
+      "native_kind": "ICE",
+      "kind": "Cut",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Detent tip relief",
+      "native_kind": "ICE",
+      "kind": "Cut",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Four outrigger seats",
+      "native_kind": "ICE",
+      "kind": "Cut",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Detent cartridge holes",
+      "native_kind": "ICE",
+      "kind": "Cut",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Tongue registration ledges",
+      "native_kind": "ICE",
+      "kind": "Boss",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Lower travel stop lands",
+      "native_kind": "ICE",
+      "kind": "Boss",
+      "error": 0,
+      "warning": false
+    }
+  ],
+  "rollback": null,
+  "equations": {
+    "linked": true,
+    "file": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\equations.txt",
+    "count": 15
+  },
+  "desk_contact_ok": true,
+  "reopen_warning": 0
+}

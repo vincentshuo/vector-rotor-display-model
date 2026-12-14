@@ -1,0 +1,203 @@
+{
+  "part": "VR3_P15_PhaseCrank.SLDPRT",
+  "status": "pass",
+  "solid_bodies": 1,
+  "bbox_mm": [
+    54.7,
+    -3.5,
+    7.4,
+    85.0,
+    10.2,
+    17.5
+  ],
+  "size_mm": [
+    30.3,
+    13.7,
+    10.100000000000001
+  ],
+  "volume_mm3": 562.2029191615471,
+  "sketches": {
+    "status": "pass",
+    "sketches": [
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 36,
+        "relation_count": 36,
+        "fix_count": 0,
+        "dimension_names": [
+          "D10@草图1",
+          "D11@草图1",
+          "D12@草图1",
+          "D13@草图1",
+          "D14@草图1",
+          "D15@草图1",
+          "D16@草图1",
+          "D17@草图1",
+          "D18@草图1",
+          "D19@草图1",
+          "D1@草图1",
+          "D20@草图1",
+          "D21@草图1",
+          "D22@草图1",
+          "D23@草图1",
+          "D24@草图1",
+          "D25@草图1",
+          "D26@草图1",
+          "D27@草图1",
+          "D28@草图1",
+          "D29@草图1",
+          "D2@草图1",
+          "D30@草图1",
+          "D31@草图1",
+          "D32@草图1",
+          "D33@草图1",
+          "D34@草图1",
+          "D35@草图1",
+          "D36@草图1",
+          "D3@草图1",
+          "D4@草图1",
+          "D5@草图1",
+          "D6@草图1",
+          "D7@草图1",
+          "D8@草图1",
+          "D9@草图1"
+        ],
+        "errors": [],
+        "name": "草图1",
+        "consumed_by": [
+          "Arch over diagonal duct rib"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 3,
+        "relation_count": 6,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@草图2",
+          "D2@草图2",
+          "D3@草图2"
+        ],
+        "errors": [],
+        "name": "草图2",
+        "consumed_by": [
+          "Two shared flange screws"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 12,
+        "relation_count": 12,
+        "fix_count": 0,
+        "dimension_names": [
+          "D10@草图3",
+          "D11@草图3",
+          "D12@草图3",
+          "D1@草图3",
+          "D2@草图3",
+          "D3@草图3",
+          "D4@草图3",
+          "D5@草图3",
+          "D6@草图3",
+          "D7@草图3",
+          "D8@草图3",
+          "D9@草图3"
+        ],
+        "errors": [],
+        "name": "草图3",
+        "consumed_by": [
+          "Crank return around nose"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 2,
+        "relation_count": 3,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@草图4",
+          "D2@草图4"
+        ],
+        "errors": [],
+        "name": "草图4",
+        "consumed_by": [
+          "Eccentric pin R10"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 6,
+        "relation_count": 6,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@草图5",
+          "D2@草图5",
+          "D3@草图5",
+          "D4@草图5",
+          "D5@草图5",
+          "D6@草图5"
+        ],
+        "errors": [],
+        "name": "草图5",
+        "consumed_by": [
+          "Centre witness for slot plane"
+        ],
+        "dangling": false
+      }
+    ]
+  },
+  "standard_features": [
+    {
+      "name": "Arch over diagonal duct rib",
+      "native_kind": "Extrusion",
+      "kind": "Extrusion",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Two shared flange screws",
+      "native_kind": "ICE",
+      "kind": "Cut",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Crank return around nose",
+      "native_kind": "ICE",
+      "kind": "Boss",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Eccentric pin R10",
+      "native_kind": "ICE",
+      "kind": "Boss",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Centre witness for slot plane",
+      "native_kind": "ICE",
+      "kind": "Cut",
+      "error": 0,
+      "warning": false
+    }
+  ],
+  "rollback": null,
+  "equations": {
+    "linked": true,
+    "file": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\equations.txt",
+    "count": 15
+  },
+  "desk_contact_ok": true,
+  "reopen_warning": 0
+}

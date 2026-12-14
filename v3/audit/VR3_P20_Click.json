@@ -1,0 +1,159 @@
+{
+  "part": "VR3_P20_Click.SLDPRT",
+  "status": "pass",
+  "solid_bodies": 1,
+  "bbox_mm": [
+    -14.0,
+    -48.0,
+    21.5,
+    14.0,
+    -44.6,
+    46.0
+  ],
+  "size_mm": [
+    28.0,
+    3.4000000000000004,
+    24.5
+  ],
+  "volume_mm3": 849.0956952040923,
+  "sketches": {
+    "status": "pass",
+    "sketches": [
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 12,
+        "relation_count": 12,
+        "fix_count": 0,
+        "dimension_names": [
+          "D10@草图1",
+          "D11@草图1",
+          "D12@草图1",
+          "D1@草图1",
+          "D2@草图1",
+          "D3@草图1",
+          "D4@草图1",
+          "D5@草图1",
+          "D6@草图1",
+          "D7@草图1",
+          "D8@草图1",
+          "D9@草图1"
+        ],
+        "errors": [],
+        "name": "草图1",
+        "consumed_by": [
+          "Finger pad"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 4,
+        "relation_count": 6,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@草图2",
+          "D2@草图2",
+          "D3@草图2",
+          "D4@草图2"
+        ],
+        "errors": [],
+        "name": "草图2",
+        "consumed_by": [
+          "Mount to slide"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 5,
+        "relation_count": 29,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@草图3",
+          "D2@草图3",
+          "D3@草图3",
+          "D4@草图3",
+          "D5@草图3"
+        ],
+        "errors": [],
+        "name": "草图3",
+        "consumed_by": [
+          "Twin cantilever beams"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 16,
+        "relation_count": 16,
+        "fix_count": 0,
+        "dimension_names": [
+          "D10@草图4",
+          "D11@草图4",
+          "D12@草图4",
+          "D13@草图4",
+          "D14@草图4",
+          "D15@草图4",
+          "D16@草图4",
+          "D1@草图4",
+          "D2@草图4",
+          "D3@草图4",
+          "D4@草图4",
+          "D5@草图4",
+          "D6@草图4",
+          "D7@草图4",
+          "D8@草图4",
+          "D9@草图4"
+        ],
+        "errors": [],
+        "name": "草图4",
+        "consumed_by": [
+          "Bevelled followers"
+        ],
+        "dangling": false
+      }
+    ]
+  },
+  "standard_features": [
+    {
+      "name": "Finger pad",
+      "native_kind": "Extrusion",
+      "kind": "Extrusion",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Mount to slide",
+      "native_kind": "ICE",
+      "kind": "Cut",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Twin cantilever beams",
+      "native_kind": "ICE",
+      "kind": "Boss",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Bevelled followers",
+      "native_kind": "ICE",
+      "kind": "Boss",
+      "error": 0,
+      "warning": false
+    }
+  ],
+  "rollback": null,
+  "equations": {
+    "linked": true,
+    "file": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\equations.txt",
+    "count": 15
+  },
+  "desk_contact_ok": true,
+  "reopen_warning": 0
+}

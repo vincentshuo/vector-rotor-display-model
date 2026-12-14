@@ -1,0 +1,97 @@
+{
+  "warnings": 32,
+  "errors": 0,
+  "readbacks": [
+    {
+      "u": 0,
+      "mm": 0.0,
+      "angle": 0.0,
+      "drag": true,
+      "errors": [],
+      "contacts": {
+        "raw_count": 0,
+        "retention_fits": [],
+        "structural_count": 0,
+        "structural_items": []
+      }
+    },
+    {
+      "u": 5,
+      "mm": 5.0,
+      "angle": -29.999999999999993,
+      "drag": true,
+      "errors": [],
+      "contacts": {
+        "raw_count": 0,
+        "retention_fits": [],
+        "structural_count": 0,
+        "structural_items": []
+      }
+    },
+    {
+      "u": 8.660254037844386,
+      "mm": 8.660254037844387,
+      "angle": -59.99999999999999,
+      "drag": true,
+      "errors": [],
+      "contacts": {
+        "raw_count": 0,
+        "retention_fits": [],
+        "structural_count": 0,
+        "structural_items": []
+      }
+    },
+    {
+      "u": 0,
+      "mm": 0.0,
+      "angle": 0.0,
+      "drag": true,
+      "errors": [],
+      "contacts": {
+        "raw_count": 0,
+        "retention_fits": [],
+        "structural_count": 0,
+        "structural_items": []
+      }
+    },
+    {
+      "u": -5,
+      "mm": -5.0,
+      "angle": 29.99999999999998,
+      "drag": true,
+      "errors": [],
+      "contacts": {
+        "raw_count": 0,
+        "retention_fits": [],
+        "structural_count": 0,
+        "structural_items": []
+      }
+    },
+    {
+      "u": -8.660254037844386,
+      "mm": -8.660254037844387,
+      "angle": 59.99999999999997,
+      "drag": true,
+      "errors": [],
+      "contacts": {
+        "raw_count": 0,
+        "retention_fits": [],
+        "structural_count": 0,
+        "structural_items": []
+      }
+    },
+    {
+      "u": 0,
+      "mm": 0.0,
+      "angle": 0.0,
+      "drag": true,
+      "errors": [],
+      "contacts": {
+        "raw_count": 0,
+        "retention_fits": [],
+        "structural_count": 0,
+        "structural_items": []
+      }
+    }
+  ]
+}

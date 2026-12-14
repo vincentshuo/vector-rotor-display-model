@@ -1,0 +1,49 @@
+{
+  "status": "warn",
+  "interference_count": 2,
+  "items": [
+    {
+      "index": 0,
+      "name": null,
+      "volume_mm3": 0.001659,
+      "components": [
+        {
+          "name": "VR3_P19_Guide-1",
+          "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\v3\\cad\\VR3_P19_Guide.SLDPRT"
+        },
+        {
+          "name": "VR3_SUB_Slide-1/VR3_P20_Click-1",
+          "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\v3\\cad\\VR3_P20_Click.SLDPRT"
+        }
+      ],
+      "volume": 1.659e-12
+    },
+    {
+      "index": 1,
+      "name": null,
+      "volume_mm3": 0.001659,
+      "components": [
+        {
+          "name": "VR3_P19_Guide-1",
+          "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\v3\\cad\\VR3_P19_Guide.SLDPRT"
+        },
+        {
+          "name": "VR3_SUB_Slide-1/VR3_P20_Click-1",
+          "path": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\v3\\cad\\VR3_P20_Click.SLDPRT"
+        }
+      ],
+      "volume": 1.659e-12
+    }
+  ],
+  "severity": "negligible",
+  "manual_review_required": true,
+  "options": {
+    "treat_subassemblies_as_components": false,
+    "treat_coincidence_as_interference": false,
+    "ignore_hidden_bodies": false,
+    "show_ignored_interferences": true,
+    "include_multibody_part_interferences": false
+  },
+  "errors": [],
+  "max_volume_mm3": 0.001659
+}

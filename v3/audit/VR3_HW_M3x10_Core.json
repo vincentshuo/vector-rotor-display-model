@@ -1,0 +1,130 @@
+{
+  "part": "VR3_HW_M3x10_Core.SLDPRT",
+  "status": "pass",
+  "solid_bodies": 1,
+  "bbox_mm": [
+    -2.75,
+    -10.0,
+    -2.75,
+    2.75,
+    3.0000000000000004,
+    2.75
+  ],
+  "size_mm": [
+    5.5,
+    13.000000000000002,
+    5.5
+  ],
+  "volume_mm3": 130.40822218880487,
+  "sketches": {
+    "status": "pass",
+    "sketches": [
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 1,
+        "relation_count": 3,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@草图1"
+        ],
+        "errors": [],
+        "name": "草图1",
+        "consumed_by": [
+          "M3 fastener nominal shank"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 1,
+        "relation_count": 3,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@草图2"
+        ],
+        "errors": [],
+        "name": "草图2",
+        "consumed_by": [
+          "ISO 4762 socket head"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 3,
+        "relation_count": 14,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@草图3",
+          "D2@草图3",
+          "D3@草图3"
+        ],
+        "errors": [],
+        "name": "草图3",
+        "consumed_by": [
+          "2.5 mm hex socket"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 1,
+        "relation_count": 3,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@草图4"
+        ],
+        "errors": [],
+        "name": "草图4",
+        "consumed_by": [
+          "Four millimetre thread core"
+        ],
+        "dangling": false
+      }
+    ]
+  },
+  "standard_features": [
+    {
+      "name": "M3 fastener nominal shank",
+      "native_kind": "Extrusion",
+      "kind": "Extrusion",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "ISO 4762 socket head",
+      "native_kind": "ICE",
+      "kind": "Boss",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "2.5 mm hex socket",
+      "native_kind": "ICE",
+      "kind": "Cut",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Four millimetre thread core",
+      "native_kind": "ICE",
+      "kind": "Boss",
+      "error": 0,
+      "warning": false
+    }
+  ],
+  "rollback": null,
+  "equations": {
+    "linked": false,
+    "file": "",
+    "count": 0
+  },
+  "desk_contact_ok": true,
+  "print_template_status": "review_required",
+  "criteria": "hardware: 1 solid, positive volume, fully defined, healthy features, nominal length",
+  "reopen_warning": 0
+}

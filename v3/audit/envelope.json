@@ -1,0 +1,98 @@
+{
+  "source": "P14 v2 STL, all four transform signs + - + -, not a whole-assembly collision check",
+  "samples": 191,
+  "extrema": {
+    "u": [
+      -9.4,
+      9.4
+    ],
+    "ring_span_X": [
+      200.59614115983922,
+      264.81453570943154
+    ],
+    "ring_span_Z": [
+      200.59614115983922,
+      264.81453570943154
+    ],
+    "ring_top": [
+      26.5,
+      61.44958837914272
+    ],
+    "ring_bottom": [
+      -46.92355780941505,
+      -5.0
+    ],
+    "height_including_base_max": [
+      104.8,
+      136.4495883791427
+    ],
+    "slot_high_in_pod_upper": [
+      3.5,
+      17.881392251711645
+    ],
+    "blade_gap_lower": [
+      1.818607748288354,
+      16.2
+    ],
+    "P20_tip_outward_required": [
+      0.0,
+      0.6
+    ],
+    "lower_stop_gap": [
+      0.0,
+      18.8
+    ],
+    "upper_stop_gap": [
+      0.0,
+      18.8
+    ],
+    "clearance_below_screw": [
+      0.5999999999999996,
+      19.4
+    ]
+  },
+  "detents": [
+    {
+      "u": 8.660254037844386,
+      "ring_span_X": 207.45785272237418,
+      "ring_span_Z": 261.3466270636041,
+      "ring_top": 61.147422230458844,
+      "ring_bottom": -40.63139720814412,
+      "height_including_base_max": 136.14742223045886,
+      "slot_high_in_pod_upper": 17.85807251039056,
+      "blade_gap_lower": 1.8419274896094393,
+      "P20_tip_outward_required": 0.0,
+      "lower_stop_gap": 18.060254037844388,
+      "upper_stop_gap": 0.7397459621556148,
+      "clearance_below_screw": 18.660254037844386
+    },
+    {
+      "u": 0.0,
+      "ring_span_X": 253.42135836660862,
+      "ring_span_Z": 253.42135836660862,
+      "ring_top": 26.5,
+      "ring_bottom": -5.0,
+      "height_including_base_max": 104.8,
+      "slot_high_in_pod_upper": 3.5,
+      "blade_gap_lower": 16.2,
+      "P20_tip_outward_required": 0.0,
+      "lower_stop_gap": 9.4,
+      "upper_stop_gap": 9.4,
+      "clearance_below_screw": 10.0
+    },
+    {
+      "u": -8.660254037844386,
+      "ring_span_X": 261.34662706360405,
+      "ring_span_Z": 207.45785272237418,
+      "ring_top": 61.147422230458844,
+      "ring_bottom": -40.63139720814412,
+      "height_including_base_max": 136.14742223045886,
+      "slot_high_in_pod_upper": 9.197818472546173,
+      "blade_gap_lower": 10.502181527453827,
+      "P20_tip_outward_required": 0.0,
+      "lower_stop_gap": 0.7397459621556148,
+      "upper_stop_gap": 18.060254037844388,
+      "clearance_below_screw": 1.3397459621556145
+    }
+  ]
+}

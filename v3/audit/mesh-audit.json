@@ -1,0 +1,98 @@
+[
+  {
+    "file": "VR3_P15_PhaseCrank.stl",
+    "up": "-Z",
+    "triangles": 1562,
+    "size_mm": [
+      30.300003051757812,
+      13.700000762939453,
+      10.100000381469727
+    ],
+    "volume_mm3": 562.1965526595814,
+    "delta_percent": -0.0011324206525387126,
+    "bad_edges": 0,
+    "degenerate": 0,
+    "passed": true,
+    "quantity": 4
+  },
+  {
+    "file": "VR3_P16_Beam.stl",
+    "up": "+Z",
+    "triangles": 1538,
+    "size_mm": [
+      86.0,
+      12.0,
+      10.0
+    ],
+    "volume_mm3": 6517.517363107539,
+    "delta_percent": 0.0006484290365538214,
+    "bad_edges": 0,
+    "degenerate": 0,
+    "passed": true,
+    "quantity": 4
+  },
+  {
+    "file": "VR3_P17_Slot.stl",
+    "up": "-X",
+    "triangles": 1068,
+    "size_mm": [
+      55.5,
+      27.200000762939453,
+      7.5
+    ],
+    "volume_mm3": 2735.383427639749,
+    "delta_percent": 0.001176547724757171,
+    "bad_edges": 0,
+    "degenerate": 0,
+    "passed": true,
+    "quantity": 4
+  },
+  {
+    "file": "VR3_P18_Carriage.stl",
+    "up": "+Y",
+    "triangles": 3430,
+    "size_mm": [
+      70.0,
+      82.0,
+      16.599998474121094
+    ],
+    "volume_mm3": 16340.272046765424,
+    "delta_percent": 0.0005734989488859199,
+    "bad_edges": 0,
+    "degenerate": 0,
+    "passed": true,
+    "quantity": 1
+  },
+  {
+    "file": "VR3_P19_Guide.stl",
+    "up": "-Y",
+    "triangles": 1152,
+    "size_mm": [
+      44.0,
+      15.0,
+      42.0
+    ],
+    "volume_mm3": 7243.560533062606,
+    "delta_percent": 0.0003237238757947125,
+    "bad_edges": 0,
+    "degenerate": 0,
+    "passed": true,
+    "quantity": 1
+  },
+  {
+    "file": "VR3_P20_Click.stl",
+    "up": "+Y",
+    "triangles": 1044,
+    "size_mm": [
+      28.0,
+      24.5,
+      3.4000015258789062
+    ],
+    "volume_mm3": 849.1226488733881,
+    "delta_percent": 0.003174397120142558,
+    "bad_edges": 0,
+    "degenerate": 0,
+    "passed": true,
+    "quantity": 1
+  }
+]

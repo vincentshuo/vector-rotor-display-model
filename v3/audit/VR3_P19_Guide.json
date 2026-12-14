@@ -1,0 +1,227 @@
+{
+  "part": "VR3_P19_Guide.SLDPRT",
+  "status": "pass",
+  "solid_bodies": 1,
+  "bbox_mm": [
+    -22.0,
+    -64.0,
+    11.0,
+    22.0,
+    -22.000000000000004,
+    26.0
+  ],
+  "size_mm": [
+    44.0,
+    41.99999999999999,
+    15.0
+  ],
+  "volume_mm3": 7243.537084003612,
+  "sketches": {
+    "status": "pass",
+    "sketches": [
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 24,
+        "relation_count": 24,
+        "fix_count": 0,
+        "dimension_names": [
+          "D10@草图1",
+          "D11@草图1",
+          "D12@草图1",
+          "D13@草图1",
+          "D14@草图1",
+          "D15@草图1",
+          "D16@草图1",
+          "D17@草图1",
+          "D18@草图1",
+          "D19@草图1",
+          "D1@草图1",
+          "D20@草图1",
+          "D21@草图1",
+          "D22@草图1",
+          "D23@草图1",
+          "D24@草图1",
+          "D2@草图1",
+          "D3@草图1",
+          "D4@草图1",
+          "D5@草图1",
+          "D6@草图1",
+          "D7@草图1",
+          "D8@草图1",
+          "D9@草图1"
+        ],
+        "errors": [],
+        "name": "草图1",
+        "consumed_by": [
+          "Underslung rail foot"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 4,
+        "relation_count": 6,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@草图2",
+          "D2@草图2",
+          "D3@草图2",
+          "D4@草图2"
+        ],
+        "errors": [],
+        "name": "草图2",
+        "consumed_by": [
+          "Front tray fasteners"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 3,
+        "relation_count": 10,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@草图3",
+          "D2@草图3",
+          "D3@草图3"
+        ],
+        "errors": [],
+        "name": "草图3",
+        "consumed_by": [
+          "Square linear guide"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 4,
+        "relation_count": 10,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@草图4",
+          "D2@草图4",
+          "D3@草图4",
+          "D4@草图4"
+        ],
+        "errors": [],
+        "name": "草图4",
+        "consumed_by": [
+          "Upper carriage stop"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 48,
+        "relation_count": 48,
+        "fix_count": 0,
+        "dimension_names": [
+          "D10@草图5",
+          "D11@草图5",
+          "D12@草图5",
+          "D13@草图5",
+          "D14@草图5",
+          "D15@草图5",
+          "D16@草图5",
+          "D17@草图5",
+          "D18@草图5",
+          "D19@草图5",
+          "D1@草图5",
+          "D20@草图5",
+          "D21@草图5",
+          "D22@草图5",
+          "D23@草图5",
+          "D24@草图5",
+          "D25@草图5",
+          "D26@草图5",
+          "D27@草图5",
+          "D28@草图5",
+          "D29@草图5",
+          "D2@草图5",
+          "D30@草图5",
+          "D31@草图5",
+          "D32@草图5",
+          "D33@草图5",
+          "D34@草图5",
+          "D35@草图5",
+          "D36@草图5",
+          "D37@草图5",
+          "D38@草图5",
+          "D39@草图5",
+          "D3@草图5",
+          "D40@草图5",
+          "D41@草图5",
+          "D42@草图5",
+          "D43@草图5",
+          "D44@草图5",
+          "D45@草图5",
+          "D46@草图5",
+          "D47@草图5",
+          "D48@草图5",
+          "D4@草图5",
+          "D5@草图5",
+          "D6@草图5",
+          "D7@草图5",
+          "D8@草图5",
+          "D9@草图5"
+        ],
+        "errors": [],
+        "name": "草图5",
+        "consumed_by": [
+          "Three opposed detent pairs"
+        ],
+        "dangling": false
+      }
+    ]
+  },
+  "standard_features": [
+    {
+      "name": "Underslung rail foot",
+      "native_kind": "Extrusion",
+      "kind": "Extrusion",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Front tray fasteners",
+      "native_kind": "ICE",
+      "kind": "Cut",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Square linear guide",
+      "native_kind": "ICE",
+      "kind": "Boss",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Upper carriage stop",
+      "native_kind": "ICE",
+      "kind": "Boss",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Three opposed detent pairs",
+      "native_kind": "ICE",
+      "kind": "Cut",
+      "error": 0,
+      "warning": false
+    }
+  ],
+  "rollback": null,
+  "equations": {
+    "linked": true,
+    "file": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\equations.txt",
+    "count": 15
+  },
+  "desk_contact_ok": true,
+  "reopen_warning": 0
+}

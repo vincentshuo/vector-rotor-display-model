@@ -1,0 +1,29 @@
+{
+  "reopen_warning": 32,
+  "poses": [
+    {
+      "command": 0,
+      "readback": 0.0,
+      "contacts": 0,
+      "mates": []
+    },
+    {
+      "command": -8.660254037844386,
+      "readback": -8.660254037844387,
+      "contacts": 0,
+      "mates": []
+    },
+    {
+      "command": 8.660254037844386,
+      "readback": 8.660254037844387,
+      "contacts": 0,
+      "mates": []
+    },
+    {
+      "command": 0,
+      "readback": 0.0,
+      "contacts": 0,
+      "mates": []
+    }
+  ]
+}
