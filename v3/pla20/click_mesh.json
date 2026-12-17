@@ -1,0 +1,15 @@
+{
+  "file": "VR3_P20_Click_PLA.stl",
+  "up": "+Y",
+  "triangles": 1092,
+  "size_mm": [
+    28.0,
+    24.5,
+    3.4000015258789062
+  ],
+  "volume_mm3": 802.2460608863615,
+  "delta_percent": 0.0033464272309435827,
+  "bad_edges": 0,
+  "degenerate": 0,
+  "passed": true
+}

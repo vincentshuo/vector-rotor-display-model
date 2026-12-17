@@ -1,0 +1,197 @@
+{
+  "part": "VR3_P20_Click_PLA.SLDPRT",
+  "status": "pass",
+  "solid_bodies": 1,
+  "bbox_mm": [
+    -14.0,
+    -48.0,
+    21.5,
+    14.0,
+    -44.6,
+    46.0
+  ],
+  "size_mm": [
+    28.0,
+    3.4000000000000004,
+    24.5
+  ],
+  "volume_mm3": 802.219215204092,
+  "sketches": {
+    "status": "pass",
+    "sketches": [
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 12,
+        "relation_count": 12,
+        "fix_count": 0,
+        "dimension_names": [
+          "D10@草图1",
+          "D11@草图1",
+          "D12@草图1",
+          "D1@草图1",
+          "D2@草图1",
+          "D3@草图1",
+          "D4@草图1",
+          "D5@草图1",
+          "D6@草图1",
+          "D7@草图1",
+          "D8@草图1",
+          "D9@草图1"
+        ],
+        "errors": [],
+        "name": "草图1",
+        "consumed_by": [
+          "Finger pad"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 4,
+        "relation_count": 6,
+        "fix_count": 0,
+        "dimension_names": [
+          "D1@草图2",
+          "D2@草图2",
+          "D3@草图2",
+          "D4@草图2"
+        ],
+        "errors": [],
+        "name": "草图2",
+        "consumed_by": [
+          "Slide fasteners"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 40,
+        "relation_count": 40,
+        "fix_count": 0,
+        "dimension_names": [
+          "D10@草图3",
+          "D11@草图3",
+          "D12@草图3",
+          "D13@草图3",
+          "D14@草图3",
+          "D15@草图3",
+          "D16@草图3",
+          "D17@草图3",
+          "D18@草图3",
+          "D19@草图3",
+          "D1@草图3",
+          "D20@草图3",
+          "D21@草图3",
+          "D22@草图3",
+          "D23@草图3",
+          "D24@草图3",
+          "D25@草图3",
+          "D26@草图3",
+          "D27@草图3",
+          "D28@草图3",
+          "D29@草图3",
+          "D2@草图3",
+          "D30@草图3",
+          "D31@草图3",
+          "D32@草图3",
+          "D33@草图3",
+          "D34@草图3",
+          "D35@草图3",
+          "D36@草图3",
+          "D37@草图3",
+          "D38@草图3",
+          "D39@草图3",
+          "D3@草图3",
+          "D40@草图3",
+          "D4@草图3",
+          "D5@草图3",
+          "D6@草图3",
+          "D7@草图3",
+          "D8@草图3",
+          "D9@草图3"
+        ],
+        "errors": [],
+        "name": "草图3",
+        "consumed_by": [
+          "Tapered PLA fingers with flared roots"
+        ],
+        "dangling": false
+      },
+      {
+        "status": "pass",
+        "constrained_status": 3,
+        "dimension_count": 16,
+        "relation_count": 16,
+        "fix_count": 0,
+        "dimension_names": [
+          "D10@草图4",
+          "D11@草图4",
+          "D12@草图4",
+          "D13@草图4",
+          "D14@草图4",
+          "D15@草图4",
+          "D16@草图4",
+          "D1@草图4",
+          "D2@草图4",
+          "D3@草图4",
+          "D4@草图4",
+          "D5@草图4",
+          "D6@草图4",
+          "D7@草图4",
+          "D8@草图4",
+          "D9@草图4"
+        ],
+        "errors": [],
+        "name": "草图4",
+        "consumed_by": [
+          "Bevelled followers"
+        ],
+        "dangling": false
+      }
+    ]
+  },
+  "standard_features": [
+    {
+      "name": "Finger pad",
+      "native_kind": "Extrusion",
+      "kind": "Extrusion",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Slide fasteners",
+      "native_kind": "ICE",
+      "kind": "Cut",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Tapered PLA fingers with flared roots",
+      "native_kind": "ICE",
+      "kind": "Boss",
+      "error": 0,
+      "warning": false
+    },
+    {
+      "name": "Bevelled followers",
+      "native_kind": "ICE",
+      "kind": "Boss",
+      "error": 0,
+      "warning": false
+    }
+  ],
+  "rollback": {
+    "feature": "Tapered PLA fingers with flared roots",
+    "before_feature": true,
+    "restored": true
+  },
+  "equations": {
+    "linked": true,
+    "file": "C:\\Users\\shiw2\\Documents\\Codex\\2026-10-12\\shou-x\\vector-rotor-display-model\\cad\\equations.txt",
+    "count": 15
+  },
+  "desk_contact_ok": true
+}

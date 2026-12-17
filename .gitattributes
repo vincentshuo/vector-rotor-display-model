@@ -11,3 +11,4 @@
 /docs/SHA256SUMS.txt text eol=lf
 /docs/specs/baseline-spec.md text eol=crlf
 /v3/** -text
+/v3/manual/output/pdf/*.pdf binary

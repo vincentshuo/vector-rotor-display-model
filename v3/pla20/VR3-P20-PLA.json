@@ -1,0 +1,30 @@
+{
+  "project": "VR3-P20-PLA",
+  "settings": {
+    "filament_map": "2",
+    "filament_map_mode": "Manual",
+    "filament_type": "PLA",
+    "printer_model": "Bambu Lab H2D",
+    "curr_bed_type": "Textured PEI Plate",
+    "enable_support": "0",
+    "support_type": "normal(manual)",
+    "wall_loops": "6",
+    "layer_height": "0.16"
+  },
+  "summary": [
+    "; model printing time: 4m 37s; total estimated time: 9m 55s",
+    "; total layer number: 21",
+    "; total filament length [mm] : 324.04",
+    "; total filament volume [cm^3] : 779.41",
+    "; total filament weight [g] : 0.98"
+  ],
+  "max_support_layer_mm": null,
+  "support_feature_blocks": 0,
+  "slot_z_mm": null,
+  "slot_support_extrusions": 0,
+  "arm_ids": [],
+  "straight_spans": {},
+  "sliced_sha256": "8abb5f5db328b82a27f3d9f9b97588c5ae2fc4c38a16530829c43d8d3e26eb92",
+  "gcode_sha256": "1eded6ef6745fc7d9f13a0d33bfbc354377dacc1ae437931281f21a9bd5c39a8",
+  "warnings": ""
+}

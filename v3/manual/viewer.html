@@ -1,0 +1,170 @@
+<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>VR-QUAD v3 · 原版机臂 M3×35 交互装配图</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e9f0f4;color:#112537;font:15px "Microsoft YaHei",sans-serif}header,footer,.row{display:flex;align-items:center;gap:10px}header{height:58px;background:#102437;color:white;padding:0 3%;font-size:16px}b{font-weight:800}header b{font: bold 20px Arial;letter-spacing:1px}header i{background:#ff612c;width:16px;height:16px;border-radius:4px}header small{margin-left:auto;color:#acbcc8}
+main{display:grid;grid-template-columns:minmax(300px,27%) 1fr;height:calc(100dvh - 130px)}aside{background:white;padding:26px;overflow:auto}h1{margin:0 0 18px;font-size:23px}h1 b{font:bold 36px Arial;color:#e74d19;margin-right:10px}h3{font-size:13px;color:#037773}li{line-height:1.72;margin-bottom:10px}ol{padding-left:21px}li::marker{color:#057977;font-weight:bold}#kit span{border-bottom:1px solid #dce4eb;display:flex;padding:6px 0;gap:6px;font-size:14px}span b{margin-left:auto;color:teal}.note{font-size:14px;background:#edf6f6;border-left:4px solid teal;padding:13px;line-height:1.65}
+section{position:relative;min-width:0;overflow:hidden}canvas{position:absolute;width:100%;height:100%;touch-action:none;cursor:grab}section .row{position:absolute;top:14px;left:15px;flex-wrap:wrap}button,select{border:1px solid #ced9e0;border-radius:6px;color:inherit;background:white;cursor:pointer;padding:9px 14px;font:inherit;font-size:14px}button:hover,button.on,.next{background:teal;color:white;border-color:teal}footer{height:72px;padding:10px 3%;background:#fff;border-top:1px solid #dbe4e9}#hint{bottom:12px;width:100%;text-align:center;position:absolute;font-size:12px;color:#495f76;pointer-events:none}#meter{height:3px;position:absolute;bottom:0;left:0;background:#f3632d}input{accent-color:#f3632d;width:min(24vw,300px)}#go{margin-right:auto}button:disabled{opacity:.4;cursor:default}.hidden{display:none!important}#warn{padding:10%;position:absolute;color:#c43513}
+@media(max-width:800px){main{display:flex;flex-direction:column-reverse;height:auto}aside{padding:16px 20px 120px}section{height:46dvh}header{height:46px}header small{display:none}section .row{gap:4px;left:5px;top:6px}button,select{font-size:12px;padding:7px}footer{height:auto;position:fixed;bottom:0;width:100%;flex-wrap:wrap;gap:6px}#go{width:46%}#ctrl{width:100%;order:5;justify-content:center}input{width:55vw}#hint{font-size:10px}h1{font-size:20px}}
+header .ver{font-weight:bold;color:#ffc39a;font-size:14px}header button{color:white;background:#203f56;border-color:#526678;padding:6px 10px}header b{white-space:nowrap}
+dialog{width:min(95vw,980px);border:0;border-radius:14px;background:#edf2f6;padding:0}dialog::backdrop{background:#071624ad}dialog img{width:100%;display:block}dialog form{position:sticky;top:0;text-align:right;padding:6px 12px;background:#102437}#cue{position:absolute;bottom:39px;left:50%;transform:translateX(-50%);color:#193548;background:#ffffffec;border:1px solid #ccdde4;font-size:13px;border-radius:20px;padding:7px 14px;white-space:nowrap;pointer-events:none}#cue:empty{display:none}
+#play{padding:8px 12px}#xray{font-weight:bold}section .row{right:9px;gap:6px}section button{padding:8px 11px}
+li strong{color:#0074a6}li:nth-child(2) strong{color:#c94708}
+@media(max-width:1050px){header small{display:none}section button{padding:7px 8px}footer{padding:10px 1.2%}#ctrl{gap:6px}input{width:min(21vw,250px)}}
+@media(max-width:800px){#ctrl input{flex:1;min-width:50px;max-width:52vw}header{gap:8px}header b{font-size:16px}header .ver{font-size:12px}header button{margin-left:auto;font-size:12px}section button{padding:6px 7px}#cue{bottom:29px;font-size:12px}#hint{bottom:8px}section{min-height:285px}#go{width:auto;flex:1;min-width:0}#ctrl{min-height:33px}#play{padding:6px 10px}#detail img{min-width:660px}#detail form{position:sticky;left:0;max-width:95vw}}
+@media(max-width:380px){header i{display:none}header{gap:4px}}
+</style>
+<header><i></i><b>VR-QUAD v3</b><span class="ver">原版 P05 · M3×35</span><button id="sheet">装配剖面</button><small>45 件打印件　/　100 件五金　/　18 步</small></header>
+<dialog id="detail"><form method="dialog"><button>关闭剖面图</button></form><img alt="原版机臂与短舱的两颗螺母和两根轴" src="data:image/png;base64,___DETAIL___"></dialog><main><aside><h1 id="title"></h1><h3 id="count"></h3><div id="kit"></div><ol id="actions"></ol><div class="note" id="tip"></div></aside>
+<section><canvas></canvas><div id="warn" hidden></div><div class="row"><button id="reset">复位</button><button id="top">俯视</button><button id="front">正视</button><button id="below">仰视</button><button id="focus">本步特写</button><button id="mark">高亮新增件</button><button id="diagA">A 右前</button><button id="diagB">B 右后</button><button id="xray">透视螺丝</button></div><div id="cue"></div><div id="hint">拖动旋转 · 滚轮缩放 · 右键平移</div><div id="meter"></div></section></main>
+<footer><button id="prev">上一步</button><select id="go"></select><div class="row" id="ctrl"></div><button class="next" id="next">下一步</button></footer>
+<script>
+const [steps,meshes,sets]=___INFO___, $=s=>document.getElementById(s),canvas=document.querySelector('canvas'),gl=canvas.getContext('webgl2',{antialias:true,preserveDrawingBuffer:true});
+let autoJointView=true,xray=false,raf=0;
+const joint=()=>[11,12,15].includes(page), sequenced=()=>[7,11,12,15].includes(page);
+const partway=(start,end)=>Math.min(1,Math.max(0,(exp-start)/(end-start)));
+$('sheet').onclick=()=>$('detail').showModal();
+let station=-1,page=1,pose=1,yaw=.51,pitch=.58,zoom=1,panX=0,panY=0,focus=false,mark=false,exp=0,prog,ready=false;
+const bins={},loc={},num=i=>String(i).padStart(2,'0');
+function shader(t,code){let s=gl.createShader(t);gl.shaderSource(s,code);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(s));gl.attachShader(prog,s)}
+async function init(){
+ if(!gl)throw Error('请使用支持 WebGL 2 的浏览器，或点上方的装配剖面。');
+ prog=gl.createProgram();shader(gl.VERTEX_SHADER,`#version 300 es
+ layout(location=0) in vec3 a;
+ uniform vec3 pos,scale,offset;uniform mat3 camera,rot;
+ out vec3 p;
+ void main(){p=camera*(rot*a+pos);gl_Position=vec4(p*scale+offset,1.);}`);
+ shader(gl.FRAGMENT_SHADER,`#version 300 es
+ precision highp float;in vec3 p;uniform vec3 color;out vec4 fc;
+ void main(){vec3 n=normalize(cross(dFdx(p),dFdy(p)));vec3 L=normalize(vec3(-.45,.75,.62));float b=.56+.46*max(0.,dot(n,L));float s=pow(max(0.,dot(n,normalize(L+vec3(0,0,1)))),23.);fc=vec4(color*b+vec3(.13*s+.06*pow(1.-abs(n.z),3.)),1.);}`);
+ gl.linkProgram(prog);if(!gl.getProgramParameter(prog,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(prog));gl.useProgram(prog);
+ for(let k of ['pos','scale','offset','camera','rot','color'])loc[k]=gl.getUniformLocation(prog,k);
+ const raw=Uint8Array.from(atob('___MESH___'),c=>c.charCodeAt(0));
+ const buf=await new Response(new Blob([raw]).stream().pipeThrough(new DecompressionStream('deflate'))).arrayBuffer();
+ for(let [k,[b,n,count,center]] of Object.entries(meshes)){
+  let va=gl.createVertexArray();gl.bindVertexArray(va);
+  gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(buf,b,n*3),gl.STATIC_DRAW);
+  gl.vertexAttribPointer(0,3,gl.FLOAT,false,0,0);gl.enableVertexAttribArray(0);
+  gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,new Uint32Array(buf,b+12*n,count),gl.STATIC_DRAW);bins[k]={va,count,center};
+ }
+ gl.enable(gl.DEPTH_TEST);gl.clearColor(.91,.94,.96,1);ready=true;select(/^#([1-9]|1[0-8])$/.test(location.hash)?Number(location.hash.slice(1)):1)
+}
+function draw(){
+ if(!ready)return;
+ let dpr=Math.min(2,devicePixelRatio),w=canvas.clientWidth,h=canvas.clientHeight;
+ if(canvas.width!=Math.round(w*dpr)||canvas.height!=Math.round(h*dpr)){canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr)}
+ gl.viewport(0,0,canvas.width,canvas.height);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+ const u=(page===11 && station>=0 && autoJointView)?1-partway(.44,.62):0;
+ let tilt=pitch+.92*u*u*(3-2*u);
+ let S=Math.sin(yaw),C=Math.cos(yaw),s=Math.sin(tilt),c=Math.cos(tilt);
+ gl.uniformMatrix3fv(loc.camera,false,[C,-s*S,c*S,0,c,s,-S,-s*C,c*C]);
+ let entries=sets[pose].filter(([k,j,i])=>j<=page||(page==8&&j<9));
+ if(page==6||page==7)entries=entries.filter(([k,j])=>j>=6);
+ if(station>=0)entries=entries.filter(([k,j,i])=>i===station&&(j>=11||k==="5"||page===17));
+ if(focus&&page===7)entries=entries.filter(([k,j])=>j===7||k==="18");else if(focus)entries=entries.filter(([k,j,i])=>page==8?[6,7,3].includes(j):[10,18].includes(page)||j==page);
+ let all=[],mid=[0,0,0],lo=[1e5,1e5,1e5],hi=[-1e5,-1e5,-1e5];
+ for(let [k,j,i,v,col] of entries){
+  let pos=v.slice(0,3),r=v.slice(3,12);
+  let axis='';
+  const nutA=j===11&&k==='n'&&v[13]<0, nutB=j===11&&k==='n'&&!nutA;
+  if(joint()){
+    if(nutA||j===12)axis=nutA?'00a0da':k==='w'?'014688':'0074b6';
+    if(nutB||j===15&&['w','s20'].includes(k))axis=nutB?'ff792b':k==='w'?'a34107':'e65312';
+  }
+  let travel=j===page?exp:0;
+  if(page===11&&j===11){
+    if(nutA)travel=partway(.5,1);
+    else {pos[0]+=22*Math.sin((45+90*i)*Math.PI/180);pos[2]+=22*Math.cos((45+90*i)*Math.PI/180);
+      if(nutB){let m=partway(0,.50),a=(45+90*i)*Math.PI/180;pos[0]-=24*Math.cos(a)*m;pos[2]+=24*Math.sin(a)*m}
+      travel=0;
+    }
+  }
+  if(page===12){
+    const sleeve=partway(.53,1);
+    if(j===11&&!nutA){let a=(45+90*i)*Math.PI/180;pos[0]+=22*Math.sin(a)*sleeve;pos[2]+=22*Math.cos(a)*sleeve}
+    if(j===12)travel=k==='w'?partway(.37,.9):partway(0,.58);
+  }
+  if(page===7&&j===7)travel=k==='20'?partway(.48,1):partway(0,.6);
+  if(page===15&&j===15)travel=k==='7'?partway(.65,1):k.startsWith('8')?partway(.38,.83):k==='w'?partway(.25,.65):partway(0,.46);
+  for(let t=0;t<3;t++)pos[t]+=travel*v[t+12];
+  if((page==6||page==7||page==8)&&(j==6||j==7))pos[1]-=(page==8?exp*61:70);
+  let center=bins[k].center,xyz=pos.map((x,t)=>x+r[t]*center[0]+r[t+3]*center[1]+r[t+6]*center[2]);
+  for(let t=0;t<3;t++){lo[t]=Math.min(lo[t],xyz[t]);hi[t]=Math.max(hi[t],xyz[t])}
+  all.push([k,j,pos,r,col,axis])
+ }
+ mid=lo.map((x,i)=>(x+hi[i])*.5);
+ let diam=[0,212,237,230,246,255,352,352,330,328,314,327,412,404,387,421,375,382,380][page];
+ if(focus)diam=[0,212,168,126,145,164,307,98,301,210,314,358,417,370,334,388,270,391,380][page];
+ if(station>=0)diam=[117,159,160,156,201,155,177][page-11];
+ if(page===7&&focus)diam=98;
+ const topMargin=document.querySelector('section .row').offsetHeight+24,botMargin=sequenced()?65:32;
+ let factor=1.78*Math.min(w-10,Math.max(100,h-topMargin-botMargin))*zoom/diam;
+ if(page===18)factor*=1.19;
+ if(joint()&&station>=0){
+   let a=(45+90*station)*Math.PI/180,xx=page===11?50:page===12?39+31*partway(0,.58):61;
+   mid=[(xx+36)*Math.sin(a),page===15?44:page===11?-3:4,(xx+36)*Math.cos(a)];
+   factor=1.84*Math.min((w-20)/(page===11?103:page===12?87+62*partway(0,.58):168),(h-topMargin-botMargin)/(page===11?62:page===12?57:155))*zoom
+ }
+ $('cue').textContent=page===11?(exp>.5?'①  蓝色螺母从刻度盘底部向上推':exp>.01?'②  橙色螺母从短舱侧面推入':'两颗入槽，下一步再套短舱'):page===12?(exp>.53?'①  对准挡块，套上短舱':exp>.01?'②  平垫与 M3×35 从外端穿入':'横轴已连接，留出倾转余量'):page===15?'M3×20 从上方拧入橙色螺母':page===7?'宽指台朝外，两个凸头相向':'';
+ let ghost=joint()&&xray;
+ gl.uniform3f(loc.scale,factor/w,factor/h,-.002);gl.uniform3f(loc.offset,panX/w*2,-panY/h*2+(botMargin-topMargin)/h,0)
+ for(let pass=0;pass<=(ghost?1:0);pass++){
+ if(pass)gl.clear(gl.DEPTH_BUFFER_BIT);
+ for(let [k,j,pos,r,col,axis] of all){
+  if(ghost&&Boolean(axis)!==Boolean(pass))continue;
+  let b=bins[k];gl.bindVertexArray(b.va);gl.uniform3fv(loc.pos,pos.map((v,i)=>v-mid[i]));gl.uniformMatrix3fv(loc.rot,false,r);
+  gl.uniform3fv(loc.color,(axis||(mark&&j==page?'00c7bf':ghost?'bdced7':col)).match(/../g).map(x=>parseInt(x,16)/255));gl.drawElements(gl.TRIANGLES,b.count,gl.UNSIGNED_INT,0)
+ }
+}
+}
+function reset(){autoJointView=true;yaw=station<0 ? .48 : (45+90*station)*Math.PI/180;pitch=station<0 ? .58 : 0;if(station>=0&&page!==14&&page!==13){pitch=.4;yaw-=1.05}if(joint()&&station>=0){yaw=(45+90*station)*Math.PI/180-Math.PI/2+(page===11?.68:.29);pitch=page===11?-.38:.285}
+ if(page===7){pitch=.94;yaw=.31}
+ zoom=1;panX=panY=0;draw()}
+function stationSet(i){
+ station=i;focus=false;$('focus').textContent=joint()?(i<0?'单臂特写':'整机视图'):'本步特写';$('focus').classList.remove('on');
+ $('diagA').classList.toggle('on',i===0);$('diagB').classList.toggle('on',i===1);
+ $('hint').textContent=i<0?'拖动旋转 · 滚轮缩放 · 右键平移':'再次点选当前机臂返回整机 · 拖动旋转';
+ reset()
+}
+$('diagA').onclick=()=>stationSet(station===0?-1:0);$('diagB').onclick=()=>stationSet(station===1?-1:1);
+function stop(){cancelAnimationFrame(raf);raf=0;if($('play'))$('play').textContent='演示'}
+function play(){
+ if(raf){stop();return}
+ const start=performance.now();$('play').textContent='暂停';
+ const initial=exp<.01?1:exp;
+ function tick(now){exp=Math.max(0,initial-(now-start)/5500);$('ctrl').querySelector('input').value=exp*100;draw();if(exp>0)raf=requestAnimationFrame(tick);else stop()}
+ raf=requestAnimationFrame(tick)
+}
+$('xray').onclick=()=>{xray=!xray;$('xray').classList.toggle('on',xray);draw()};
+function select(i){
+ stop();xray=false;$('xray').className='';
+ page=Math.max(1,Math.min(18,i));pose=1;focus=mark=false;exp=[10,18].includes(page)?0:.68;
+ if(sequenced())exp=1;
+ $('xray').hidden=!joint();
+ let s=steps[page-1];
+ if(i!==1||location.hash)history.replaceState(null,'','#'+page);
+ if(matchMedia('(max-width:800px)').matches)window.scrollTo(0,0);$('go').value=page;$('title').innerHTML='<b>'+num(page)+'</b>'+s.title;
+ $('prev').disabled=page==1;$('next').disabled=page==18;$('count').textContent=!s.kit.length?'沿用上步总成':s.repeat==1?'本步取件':'每组取件　× '+s.repeat+' 组';
+ $('kit').innerHTML=s.kit.map(([k,n,q])=>'<span>'+k+' '+(k==n?'':n)+'<b>× '+q+'</b></span>').join('');
+ $('actions').innerHTML=s.lines.map(l=>'<li>'+(page===11?l.replace(/^(蓝色|橙色)/,'<strong>$1</strong>'):l)+'</li>').join('');$('tip').textContent=s.note;$('meter').style.width=(page/18*100)+'%';
+ $('focus').className=$('mark').className='';$('focus').hidden=$('mark').hidden=[10,18].includes(page);$('mark').hidden||=page===8;
+ $('ctrl').innerHTML=page===18?'<button>下档</button><button class="on">中档</button><button>上档</button>':page==10?'滑架检查 · 旋转观察':'合拢<input type="range" aria-label="分解程度" min="0" max="100" value="68">分解';
+ if(sequenced()){
+   $('ctrl').querySelector('input').value=100;
+   $('ctrl').insertAdjacentHTML('afterbegin','<button id="play">演示</button>');
+   $('play').onclick=play;
+ }
+ if(page===18)[...$('ctrl').children].forEach((b,i)=>b.onclick=()=>{pose=i;[...$('ctrl').children].forEach((p,j)=>p.className=j==i?'on':'');draw()});
+ else if(page!==10)$('ctrl').querySelector('input').oninput=e=>{stop();exp=e.target.value/100;draw()};
+ document.querySelector('aside').scrollTop=0;$('diagA').hidden=$('diagB').hidden=page<11||page>17;stationSet(joint()?0:-1);if(page===7){focus=true;$("focus").classList.add("on");reset()}
+}
+$('go').innerHTML=steps.map((s,i)=>'<option value="'+(i+1)+'">'+num(i+1)+'　'+s.title+'</option>').join('');
+$('go').onchange=e=>select(+e.target.value);$('prev').onclick=()=>select(page-1);$('next').onclick=()=>select(page+1);$('reset').onclick=reset;
+for(let [id,p] of [['top',Math.PI/2],['front',0],['below',-Math.PI/2]])$(id).onclick=()=>{autoJointView=false;pitch=p;yaw=0;draw()};
+$('focus').onclick=()=>{if(joint()){stationSet(station<0?0:-1);return}if(station>=0)stationSet(-1);focus=!focus;$('focus').classList.toggle('on',focus);reset()};
+$('mark').onclick=()=>{mark=!mark;$('mark').classList.toggle('on',mark);draw()};
+canvas.oncontextmenu=e=>e.preventDefault();canvas.onpointerdown=e=>canvas.setPointerCapture(e.pointerId);
+canvas.onpointermove=e=>{if(!canvas.hasPointerCapture(e.pointerId))return;if(e.buttons===2||e.shiftKey){panX+=e.movementX;panY+=e.movementY}else{if(autoJointView&&page===11&&station>=0){let u=1-partway(.44,.62);pitch+=.92*u*u*(3-2*u)}autoJointView=false;yaw-=e.movementX*.01;pitch=Math.max(-1.57,Math.min(1.57,pitch+e.movementY*.01))}draw()};
+canvas.onwheel=e=>{e.preventDefault();zoom=Math.min(8,Math.max(.42,zoom*Math.exp(-e.deltaY*.001)));draw()};
+window.onhashchange=()=>{if(/^#([1-9]|1[0-8])$/.test(location.hash))select(Number(location.hash.slice(1)))};
+window.onresize=draw;
+init().catch(e=>{$('warn').hidden=false;$('warn').textContent=e.message});
+</script></html>

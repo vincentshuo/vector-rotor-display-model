@@ -1,4 +1,8 @@
-# VR-QUAD v2 · Vector duct display
+# VR-QUAD · Vector rotor display
+
+**v3** · [Assembly manual and interactive guide](v3/manual/) · [Download the manual bundle](v3/manual/output/VR-QUAD-v3-Manual.zip) · [Synchronized tilt mechanism](v3/) · [PLA detent](v3/pla20/) · [简体中文](README.zh-CN.md)
+
+## v2 · Vector duct display
 
 **English** · [简体中文](README.zh-CN.md) · [Verification](docs/verification-report.md) · [Parts and assembly](docs/bom-and-interfaces.md)
 

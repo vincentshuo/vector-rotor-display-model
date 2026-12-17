@@ -1,4 +1,8 @@
-# VR-QUAD v2 · 矢量涵道舰
+# VR-QUAD · 矢量旋翼展示模型
+
+**v3** · [实物组装手册与联动演示](v3/manual/) · [下载完整手册](v3/manual/output/VR-QUAD-v3-Manual.zip) · [四路同步倾转机构](v3/) · [PLA 拨片](v3/pla20/)
+
+## v2 · 矢量涵道舰
 
 [English](README.md) · **简体中文** · [验收记录](docs/verification-report.md) · [打印和装配](docs/bom-and-interfaces.md)
 
