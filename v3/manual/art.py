@@ -50,7 +50,7 @@ quad=ctx.vertex_array(post,[])
 @lru_cache(None)
 def va(k):
  return ctx.vertex_array(pr,[(ctx.buffer(M[k].astype('f4').tobytes()),'3f','v')])
-def render(items,view,w,h,scale=3,up=Y,margin=.9):
+def render(items,view,w,h,scale=3,up=Y,margin=.9,framing=None):
  f=unit(a(view));r=unit(np.cross(up,f));u=np.cross(f,r)
  cam=a([r,u,f]).T
  def verts(k):
@@ -61,6 +61,10 @@ def render(items,view,w,h,scale=3,up=Y,margin=.9):
  dim=np.ptp(vv,axis=0)
  z=margin*min(w/max(.01,dim[0]),h/max(.01,dim[1]))
  depth=max(w,h)/z+dim[2]*1.3
+ if framing is not None:
+  target,z=framing
+  mid=target@cam
+  depth=550.
  def xy(p):return (a(p)@cam-mid)[:2]*[z,-z]+a([w,h])/2
  wh=(round(w*scale),round(h*scale))
  col=ctx.texture(wh,4);dep=ctx.depth_texture(wh);dep.compare_func=''

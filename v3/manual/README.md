@@ -12,7 +12,7 @@
 
 ## 联动操作
 
-一手扶稳底座，向上托橙色横条下方的黑色板，或向下按两颗螺丝之间的橙色横条。拨片和滑架沿方轨一起移动。中档到任一侧的设计行程约 8.66 mm。遇阻停下，不要强扳涵道。下图是模型运动示意，实物联动手感和耐久性尚未确认。
+一手扶稳底座，向上托橙色横条下方的黑色板，或向下按两颗螺丝之间的橙色横条。拨片和滑架沿方轨一起移动。中档到任一侧的设计行程约 8.66 mm。遇阻停下，不要强扳涵道。样机已组装，实物联动不明显。下图和[整机联动动画](output/VR3-motion.gif)展示设计预期。
 
 ![滑架升降与四环倾转](output/VR3-operation.gif)
 
@@ -26,6 +26,7 @@ python guide.py
 python joint_detail.py
 python viewer.py
 python operation.py
+python motion.py
 python pack35.py
 python verify.py
 ```
